@@ -1,0 +1,32 @@
+name: daily news
+on:
+  schedule:
+    - cron: '11 1 * * *' # 6:41 am in India. GitHub can start scheduled runs late.
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: daily-news
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Read the papers and send to Telegram
+        run: node bot/daily.js
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Save today's list for the portal
+        if: always()
+        run: |
+          git add -A news
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "News for $(TZ=Asia/Kolkata date +%F)"
+          git pull --rebase
+          git push

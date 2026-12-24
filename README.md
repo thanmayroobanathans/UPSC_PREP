@@ -63,6 +63,27 @@ These are judgement calls, not data. Change them in `engine.js` or on the page.
 - Learning speeds are starting guesses.
 - General category only.
 
+## The morning newspaper bot
+
+Every day at about 6:41 am in India, GitHub Actions runs `bot/daily.js`. It reads the public feeds of The Hindu, The Indian Express, PIB and RBI, drops sport, crime and party quarrels, merges repeats, ranks what is left by how well it fits the syllabus, and sends you:
+
+- up to 12 stories sorted by GS paper, with links
+- one Mains question, with the points hidden until you tap
+- three Prelims quiz polls
+
+It sends headlines and links. It does not download or share newspaper PDFs, which are copyrighted. The same list appears under Current affairs in the portal.
+
+### Set it up once
+
+1. In Telegram, open **@BotFather**, send `/newbot`, and copy the token it gives you.
+2. In this repository: Settings, Secrets and variables, Actions, New repository secret. Name it `TELEGRAM_BOT_TOKEN` and paste the token. Never put the token in a file or a chat.
+3. Open your new bot in Telegram and press **Start**.
+4. In the Actions tab, open **daily news** and press **Run workflow**. The bot replies with your chat id.
+5. Save that number as a second secret, `TELEGRAM_CHAT_ID`. For more people, separate the ids with commas.
+6. Run the workflow again. From tomorrow it runs by itself.
+
+If a paper refuses GitHub's servers, the run log says which feed was skipped and the rest still arrive. To see the messages without sending them: `node bot/daily.js --dry`. To change sources or topics, edit `bot/feeds.js`.
+
 ## Sources
 
 AIR 1 marks: UPSC marksheets as compiled by [LotusArise](https://lotusarise.com/upsc/upsc-toppers/upsc-topper-marksheet/). Cut-offs and candidate numbers: UPSC figures as reported by exam sites in 2026. Exam dates after 2027 are estimates. Check everything that matters on [upsc.gov.in](https://upsc.gov.in).
