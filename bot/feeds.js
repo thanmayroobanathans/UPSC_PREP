@@ -9,6 +9,7 @@ module.exports.FEEDS = [
   ['The Hindu, World', 'https://www.thehindu.com/news/international/feeder/default.rss', 0],
   ['The Hindu, Science', 'https://www.thehindu.com/sci-tech/feeder/default.rss', .5],
   ['The Economic Times, Economy', 'https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms', 1],
+  ['The Wall Street Journal, World', 'https://feeds.content.dowjones.io/public/rss/RSSWorldNews', 0],
   ['PIB', 'https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=3', .5],
   ['RBI', 'https://rbi.org.in/pressreleases_rss.xml', 0],
 ];

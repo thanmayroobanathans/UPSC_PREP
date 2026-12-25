@@ -82,7 +82,7 @@ These are judgement calls, not data. Change them in `engine.js` or on the page.
 
 ## The morning newspaper bot
 
-Every day at about 6:41 am in India, GitHub Actions runs `bot/daily.js`. It reads the public feeds of The Hindu, The Economic Times, PIB and RBI, drops sport, crime and party quarrels, merges repeats, ranks what is left by how well it fits the syllabus, and sends you:
+Every day at about 6:41 am in India, GitHub Actions runs `bot/daily.js`. It reads the public feeds of The Hindu, The Economic Times, The Wall Street Journal (world news), PIB and RBI, drops sport, crime and party quarrels, merges repeats, ranks what is left by how well it fits the syllabus, and sends you:
 
 - up to 12 stories sorted by GS paper, with links
 - one Mains question, with the points hidden until you tap

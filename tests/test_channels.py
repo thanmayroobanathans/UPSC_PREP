@@ -28,9 +28,9 @@ def go(f, names, **k): asyncio.run(C.run(f, names, NOW, say=lambda *_: None, **k
 class T(unittest.TestCase):
     def test_list(self): self.assertEqual(C.wanted('@PIB_India, https://t.me/s/upscnotes/12\nMy Study Group, pib_india'), ['PIB_India', 'upscnotes', 'My Study Group'])
     def test_paper_copies(self):
-        for n in ['The Hindu Delhi 25-12-2026.pdf', 'TH_e-paper_25Dec.pdf', 'Indian_Express_25.pdf', 'TOI-Chennai.pdf', 'the.hindu.pdf', 'ET Delhi 25-12-2026.pdf', 'TH_25.12.2026.pdf']: self.assertTrue(C.paper_copy(n), n)
+        for n in ['The Hindu Delhi 25-12-2026.pdf', 'TH_e-paper_25Dec.pdf', 'Indian_Express_25.pdf', 'TOI-Chennai.pdf', 'the.hindu.pdf', 'ET Delhi 25-12-2026.pdf', 'TH_25.12.2026.pdf', 'WSJ-25-12.pdf', 'The Economist 20 Dec.pdf']: self.assertTrue(C.paper_copy(n), n)
         self.assertTrue(C.paper_copy('25-12-2026.pdf', 'The Hindu, Delhi edition')); self.assertTrue(C.paper_copy('Indian Express 25 Dec.pdf', 'join for notes'))
-        for n in ['The Hindu Analysis 25 Dec.pdf', 'Polity notes.pdf', 'Monthly current affairs November.pdf', 'Economic Survey.pdf', 'Hinduism in Art.pdf', 'ET analysis 25 Dec.pdf', 'Et tu Brute.pdf']: self.assertFalse(C.paper_copy(n), n)
+        for n in ['The Hindu Analysis 25 Dec.pdf', 'Polity notes.pdf', 'Monthly current affairs November.pdf', 'Economic Survey.pdf', 'Hinduism in Art.pdf', 'ET analysis 25 Dec.pdf', 'Et tu Brute.pdf', 'Notes for an economist.pdf', 'WSJ summary 25 Dec.pdf']: self.assertFalse(C.paper_copy(n), n)
     def test_reads_forwards_and_leaves_out(self):
         a = chan('Notes', 'upscnotes', msgs=[msg(pdf='Polity notes.pdf'), msg(pdf='The Hindu 25 Dec.pdf'), msg('Cabinet approves a new policy for river basins'), msg('Batch starts Monday, 50% off, enrol today'), msg(pdf='Old notes.pdf', hours=60)])
         f = go(Fake([a]), ['upscnotes']); self.assertEqual(len(f.fwd), 1); self.assertEqual(f.fwd[0][1], [a.msgs[0].id]); t = f.sent[0][1]

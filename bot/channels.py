@@ -14,13 +14,13 @@ from datetime import datetime, timedelta, timezone
 MARK = '#air1portal'
 MAX_FILES, MAX_POSTS, MAX_HOURS = 15, 6, 48
 
-PAPERS = re.compile(r'\b(the[ ._-]?hindu|business[ ._-]?line|indian[ ._-]?express|financial[ ._-]?express|times[ ._-]?of[ ._-]?india|toi|hindustan[ ._-]?times|economic[ ._-]?times|business[ ._-]?standard|live[ ._-]?mint|mint|the[ ._-]?telegraph|deccan[ ._-]?(herald|chronicle)|the[ ._-]?tribune|the[ ._-]?pioneer|the[ ._-]?statesman|dainik[ ._-]?\w+|amar[ ._-]?ujala|jansatta|dinamalar|dinamani|dina[ ._-]?thanthi|malayala[ ._-]?manorama|mathrubhumi|eenadu|e ?papers?|news ?papers?)\b', re.I)
+PAPERS = re.compile(r'\b(the[ ._-]?hindu|business[ ._-]?line|indian[ ._-]?express|financial[ ._-]?express|times[ ._-]?of[ ._-]?india|toi|hindustan[ ._-]?times|economic[ ._-]?times|business[ ._-]?standard|live[ ._-]?mint|mint|the[ ._-]?telegraph|deccan[ ._-]?(herald|chronicle)|the[ ._-]?tribune|the[ ._-]?pioneer|the[ ._-]?statesman|dainik[ ._-]?\w+|amar[ ._-]?ujala|jansatta|dinamalar|dinamani|dina[ ._-]?thanthi|malayala[ ._-]?manorama|mathrubhumi|eenadu|wall ?street ?journal|wsj|new ?york ?times|nyt|financial ?times|washington ?post|the guardian|the economist|bloomberg businessweek|e ?papers?|news ?papers?)\b', re.I)
 NOTES = re.compile(r'\b(analysis|summary|summaries|notes?|vocab\w*|compilation|gist|quiz|mcqs?|questions?|test|answers?|hand ?written|mind ?maps?|current affairs|magazine|monthly|syllabus)\b', re.I)
 ADS = re.compile(r'\b(discount|coupon|enrol|enroll|admissions? open|batch starts|limited seats|buy now|promo|paid course|whatsapp|giveaway|referral|\d+% off)\b', re.I)
 
 
 # Short names count only at the start of a file name that also carries a date: 'ET Delhi 25-12-2026.pdf'.
-SHORT = re.compile(r'^(et|th|ie|toi|ht|bs|bl|fe|dh)\b.*\b\d{1,2}\b', re.I)
+SHORT = re.compile(r'^(et|th|ie|toi|ht|bs|bl|fe|dh|ft)\b.*\b\d{1,2}\b', re.I)
 
 
 def spaced(s):
