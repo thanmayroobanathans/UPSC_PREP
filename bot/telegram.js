@@ -5,7 +5,7 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 
 async function call(token, method, body) {
   for (let k = 0; ; k++) {
-    let j; try { const r = await fetch(`https://api.telegram.org/bot${token}/${method}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(30000) }); j = await r.json() } catch { j = { ok: false, description: 'Telegram could not be reached' } }
+    let j; try { const r = await fetch(`https://api.telegram.org/bot${token}/${method}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(45000) }); j = await r.json() } catch { j = { ok: false, description: 'Telegram could not be reached' } }
     if (j.ok) return j.result; if (j.parameters?.retry_after != null && k < 3) { await wait((j.parameters.retry_after + 1) * 1000); continue } throw new Error(`Telegram ${method}: ${j.description}`);
   }
 }

@@ -78,9 +78,9 @@ It sends headlines and links. It does not download or share newspaper PDFs, whic
 1. In Telegram, open **@BotFather**, send `/newbot`, and copy the token it gives you.
 2. In this repository: Settings, Secrets and variables, Actions, New repository secret. Name it `TELEGRAM_BOT_TOKEN` and paste the token. Never put the token in a file or a chat.
 3. Open your new bot in Telegram and press **Start**.
-4. In the Actions tab, open **daily news** and press **Run workflow**. The bot replies with your chat id.
+4. In the Actions tab, open **daily news** and press **Run workflow**. The bot waits up to five minutes for your message, then replies with your chat id and today's news.
 5. Save that number as a second secret, `TELEGRAM_CHAT_ID`. For more people, separate the ids with commas.
-6. Run the workflow again. From tomorrow it runs by itself.
+6. That is all. It runs by itself every morning.
 
 If a paper refuses GitHub's servers, the run log says which feed was skipped and the rest still arrive. To see the messages without sending them: `node bot/daily.js --dry`. To change sources or topics, edit `bot/feeds.js`.
 

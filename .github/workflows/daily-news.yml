@@ -3,20 +3,22 @@ on:
   schedule:
     - cron: '11 1 * * *' # 6:41 am in India. GitHub can start scheduled runs late.
   workflow_dispatch:
+  push:
+    paths: ['bot/**'] # a change to the bot only runs the setup step, which stops at once if a chat id is saved
 permissions:
   contents: write
 concurrency: daily-news
 jobs:
   send:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Read the papers and send to Telegram
-        run: node bot/daily.js
+        run: node bot/daily.js ${{ github.event_name == 'push' && '--setup' || '' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

@@ -1,5 +1,5 @@
 const test = require('node:test'), assert = require('node:assert/strict'), fs = require('fs'), path = require('path');
-const D = require('../bot/digest.js'), T = require('../bot/telegram.js'), { FEEDS } = require('../bot/feeds.js'), { forDay, ist } = require('../bot/daily.js');
+const D = require('../bot/digest.js'), T = require('../bot/telegram.js'), { FEEDS } = require('../bot/feeds.js'), { forDay, ist, findChats, idMessage } = require('../bot/daily.js');
 const { MCQ } = new Function(fs.readFileSync(path.join(__dirname, '../data.js'), 'utf8') + ';return { MCQ }')();
 const now = Date.parse('2026-12-24T06:41:00+05:30'), S = (title, o = {}) => ({ title, about: '', url: 'https://example.com/' + encodeURIComponent(title), at: now - 36e5, source: 'Paper A', weight: 0, ...o }); // invented headlines
 
@@ -37,3 +37,9 @@ test('sending retries when told to wait and never leaks the token', async () => 
   try { assert.equal(await T.call('SECRET', 'sendMessage', { text: 'x' }), 1); assert.equal(seen.length, 2); await assert.rejects(T.call('SECRET', 'sendMessage', {}), e => !/SECRET/.test(e.message) && /blocked/.test(e.message)) } finally { globalThis.fetch = real }
 });
 test('feeds are https and unique', () => { assert.ok(FEEDS.every(f => f[1].startsWith('https://'))); assert.equal(new Set(FEEDS.map(f => f[1])).size, FEEDS.length) });
+test('setup waits for a first message and only answers private chats', async () => {
+  const real = globalThis.fetch; let n = 0; const chat = (id, type) => ({ message: { chat: { id, type } } });
+  globalThis.fetch = async () => ({ json: async () => ({ ok: true, result: ++n < 3 ? [] : [chat(7, 'private'), chat(7, 'private'), chat(-5, 'group'), {}] }) });
+  try { assert.deepEqual(await findChats('T', 30), [7]); assert.equal(n, 3); n = -99; assert.deepEqual(await findChats('T', 0), []) } finally { globalThis.fetch = real }
+  assert.match(idMessage(7), /Your chat id is 7/);
+});
