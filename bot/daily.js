@@ -4,7 +4,7 @@
    With a token but no chat id, it waits for a message to the bot, then answers with the chat id to save and today's news.
      node bot/daily.js --setup   the same, but does nothing once a chat id is saved */
 const fs = require('fs'), path = require('path'), root = path.join(__dirname, '..');
-const { load, digest } = require('./digest.js'), T = require('./telegram.js');
+const { load, digest, addToLog } = require('./digest.js'), T = require('./telegram.js');
 const { QS, MCQ, SYL } = new Function(fs.readFileSync(path.join(root, 'data.js'), 'utf8') + ';return { QS, MCQ, SYL }')();
 const ist = d => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(d); // yyyy-mm-dd in India
 
@@ -24,7 +24,9 @@ const idMessage = id => `Your chat id is ${id}\n\nSave it so the news comes ever
 async function main() {
   const dry = process.argv.includes('--dry'), setup = process.argv.includes('--setup'), token = process.env.TELEGRAM_BOT_TOKEN?.trim(), chat = process.env.TELEGRAM_CHAT_ID?.trim(), now = Date.now(), date = ist(now);
   const d = digest(await load(), now), day = forDay(date), text = new Intl.DateTimeFormat('en-IN', { timeZone: 'Asia/Kolkata', dateStyle: 'full' }).format(now);
-  if (d.read) { fs.mkdirSync(path.join(root, 'news'), { recursive: true }); fs.writeFileSync(path.join(root, 'news/today.json'), JSON.stringify({ date, items: d.items }, null, 1) + '\n') }
+  if (d.read) { fs.mkdirSync(path.join(root, 'news'), { recursive: true }); fs.writeFileSync(path.join(root, 'news/today.json'), JSON.stringify({ date, items: d.items }, null, 1) + '\n');
+    const f = path.join(root, `news/${date.slice(0, 7)}.json`); let old = []; try { old = JSON.parse(fs.readFileSync(f, 'utf8')) } catch { }
+    const all = addToLog(old, d.log, date); fs.writeFileSync(f, '[\n' + all.map(x => JSON.stringify(x)).join(',\n') + '\n]\n'); console.log(`News log for ${date.slice(0, 7)}: ${all.length} stories`) }
   console.log(`${date}: read ${d.read}, fresh ${d.fresh}, picked ${d.items.length}`);
   const msgs = [...T.newsMessages(d, text), T.questionMessage(day.question, SYL.find(p => p.k === day.question[0]).name)];
   if (dry) { console.log('\n' + msgs.join('\n\n----\n\n')); day.polls.forEach(p => console.log('\nPOLL', JSON.stringify(T.pollBody(p)))); return }

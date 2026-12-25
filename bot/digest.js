@@ -25,7 +25,8 @@ function digest(stories, now, { hours = 26, max = 12, per = 5 } = {}) {
   for (const s of list) { const m = kept.find(k => k.url === s.url || same(k, s) > .42); if (!m) kept.push({ ...s, also: [] }); else if (m.source.split(',')[0] !== s.source.split(',')[0] && !m.also.includes(s.source.split(',')[0])) { m.also.push(s.source.split(',')[0]); m.score += 3 } }
   kept.sort((a, b) => b.score - a.score); const n = {}, tn = {}, out = [];
   for (const s of kept) { if (out.length >= max) break; if (s.score < 4 || (n[s.paper] || 0) >= per || (tn[s.topic] || 0) >= 2) continue; n[s.paper] = (n[s.paper] || 0) + 1; tn[s.topic] = (tn[s.topic] || 0) + 1; out.push({ title: s.title, url: s.url, source: s.source, paper: s.paper, topic: s.topic, also: s.also }) }
-  return { items: out, read: stories.length, fresh: fresh.length };
+  const log = kept.filter(s => s.score >= 4).map(s => ({ title: s.title, url: s.url, source: s.source.split(',')[0], paper: s.paper, topic: s.topic }));
+  return { items: out, log, read: stories.length, fresh: fresh.length };
 }
 
 async function load(log = console.log) {
@@ -34,4 +35,6 @@ async function load(log = console.log) {
     return [];
   })); return r.flat();
 }
-module.exports = { parse, classify, digest, load, clean, toks };
+// The news log: one file a month, one short line a story, newest first. The portal searches it.
+const addToLog = (old, log, date) => { const seen = new Set(old.map(x => x.u)); return [...log.filter(s => !seen.has(s.url)).map(s => ({ d: date, t: s.title, u: s.url, s: s.source, p: s.paper, k: s.topic })), ...old] };
+module.exports = { parse, classify, digest, load, clean, toks, addToLog };

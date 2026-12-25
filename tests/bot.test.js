@@ -43,3 +43,7 @@ test('setup waits for a first message and only answers private chats', async () 
   try { assert.deepEqual(await findChats('T', 30), [7]); assert.equal(n, 3); n = -99; assert.deepEqual(await findChats('T', 0), []) } finally { globalThis.fetch = real }
   assert.match(idMessage(7), /Your chat id is 7/);
 });
+test('the news log grows without repeats, newest first', () => {
+  const { addToLog } = require('../bot/digest.js'), s = (u, t) => ({ url: u, title: t, source: 'PIB', paper: 'gs2', topic: 'Health' }), a = addToLog([], [s('https://a', 'A')], '2026-12-24'), b = addToLog(a, [s('https://a', 'A again'), s('https://b', 'B')], '2026-12-25');
+  assert.deepEqual(b.map(x => [x.d, x.t]), [['2026-12-25', 'B'], ['2026-12-24', 'A']]);
+});

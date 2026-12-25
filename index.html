@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AIR 1 portal</title>
-<meta name="claude:search" content="A UPSC Civil Services preparation portal: sit real UPSC Prelims papers on an OMR sheet and have them marked with the official key, a mistake book with spaced retests, topics ranked by how often UPSC asks them and how often you miss them, real Mains questions by syllabus topic with marking by Claude, recall checks, revision cards, a current affairs log, AIR 1 marksheets, a mock interview board and a study plan for IAS, IPS and IFS aspirants.">
+<meta name="claude:search" content="A UPSC Civil Services preparation portal: sit real UPSC Prelims papers on an OMR sheet and have them marked with the official key, a mistake book with spaced retests, topics ranked by how often UPSC asks them and how often you miss them, real Mains questions by syllabus topic with marking by Claude, recall checks, a library that answers from research papers, Wikipedia, the Constitution and World Bank figures with a source for each sentence, revision cards, a current affairs log, AIR 1 marksheets, a mock interview board and a study plan for IAS, IPS and IFS aspirants.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..100,400..800&family=Mukta:wght@400;500;700&display=swap">
 <style>
@@ -68,6 +68,10 @@ nav a{flex:none;font:600 16px/1 var(--head);color:var(--ink);text-decoration:non
 .lad.wide:has(button){grid-template-columns:minmax(150px,1.1fr) minmax(0,1fr) 78px auto}.lad.dim{grid-template-columns:minmax(120px,190px) minmax(0,1fr) 62px}.bar.mid{position:relative}.bar.mid::after{content:'';position:absolute;left:25%;top:0;bottom:0;width:2px;background:var(--pen)}
 .steps{margin:8px 0 14px;padding-left:22px}.steps li{padding:3px 0}
 #sess{position:sticky;bottom:0;z-index:6;background:var(--ink);color:var(--bg);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:8px max(16px,calc((100vw - 1240px)/2),4vw) calc(8px + env(safe-area-inset-bottom))}#sess:empty{display:none}#sess span{flex:1 1 200px;line-height:1.25}#sess .quiet{color:inherit}
+/* library */
+.ans p{margin:0 0 12px;max-width:none;font-size:17px}.ct{font:600 12px/1 var(--head);vertical-align:super;margin-left:3px;text-decoration:none;border:1px solid var(--pen);border-radius:8px;padding:1px 5px}.none,.figure{text-decoration:underline dotted 2px var(--no);text-underline-offset:4px}.tally{border-top:1px solid var(--rule);padding-top:10px}
+.srcs{padding-left:26px;margin:6px 0}.srcs li{padding:7px 0;overflow-wrap:anywhere}.srcs .un{opacity:.75}details summary{cursor:pointer;min-height:44px;font:600 16px/44px var(--head)}.off{margin-top:12px}.off a{white-space:nowrap}.steps2{margin:0;padding-left:20px}
+.figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr));gap:0 28px;margin-top:12px}.figs a{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--field);color:inherit;text-decoration:none;line-height:1.25}.figs b{font-size:18px}.figs small{display:block}.figs a:hover span{text-decoration:underline}
 /* answer sheet */
 .omrbar{position:sticky;top:45px;z-index:4;background:var(--bg);border-bottom:1.5px solid var(--rule);display:flex;gap:14px;align-items:center;justify-content:space-between;padding:8px max(16px,calc((100vw - 1240px)/2),4vw)}.omrbar .clock{font-size:26px}
 .sheets{columns:340px auto;column-gap:40px;padding-top:20px}.sheets>div{break-inside:avoid;margin-bottom:20px}.sheets h3{font-size:16px;font-weight:600;color:var(--soft)}
@@ -86,12 +90,13 @@ nav a{flex:none;font:600 16px/1 var(--head);color:var(--ink);text-decoration:non
 </style>
 <main id="main"><section class="band field"><h1>Road to AIR 1</h1><p>Opening your sheet.</p></section></main>
 <div id="sess"></div>
-<footer class="band field"><p class="soft" style="color:inherit;max-width:90ch;margin:0">Dates and rules come from UPSC notices as reported in 2026. General cut-offs: UPSC figures as reported by exam sites. Check every date on <a href="https://upsc.gov.in">upsc.gov.in</a> before you act on it. AIR 1 marks: UPSC marksheets as compiled by <a href="https://lotusarise.com/upsc/upsc-toppers/upsc-topper-marksheet/">LotusArise</a>. Past papers open on UPSC's own site and are not copied here. Answer letters come from scans of UPSC's keys (Series A; 2026 is the provisional key). Topic tags and the short labels on Mains questions were made for this portal, not by UPSC.</p></footer>
+<footer class="band field"><p class="soft" style="color:inherit;max-width:90ch;margin:0">Dates and rules come from UPSC notices as reported in 2026. General cut-offs: UPSC figures as reported by exam sites. Check every date on <a href="https://upsc.gov.in">upsc.gov.in</a> before you act on it. AIR 1 marks: UPSC marksheets as compiled by <a href="https://lotusarise.com/upsc/upsc-toppers/upsc-topper-marksheet/">LotusArise</a>. Past papers open on UPSC's own site and are not copied here. Answer letters come from scans of UPSC's keys (Series A; 2026 is the provisional key). Topic tags and the short labels on Mains questions were made for this portal, not by UPSC. Library passages come from <a href="https://en.wikipedia.org">Wikipedia</a> and <a href="https://en.wikisource.org">Wikisource</a> (CC BY-SA), <a href="https://openalex.org">OpenAlex</a> (CC0) and the <a href="https://data.worldbank.org">World Bank</a> (CC BY 4.0).</p></footer>
 <script src="config.js"></script>
 <script src="cloud.js"></script>
 <script src="data.js"></script>
 <script src="papers.js"></script>
 <script src="mastery.js"></script>
+<script src="library.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

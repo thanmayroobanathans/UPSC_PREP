@@ -21,6 +21,7 @@ For a public link, turn on GitHub Pages: Settings, Pages, Deploy from a branch, 
 | Mains answers | 474 real GS questions of 2021 to 2026, indexed by syllabus topic; timed writing; marking on five parts of the answer; rewrite the weakest part |
 | Mistakes | Every miss, why you missed it, and retests after 3, 10 and 30 days until it is right three times running |
 | Syllabus | For each topic: what UPSC asked, where to read it, recall from memory with a check, then a test |
+| Library | Ask anything. It searches research papers, Wikipedia, the Constitution, World Bank figures and the news log, answers only from what it found, and checks each sentence |
 | Revision, Current affairs | Cards and topics on a widening schedule; a log tied to the syllabus |
 | Marks | Mock scores against ten years of AIR 1 marksheets |
 | Interview, Plan | Mock board, phases, books, optional subject, backup |
@@ -62,15 +63,31 @@ If sign-in fails inside another app, such as Telegram's own browser, open the si
 - Topic tags, and the short labels on Mains questions, were made for this portal by reading the papers. UPSC does not publish either. If a tag looks wrong, change it in `papers.js`.
 - UPSC may move its files. If a link breaks, find the new one on its [question paper page](https://upsc.gov.in/examinations/previous-question-papers) and edit the address.
 
+## The library
+
+`library.js` searches live from the reader's own browser. No copy of these collections is kept here, and none needs a key.
+
+| Shelf | Size | Used for |
+| --- | --- | --- |
+| [OpenAlex](https://openalex.org) | over 300 million research works | abstracts of papers cited at least three times |
+| [Wikipedia](https://en.wikipedia.org) | the whole English edition | background, picked paragraph by paragraph |
+| [Wikisource](https://en.wikisource.org) | the Constitution, 2020 print | the exact text of the Articles in question |
+| [World Bank](https://data.worldbank.org) | 28 figures for India | the newest value, with its year |
+| News log | every syllabus story the bot has read | what has been in the news |
+
+How an answer is made: the AI turns your question into searches, the passages that fit best are picked by word match (BM25), and the AI writes from those passages only, naming one for each sentence. Then plain code, not the AI, checks the result. A sentence with no source, or with a figure its source does not show, is underlined. The check covers figures, not meaning, so open the link before you rely on a line.
+
+Without an AI key you still get the passages. OpenAlex allows about 100 free searches a day for each internet connection. In the claude.ai copy, Claude searches the web instead.
+
 ## The morning newspaper bot
 
-Every day at about 6:41 am in India, GitHub Actions runs `bot/daily.js`. It reads the public feeds of The Hindu, The Economic Times, The Wall Street Journal (world news), PIB and RBI, drops sport, crime and party quarrels, merges repeats, ranks what is left by how well it fits the syllabus, and sends you:
+Every day at about 6:41 am in India, GitHub Actions runs `bot/daily.js`. It reads the public feeds of The Hindu, The Economic Times, BusinessLine, Mint, The Wall Street Journal, BBC, The Diplomat, LiveLaw, Mongabay India, Carbon Brief, UN News, NASA, PIB and RBI, drops sport, crime and party quarrels, merges repeats, ranks what is left by how well it fits the syllabus, and sends you:
 
 - up to 12 stories sorted by GS paper, with links
 - one Mains question, with the points hidden until you tap
 - three Prelims quiz polls
 
-It sends headlines and links. It does not download or share newspaper PDFs, which are copyrighted. The same list appears under Current affairs in the portal.
+It sends headlines and links. It does not download or share newspaper PDFs, which are copyrighted. The same list appears under Current affairs in the portal, and every story that fits the syllabus is added to a monthly log in `news/`, which the Library searches.
 
 ### Set it up once
 
