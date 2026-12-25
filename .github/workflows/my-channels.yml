@@ -1,0 +1,27 @@
+name: my channels
+on:
+  schedule:
+    - cron: '21 1 * * *' # 6:51 am in India. GitHub can start scheduled runs late.
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: my-channels
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --require-hashes -r bot/requirements.txt
+      - name: Read my channels into Saved Messages
+        run: python bot/channels.py
+        env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION: ${{ secrets.TG_SESSION }}
+          TG_CHANNELS: ${{ secrets.TG_CHANNELS }}

@@ -84,6 +84,30 @@ It sends headlines and links. It does not download or share newspaper PDFs, whic
 
 If a paper refuses GitHub's servers, the run log says which feed was skipped and the rest still arrive. To see the messages without sending them: `node bot/daily.js --dry`. To change sources or topics, edit `bot/feeds.js`.
 
+## Your Telegram channels
+
+A bot can only read channels it has been made an admin of. To read the channels you follow, `bot/channels.py` logs in as you. Every morning at about 6:51 am in India it reads the channels you list and puts a digest in your **Saved Messages**: new posts, and PDFs such as notes, compilations and government documents.
+
+It never joins a channel, never writes to anyone but you, and leaves alone channels whose owner has switched forwarding off. It leaves out copies of newspapers' paid e-papers, unless the channel has Telegram's verified mark. For the full paper as a PDF, use the paper's own e-paper subscription.
+
+### Set it up once (works on an Android phone)
+
+1. Open <https://my.telegram.org>, sign in, choose **API development tools** and create an app. Note the API id and hash.
+2. In Termux:
+   ```
+   pkg install python git
+   git clone <this repository's address>
+   cd air1-portal
+   python -m venv ~/tg && . ~/tg/bin/activate
+   pip install -r bot/requirements.txt
+   python bot/login.py
+   ```
+   Type your phone number and the login code there. It prints a session key.
+3. In this repository: Settings, Secrets and variables, Actions. Add four secrets: `TG_API_ID`, `TG_API_HASH`, `TG_SESSION` (the key) and `TG_CHANNELS` (for example `@one_channel, https://t.me/another, My private group`).
+4. Actions, **my channels**, Run workflow.
+
+**The session key opens your whole Telegram account.** Keep it only in GitHub's secrets, and do not give anyone else write access to this repository, because they could read it. To cancel it: Telegram, Settings, Devices, "AIR 1 portal", Terminate.
+
 ## Sources
 
 AIR 1 marks: UPSC marksheets as compiled by [LotusArise](https://lotusarise.com/upsc/upsc-toppers/upsc-topper-marksheet/). Cut-offs and candidate numbers: UPSC figures as reported by exam sites in 2026. Exam dates after 2027 are estimates. Check everything that matters on [upsc.gov.in](https://upsc.gov.in).
