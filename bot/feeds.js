@@ -1,4 +1,5 @@
 // Public RSS feeds. Each story is stored and sent as a headline, a link and a syllabus tag, never as article text or a newspaper PDF.
+// The Indian Express is not here because its site refuses requests from GitHub's servers (HTTP 403 on 25 Dec 2026).
 // [source, address, starting weight]
 module.exports.FEEDS = [
   ['The Hindu, Editorial', 'https://www.thehindu.com/opinion/editorial/feeder/default.rss', 3],
@@ -7,9 +8,6 @@ module.exports.FEEDS = [
   ['The Hindu, Economy', 'https://www.thehindu.com/business/Economy/feeder/default.rss', 1],
   ['The Hindu, World', 'https://www.thehindu.com/news/international/feeder/default.rss', 0],
   ['The Hindu, Science', 'https://www.thehindu.com/sci-tech/feeder/default.rss', .5],
-  ['Indian Express, Explained', 'https://indianexpress.com/section/explained/feed/', 2.5],
-  ['Indian Express, Editorial', 'https://indianexpress.com/section/opinion/editorials/feed/', 2.5],
-  ['Indian Express', 'https://indianexpress.com/section/india/feed/', 0],
   ['The Economic Times, Economy', 'https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms', 1],
   ['PIB', 'https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=3', .5],
   ['RBI', 'https://rbi.org.in/pressreleases_rss.xml', 0],
@@ -17,10 +15,10 @@ module.exports.FEEDS = [
 
 // [paper, syllabus line, words that point to it]. A leading * marks a strong word, worth double.
 module.exports.TAGS = [
-  ['gs2', 'Judiciary', '*supreme court|*high court|*constitution bench|judgment|verdict|judiciary|collegium|chief justice of india|*pil'],
+  ['gs2', 'Judiciary', '*supreme court|*high court|*constitution bench|judgment|verdict|judiciary|collegium|chief justice of india|\\bpil\\b|public interest litigation'],
   ['gs2', 'Constitution and rights', '*constitution|constitutional|*fundamental right|*article \\d+|preamble|amendment bill|*basic structure|right to privacy|free speech|personal liberty|sedition'],
   ['gs2', 'Parliament and legislatures', '*parliament|lok sabha|rajya sabha|speaker|standing committee|joint committee|private member|question hour|money bill|legislative assembly|ordinance|\\bbill\\b'],
-  ['gs2', 'Federalism', '*federal|*governor|centre-state|gst council|*finance commission|inter-state|river water dispute|cauvery|president\'s rule|delimitation|devolution|special status'],
+  ['gs2', 'Federalism', '*federal|*governor|centre-state|gst council|*finance commission|inter-state|river water dispute|cauvery|president\'s rule|*delimitation|devolution|special status'],
   ['gs2', 'Elections and representation', '*election commission|electoral roll|electoral bond|one nation one election|anti-defection|model code|\\bevm|\\bsir\\b'],
   ['gs2', 'Local government', '*panchayat|gram sabha|municipal corporation|urban local bod'],
   ['gs2', 'Governance and transparency', '*right to information|\\brti\\b|e-governance|digital public infrastructure|aadhaar|\\bcag\\b|lokpal|civil service|vigilance commission|data protection'],

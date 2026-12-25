@@ -10,6 +10,7 @@ test('reads RSS with CDATA, entities, bad links and missing dates', () => {
 test('tags stories with the right paper', () => {
   for (const [t, p] of [['Supreme Court sets aside tribunal order', 'gs2'], ['Reserve Bank holds repo rate as inflation cools', 'gs3'], ['UNESCO lists new heritage site', 'gs1'], ['Ethics panel flags conflict of interest', 'gs4'], ['Cyclone warning for the east coast', 'gs3'], ['Finance Commission submits report', 'gs2']]) assert.equal(D.classify(S(t))?.paper, p, t);
   assert.equal(D.classify(S('Local bakery wins prize')), null);
+  assert.notEqual(D.classify(S('Pilot project for artists'))?.topic, 'Judiciary'); assert.equal(D.classify(S('PIL seeks audit of dams')).topic, 'Judiciary'); assert.equal(D.classify(S('Delimitation and the political voice of tribal areas')).topic, 'Federalism');
 });
 test('drops noise, old and non-English stories; merges repeats across papers', () => {
   const d = D.digest([S('Reserve Bank holds repo rate steady at policy review'), S('RBI: Reserve Bank holds repo rate steady', { source: 'Paper B', url: 'https://b.in/1' }), S('Supreme Court hears cricket board case'), S('Parliament passes data protection bill', { at: now - 40 * 36e5 }), S('सर्वोच्च न्यायालय का फैसला'), S('Climate summit agrees carbon rules'), S('Governor returns bill to assembly', { at: null })], now);
