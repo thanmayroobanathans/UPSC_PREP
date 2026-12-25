@@ -19,6 +19,10 @@ NOTES = re.compile(r'\b(analysis|summary|summaries|notes?|vocab\w*|compilation|g
 ADS = re.compile(r'\b(discount|coupon|enrol|enroll|admissions? open|batch starts|limited seats|buy now|promo|paid course|whatsapp|giveaway|referral|\d+% off)\b', re.I)
 
 
+# Short names count only at the start of a file name that also carries a date: 'ET Delhi 25-12-2026.pdf'.
+SHORT = re.compile(r'^(et|th|ie|toi|ht|bs|bl|fe|dh)\b.*\b\d{1,2}\b', re.I)
+
+
 def spaced(s):
     return re.sub(r'[_\W]+', ' ', s or '')
 
@@ -35,10 +39,16 @@ def wanted(raw):
     return out
 
 
+def paper_channel(entity):
+    """A channel named after a newspaper or e-paper that Telegram has not verified as the publisher's own."""
+    t = spaced(getattr(entity, 'title', ''))
+    return not getattr(entity, 'verified', False) and bool(PAPERS.search(t)) and not NOTES.search(t)
+
+
 def paper_copy(name, caption=''):
     """True for a copy of a newspaper itself. Someone's own notes about a newspaper are fine."""
-    n, c = spaced(name), spaced(caption)
-    if PAPERS.search(n):
+    n, c = spaced(name).strip(), spaced(caption)
+    if PAPERS.search(n) or SHORT.search(n):
         return not NOTES.search(n)
     return bool(PAPERS.search(c)) and not NOTES.search(n + ' ' + c)
 
@@ -79,16 +89,17 @@ async def find(client, names):
 
 async def collect(client, entity, since):
     r = {'entity': entity, 'files': [], 'posts': [], 'papers': 0, 'locked': bool(getattr(entity, 'noforwards', False))}
+    copies = paper_channel(entity)
     async for m in client.iter_messages(entity, limit=300):
         if m.date <= since:
             break
         f, text = getattr(m, 'file', None), m.message or ''
         if f is not None and (f.mime_type == 'application/pdf' or (f.name or '').lower().endswith('.pdf')):
-            if paper_copy(f.name, text) and not getattr(entity, 'verified', False):
+            if (paper_copy(f.name, text) and not getattr(entity, 'verified', False)) or (copies and not NOTES.search(spaced(f.name))):
                 r['papers'] += 1
             else:
                 r['files'].append((m.id, f.name or headline(text) or 'PDF', bool(getattr(m, 'noforwards', False))))
-        elif text and not ADS.search(text) and headline(text):
+        elif text and not copies and not ADS.search(text) and headline(text):
             r['posts'].append((m.id, headline(text)))
     return r
 

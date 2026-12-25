@@ -65,7 +65,7 @@ These are judgement calls, not data. Change them in `engine.js` or on the page.
 
 ## The morning newspaper bot
 
-Every day at about 6:41 am in India, GitHub Actions runs `bot/daily.js`. It reads the public feeds of The Hindu, The Indian Express, PIB and RBI, drops sport, crime and party quarrels, merges repeats, ranks what is left by how well it fits the syllabus, and sends you:
+Every day at about 6:41 am in India, GitHub Actions runs `bot/daily.js`. It reads the public feeds of The Hindu, The Indian Express, The Economic Times, PIB and RBI, drops sport, crime and party quarrels, merges repeats, ranks what is left by how well it fits the syllabus, and sends you:
 
 - up to 12 stories sorted by GS paper, with links
 - one Mains question, with the points hidden until you tap
@@ -88,7 +88,7 @@ If a paper refuses GitHub's servers, the run log says which feed was skipped and
 
 A bot can only read channels it has been made an admin of. To read the channels you follow, `bot/channels.py` logs in as you. Every morning at about 6:51 am in India it reads the channels you list and puts a digest in your **Saved Messages**: new posts, and PDFs such as notes, compilations and government documents.
 
-It never joins a channel, never writes to anyone but you, and leaves alone channels whose owner has switched forwarding off. It leaves out copies of newspapers' paid e-papers, unless the channel has Telegram's verified mark. For the full paper as a PDF, use the paper's own e-paper subscription.
+It never joins a channel, never writes to anyone but you, and leaves alone channels whose owner has switched forwarding off. It leaves out copies of newspapers' paid e-papers, and channels named after a newspaper, unless the channel has Telegram's verified mark. For the full paper as a PDF, use the paper's own e-paper subscription.
 
 ### Set it up once (works on an Android phone)
 

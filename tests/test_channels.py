@@ -28,13 +28,17 @@ def go(f, names, **k): asyncio.run(C.run(f, names, NOW, say=lambda *_: None, **k
 class T(unittest.TestCase):
     def test_list(self): self.assertEqual(C.wanted('@PIB_India, https://t.me/s/upscnotes/12\nMy Study Group, pib_india'), ['PIB_India', 'upscnotes', 'My Study Group'])
     def test_paper_copies(self):
-        for n in ['The Hindu Delhi 25-12-2026.pdf', 'TH_e-paper_25Dec.pdf', 'Indian_Express_25.pdf', 'TOI-Chennai.pdf', 'the.hindu.pdf']: self.assertTrue(C.paper_copy(n), n)
+        for n in ['The Hindu Delhi 25-12-2026.pdf', 'TH_e-paper_25Dec.pdf', 'Indian_Express_25.pdf', 'TOI-Chennai.pdf', 'the.hindu.pdf', 'ET Delhi 25-12-2026.pdf', 'TH_25.12.2026.pdf']: self.assertTrue(C.paper_copy(n), n)
         self.assertTrue(C.paper_copy('25-12-2026.pdf', 'The Hindu, Delhi edition')); self.assertTrue(C.paper_copy('Indian Express 25 Dec.pdf', 'join for notes'))
-        for n in ['The Hindu Analysis 25 Dec.pdf', 'Polity notes.pdf', 'Monthly current affairs November.pdf', 'Economic Survey.pdf', 'Hinduism in Art.pdf']: self.assertFalse(C.paper_copy(n), n)
+        for n in ['The Hindu Analysis 25 Dec.pdf', 'Polity notes.pdf', 'Monthly current affairs November.pdf', 'Economic Survey.pdf', 'Hinduism in Art.pdf', 'ET analysis 25 Dec.pdf', 'Et tu Brute.pdf']: self.assertFalse(C.paper_copy(n), n)
     def test_reads_forwards_and_leaves_out(self):
         a = chan('Notes', 'upscnotes', msgs=[msg(pdf='Polity notes.pdf'), msg(pdf='The Hindu 25 Dec.pdf'), msg('Cabinet approves a new policy for river basins'), msg('Batch starts Monday, 50% off, enrol today'), msg(pdf='Old notes.pdf', hours=60)])
         f = go(Fake([a]), ['upscnotes']); self.assertEqual(len(f.fwd), 1); self.assertEqual(f.fwd[0][1], [a.msgs[0].id]); t = f.sent[0][1]
         self.assertIn('Polity notes', t); self.assertIn('river basins', t); self.assertIn('1 newspaper copy left out', t); self.assertNotIn('50% off', t); self.assertNotIn('Old notes', t); self.assertIn(C.MARK, t)
+    def test_unofficial_newspaper_channel(self):
+        a = chan('The Daily Something (DS) E-Newspaper', msgs=[msg(pdf='25-12-2026.pdf'), msg('Download the full edition of today from here'), msg(pdf='Budget notes.pdf')])
+        f = go(Fake([a]), [a.title]); self.assertEqual(f.fwd[0][1], [a.msgs[2].id]); self.assertIn('1 newspaper copy left out', f.sent[0][1]); self.assertNotIn('full edition', f.sent[0][1])
+        self.assertFalse(C.paper_channel(chan('Newspaper analysis for UPSC'))); self.assertFalse(C.paper_channel(chan('The Daily Newspaper', verified=True)))
     def test_verified_publisher_passes(self): self.assertEqual(len(go(Fake([chan('Paper', 'paper_official', verified=True, msgs=[msg(pdf='Employment newspaper.pdf')])]), ['paper_official']).fwd), 1)
     def test_respects_forwarding_lock(self):
         a = chan('Locked', noforwards=True, msgs=[msg(pdf='Notes.pdf')]); b = chan('Part', msgs=[msg(pdf='Notes 2.pdf', noforwards=True)]); f = go(Fake([a, b]), ['Locked', 'Part']); self.assertEqual(f.fwd, []); self.assertIn('Notes.pdf', f.sent[0][1])

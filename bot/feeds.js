@@ -10,6 +10,7 @@ module.exports.FEEDS = [
   ['Indian Express, Explained', 'https://indianexpress.com/section/explained/feed/', 2.5],
   ['Indian Express, Editorial', 'https://indianexpress.com/section/opinion/editorials/feed/', 2.5],
   ['Indian Express', 'https://indianexpress.com/section/india/feed/', 0],
+  ['The Economic Times, Economy', 'https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms', 1],
   ['PIB', 'https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=3', .5],
   ['RBI', 'https://rbi.org.in/pressreleases_rss.xml', 0],
 ];
@@ -46,7 +47,7 @@ module.exports.TAGS = [
 ].map(([paper, topic, words]) => ({ paper, topic, words: words.split('|').map(w => ({ k: w[0] === '*' ? 2 : 1, re: new RegExp((/^\*?\\b/.test(w) ? '' : '\\b') + w.replace(/^\*/, ''), 'i') })) }));
 
 // Local crime, sport, film, party quarrels and listings: rarely worth an aspirant's time.
-module.exports.NOISE = /\b(cricket|ipl|football|olympi|bollywood|actor|actress|film|movie|box office|trailer|celebrity|horoscope|lottery|gold price|share price|stock pick|live updates?|news updates|wrapped|look back|year in review|best phones?|review:|in pictures|photos|watch:|murder|rape|stabb|beheaded|kidnap|suicide|assault|shot dead|killed|kills|road accident|dies in|found dead|held for|arrested|slams|hits out|war of words|jibe|mocks|takes a dig|recruitment|admit card|result declared|crossword|quiz|recipe|weather today|traffic|cartoon|letters to the editor|money market operations|auction results?|auction of|treasury bills?|jihad|corrections and clarifications)\b/i;
+module.exports.NOISE = /\b(cricket|ipl|football|olympi|bollywood|actor|actress|film|movie|box office|trailer|celebrity|horoscope|lottery|gold price|share price|stock pick|stocks? to (?:buy|watch)|sensex|nifty|multibagger|small-?caps?|dividend|live updates?|news updates|wrapped|look back|year in review|best phones?|review:|in pictures|photos|watch:|murder|rape|stabb|beheaded|kidnap|suicide|assault|shot dead|killed|kills|road accident|dies in|found dead|held for|arrested|slams|hits out|war of words|jibe|mocks|takes a dig|recruitment|admit card|result declared|crossword|quiz|recipe|weather today|traffic|cartoon|letters to the editor|money market operations|auction results?|auction of|treasury bills?|jihad|corrections and clarifications)\b/i;
 
 // Headlines built around a party or a politician are often about the quarrel, not the policy. They lose points, whichever party it is.
 module.exports.PARTY = /\b(bjp|rss|congress|cong\.|aap|dmk|aiadmk|tmc|trinamool|cpi|shiv sena|ncp|tdp|jd\(u\)|rjd|samajwadi|bsp|modi|rahul|amit shah|kharge|kejriwal|mamata|stalin|himanta|yogi|owaisi|trump)\b/i;
