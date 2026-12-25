@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AIR 1 portal</title>
-<meta name="claude:search" content="A UPSC Civil Services preparation portal: syllabus tracker drawn as a pink OMR sheet, timed answer writing with marking by Claude, prelims objective practice with negative marking, spaced revision, a current affairs log, mock marks compared with ten years of AIR 1 marksheets, a simulator that sits millions of exams to estimate the odds of selection and first rank, a mock interview board and a study plan. An exam tracker and study planner for IAS, IPS and IFS aspirants.">
+<meta name="claude:search" content="A UPSC Civil Services preparation portal: sit real UPSC Prelims papers on an OMR sheet and have them marked with the official key, a mistake book with spaced retests, topics ranked by how often UPSC asks them and how often you miss them, real Mains questions by syllabus topic with marking by Claude, recall checks, revision cards, a current affairs log, AIR 1 marksheets, a mock interview board and a study plan for IAS, IPS and IFS aspirants.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..100,400..800&family=Mukta:wght@400;500;700&display=swap">
 <style>
@@ -50,7 +50,7 @@ nav a{flex:none;font:600 16px/1 var(--head);color:var(--ink);text-decoration:non
 /* syllabus */
 .tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}.tabs button{flex:none}.tabs .num{font-weight:400;margin-left:4px}
 .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:center}.top .t{border:0;text-align:left;padding:8px 0;font:500 16px/1.35 Mukta,sans-serif}.st{display:flex;gap:6px}.st button{width:44px;height:44px;border-radius:50%;padding:0;border-color:var(--rule);font-size:15px;color:var(--rule)}.st button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-@media(max-width:560px){.top{grid-template-columns:minmax(0,1fr)}.st{justify-content:space-between}}
+@media(max-width:560px){.top{grid-template-columns:minmax(0,1fr)}.st{justify-content:flex-start;gap:12px}}
 .det{margin:8px 0 4px;display:grid;gap:10px}.ai{white-space:pre-wrap;background:var(--wash);padding:12px 14px;border-radius:3px;overflow-wrap:anywhere}
 /* answer booklet */
 .sheet{display:grid;grid-template-columns:44px minmax(0,1fr);border:1.5px solid var(--rule);background:var(--bg)}.sheet span{writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;font-size:13px;color:var(--rule);border-left:1.5px solid var(--rule);padding:10px 0;line-height:42px}
@@ -63,10 +63,21 @@ nav a{flex:none;font:600 16px/1 var(--head);color:var(--ink);text-decoration:non
 /* marks */
 .rng{display:grid;grid-template-columns:96px minmax(0,1fr) 78px;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--field)}.rng b{font:600 16px/1.1 var(--head)}.trk{position:relative;height:26px;border-bottom:1.5px solid var(--rule)}.trk i{position:absolute;top:5px;height:14px;background:var(--field);border:1.5px solid var(--rule);border-radius:8px}.trk u{position:absolute;top:1px;width:2px;height:22px;background:var(--rule)}.trk s{position:absolute;top:3px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--ink);border:2px solid var(--bg)}
 .yr{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;padding:4px 0}.yr div{background:var(--field);border-radius:2px;padding:6px 10px;display:flex;justify-content:space-between;gap:8px;font-size:15px;line-height:1.2}.yr b{font-family:var(--head)}
-/* simulator */
-.hist{position:relative;height:210px;background:var(--bg);border:1.5px solid var(--rule);border-radius:3px;margin-bottom:8px}.hist .bars{position:absolute;inset:26px 0 0;display:flex;align-items:flex-end;gap:1px}.hist .bars i{flex:1;background:var(--ink)}.zone{position:absolute;top:0;bottom:0;background:var(--field)}.zone.one{background:color-mix(in srgb,var(--pen) 24%,var(--bg))}.zone span{position:absolute;top:3px;left:4px;font:600 14px/1.2 var(--head);white-space:nowrap}.hist b{position:absolute;top:100%;margin-top:5px;transform:translateX(-50%);font:600 14px/1 var(--head)}
-.lad{display:grid;grid-template-columns:52px minmax(0,1fr) 108px;gap:12px;align-items:center;padding:7px 0;border-top:1px solid var(--field)}.lad.wide{grid-template-columns:148px minmax(0,1fr) 62px}.lad b{font:600 16px/1.2 var(--head)}.lad span{text-align:right}
-.mk{display:flex;gap:10px;align-items:center;border-top:1px solid var(--field);padding:7px 0;font-weight:500}.mk span{flex:1;line-height:1.2}.mk input{width:84px;flex:none}.mk>small{width:46px;flex:none}.conf{gap:6px;margin-top:4px}.conf button{font-size:15px;padding:6px 12px;border-color:var(--rule);font-weight:500}
+/* ranked bars */
+.lad{display:grid;grid-template-columns:52px minmax(0,1fr) 108px;gap:12px;align-items:center;padding:7px 0;border-top:1px solid var(--field)}.lad.wide{grid-template-columns:148px minmax(0,1fr) 88px}.lad .num{white-space:nowrap}.lad b{font:600 16px/1.2 var(--head)}.lad span{text-align:right}
+.lad.wide:has(button){grid-template-columns:minmax(150px,1.1fr) minmax(0,1fr) 78px auto}.lad.dim{grid-template-columns:minmax(120px,190px) minmax(0,1fr) 62px}.bar.mid{position:relative}.bar.mid::after{content:'';position:absolute;left:25%;top:0;bottom:0;width:2px;background:var(--pen)}
+.steps{margin:8px 0 14px;padding-left:22px}.steps li{padding:3px 0}
+#sess{position:sticky;bottom:0;z-index:6;background:var(--ink);color:var(--bg);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;padding:8px max(16px,calc((100vw - 1240px)/2),4vw) calc(8px + env(safe-area-inset-bottom))}#sess:empty{display:none}#sess span{flex:1 1 200px;line-height:1.25}#sess .quiet{color:inherit}
+/* answer sheet */
+.omrbar{position:sticky;top:45px;z-index:4;background:var(--bg);border-bottom:1.5px solid var(--rule);display:flex;gap:14px;align-items:center;justify-content:space-between;padding:8px max(16px,calc((100vw - 1240px)/2),4vw)}.omrbar .clock{font-size:26px}
+.sheets{columns:340px auto;column-gap:40px;padding-top:20px}.sheets>div{break-inside:avoid;margin-bottom:20px}.sheets h3{font-size:16px;font-weight:600;color:var(--soft)}
+.oqs{list-style:none;margin:0;padding:0}.oq{display:grid;grid-template-columns:30px auto minmax(0,1fr);gap:12px;align-items:center;padding:4px 0;border-top:1px solid var(--field)}.oqs.wide .oq{grid-template-columns:86px auto minmax(0,110px) auto}
+.bb{display:flex;gap:8px}.bb button{width:42px;height:42px;min-height:0;padding:0;border-radius:50%;border-color:var(--rule);color:var(--rule);font-size:15px}.bb button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}.bb button:disabled{opacity:1}.bb .key{border-color:var(--ok);color:var(--ok);box-shadow:0 0 0 2px var(--ok)}.oq.no [aria-pressed=true],.box .bb [aria-pressed=true]:disabled:not(.key){background:var(--no);border-color:var(--no);color:var(--bg)}.oq.ok [aria-pressed=true],.box .bb .key[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.sure{border:0;padding:4px 2px;min-height:42px;font:500 14px/1.15 Mukta,sans-serif;color:var(--soft);text-align:left}.lk{font-size:15px}
+.paper{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center}.paper>b{font-size:22px}
+.miss{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,210px);gap:6px 18px;align-items:center}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.top .t{display:flex;gap:10px;align-items:flex-start}.top .t .b{flex:none;margin-top:3px}.btn{display:inline-flex;align-items:center;text-decoration:none}
+@media(max-width:600px){.miss{grid-template-columns:minmax(0,1fr) auto}.miss label{grid-column:1/-1}.oqs.wide .oq{grid-template-columns:minmax(0,1fr) auto}.lad.wide:has(button){grid-template-columns:minmax(0,1fr) auto auto}.lad.wide:has(button) .bar{display:none}.lad.dim{grid-template-columns:112px minmax(0,1fr) 58px}.paper{grid-template-columns:50px minmax(0,1fr) auto;gap:12px}}
 /* plan */
 #account{scroll-margin-top:50px}
 .ph{display:grid;gap:14px}.ph li{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:6px 24px}.ph li.now{background:var(--field);margin-inline:-12px;padding-inline:12px}@media(max-width:600px){.ph li{grid-template-columns:minmax(0,1fr)}}
@@ -74,11 +85,13 @@ nav a{flex:none;font:600 16px/1 var(--head);color:var(--ink);text-decoration:non
 .bub{max-width:76ch;padding:12px 14px;border-radius:3px;margin-bottom:10px;white-space:pre-wrap;overflow-wrap:anywhere}.bub.them{background:var(--wash)}.bub.me{border:1.5px solid var(--rule);margin-left:auto}
 </style>
 <main id="main"><section class="band field"><h1>Road to AIR 1</h1><p>Opening your sheet.</p></section></main>
-<footer class="band field"><p class="soft" style="color:inherit;max-width:90ch;margin:0">Dates and rules come from UPSC notices as reported in 2026. General cut-offs: UPSC figures as reported by exam sites. Check every date on <a href="https://upsc.gov.in">upsc.gov.in</a> before you act on it. AIR 1 marks: UPSC marksheets as compiled by <a href="https://lotusarise.com/upsc/upsc-toppers/upsc-topper-marksheet/">LotusArise</a>. Practice questions were written for this portal and are not past UPSC questions; those are on the <a href="https://upsc.gov.in/examinations/previous-question-papers">UPSC question paper page</a>.</p></footer>
+<div id="sess"></div>
+<footer class="band field"><p class="soft" style="color:inherit;max-width:90ch;margin:0">Dates and rules come from UPSC notices as reported in 2026. General cut-offs: UPSC figures as reported by exam sites. Check every date on <a href="https://upsc.gov.in">upsc.gov.in</a> before you act on it. AIR 1 marks: UPSC marksheets as compiled by <a href="https://lotusarise.com/upsc/upsc-toppers/upsc-topper-marksheet/">LotusArise</a>. Past papers open on UPSC's own site and are not copied here. Answer letters come from scans of UPSC's keys (Series A; 2026 is the provisional key). Topic tags and the short labels on Mains questions were made for this portal, not by UPSC.</p></footer>
 <script src="config.js"></script>
 <script src="cloud.js"></script>
 <script src="data.js"></script>
-<script src="engine.js"></script>
+<script src="papers.js"></script>
+<script src="mastery.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

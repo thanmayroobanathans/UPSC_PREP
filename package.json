@@ -1,7 +1,7 @@
 {
   "name": "air1-portal",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "UPSC Civil Services preparation portal with a Monte Carlo exam simulator",
-  "scripts": { "test": "node --test", "simulate": "node simulate.js", "start": "npx --yes serve ." }
+  "description": "UPSC Civil Services preparation: real papers marked with the official key, a mistake book and answer marking",
+  "scripts": { "test": "node --test", "start": "npx --yes serve ." }
 }

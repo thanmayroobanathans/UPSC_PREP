@@ -11,5 +11,4 @@ jobs:
         with:
           node-version: 22
       - run: npm test
-      - run: node simulate.js 20000000
       - run: python3 -m unittest tests/test_channels.py
