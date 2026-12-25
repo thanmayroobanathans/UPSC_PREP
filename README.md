@@ -96,8 +96,8 @@ It never joins a channel, never writes to anyone but you, and leaves alone chann
 2. In Termux:
    ```
    pkg install python git
-   git clone <this repository's address>
-   cd air1-portal
+   git clone https://github.com/thanmayroobanathans/UPSC_PREP
+   cd UPSC_PREP
    python -m venv ~/tg && . ~/tg/bin/activate
    pip install -r bot/requirements.txt
    python bot/login.py
