@@ -10,6 +10,30 @@
    "also": []
   },
   {
+   "title": "India-US trade deal: IIFT chief seeks 10% tariff parity for labour-intensive sectors",
+   "url": "https://www.thehindubusinessline.com/economy/india-us-trade-deal-iift-chief-seeks-10-tariff-parity-for-labour-intensive-sectors/article71855735.ece",
+   "source": "BusinessLine, Economy",
+   "paper": "gs3",
+   "topic": "Trade and industry",
+   "also": []
+  },
+  {
+   "title": "India-US interim trade agreement will provide greater tariff certainty for exports to the US, some tariff advantage: RBI Study",
+   "url": "https://www.thehindubusinessline.com/economy/india-us-interim-trade-agreement-will-provide-greater-tariff-certainty-for-exports-to-the-us-some-tariff-advantage-rbi-study/article71853928.ece",
+   "source": "BusinessLine, Economy",
+   "paper": "gs3",
+   "topic": "Trade and industry",
+   "also": []
+  },
+  {
+   "title": "Inflation more entrenched, food prices to remain under pressure in Dec: RBI report",
+   "url": "https://www.livemint.com/economy/inflation-more-entrenched-food-prices-remain-under-pressure-in-december-rbi-state-of-economy-report-11798123848035.html",
+   "source": "Mint, Economy",
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "also": []
+  },
+  {
    "title": "Delimitation and the risk of erasing a political voice",
    "url": "https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece",
    "source": "The Hindu, Lead",
@@ -18,59 +42,51 @@
    "also": []
   },
   {
-   "title": "Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge",
-   "url": "https://www.thehindu.com/news/national/supreme-court-invokes-article-142-powers-to-appoint-scheduled-caste-woman-as-delhi-district-judge/article71855887.ece",
+   "title": "India approves new bilateral investment treaty model, cuts arbitration wait to one year",
+   "url": "https://www.thehindubusinessline.com/economy/policy/india-approves-new-bilateral-investment-treaty-model-cuts-arbitration-wait-to-one-year/article71853830.ece",
+   "source": "BusinessLine, Economy",
+   "paper": "gs2",
+   "topic": "International relations",
+   "also": []
+  },
+  {
+   "title": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicles",
+   "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-conducts-successful-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicles/article71856011.ece",
+   "source": "BusinessLine, Economy",
+   "paper": "gs3",
+   "topic": "Defence",
+   "also": [
+    "PIB"
+   ]
+  },
+  {
+   "title": "After High Court stay on women assistance scheme, Punjab CM Mann says he would pursue legal, constitutional route to restore it",
+   "url": "https://www.thehindu.com/news/national/punjab/after-high-court-stay-on-women-assistance-scheme-punjab-cm-mann-says-he-would-pursue-legal-constitutional-route-to-restore-it/article71856572.ece",
    "source": "The Hindu",
    "paper": "gs2",
    "topic": "Constitution and rights",
    "also": []
   },
   {
-   "title": "RBI Bulletin – December 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
-   "source": "RBI",
-   "paper": "gs3",
-   "topic": "Growth, inflation and banking",
-   "also": []
-  },
-  {
-   "title": "Maharashtra onion farmers threaten statewide protest, demand Rs 40 per kg minimum price",
-   "url": "https://economictimes.indiatimes.com/news/economy/agriculture/maharashtra-onion-farmers-threaten-statewide-protest-demand-rs-40-per-kg-minimum-price/articleshow/137033322.cms",
-   "source": "The Economic Times, Economy",
-   "paper": "gs3",
-   "topic": "Agriculture and food",
-   "also": []
-  },
-  {
-   "title": "India looks to translate trade agreements into export gains, supply-chain competitiveness in 2027: Experts",
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-looks-to-translate-trade-agreements-into-export-gains-supply-chain-competitiveness-in-2027-experts/articleshow/137033311.cms",
-   "source": "The Economic Times, Economy",
-   "paper": "gs3",
-   "topic": "Trade and industry",
-   "also": []
-  },
-  {
-   "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
-   "url": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
-   "source": "The Hindu, World",
-   "paper": "gs2",
-   "topic": "International relations",
-   "also": [
-    "The Wall Street Journal"
-   ]
-  },
-  {
-   "title": "LOK SABHA SPEAKER PAYS FLORAL TRIBUTES TO MAHAMANA PANDIT MADAN MOHAN MALAVIYA AND SHRI ATAL BIHARI VAJPAYEE",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355288",
-   "source": "PIB",
+   "title": "Parliamentary panel seeks clarity on National Museum demolition",
+   "url": "https://www.thehindu.com/news/cities/Delhi/parliamentary-panel-seeks-clarity-on-national-museum-demolition/article71856612.ece",
+   "source": "The Hindu",
    "paper": "gs2",
    "topic": "Parliament and legislatures",
    "also": []
   },
   {
-   "title": "India’s Digital Governance Transformation Narrows Financial Gender Gap, Makes Public Spending More Responsive: CEA",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355258",
-   "source": "PIB",
+   "title": "Centre mulls cap on airlines’ bilateral flying rights",
+   "url": "https://www.thehindubusinessline.com/economy/logistics/centre-mulls-cap-on-airlines-bilateral-flying-rights/article71856603.ece",
+   "source": "BusinessLine, Economy",
+   "paper": "gs2",
+   "topic": "International relations",
+   "also": []
+  },
+  {
+   "title": "Digital transformation helped to bridge gender gap in financial inclusion, says CEA Nageswaran",
+   "url": "https://www.thehindubusinessline.com/economy/digital-transformation-helped-to-bridge-gender-gap-in-financial-inclusion-says-cea-nageswaran/article71855950.ece",
+   "source": "BusinessLine, Economy",
    "paper": "gs1",
    "topic": "Society",
    "also": []
@@ -81,22 +97,6 @@
    "source": "PIB",
    "paper": "gs1",
    "topic": "Society",
-   "also": []
-  },
-  {
-   "title": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicle",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355199",
-   "source": "PIB",
-   "paper": "gs3",
-   "topic": "Defence",
-   "also": []
-  },
-  {
-   "title": "Bombay High Court asks lawyers to refrain from seeking pass-overs",
-   "url": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-asks-lawyers-to-refrain-from-seeking-pass-overs/article71853614.ece",
-   "source": "The Hindu",
-   "paper": "gs2",
-   "topic": "Judiciary",
    "also": []
   }
  ]
