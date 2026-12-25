@@ -26,7 +26,24 @@ For a public link, turn on GitHub Pages: Settings, Pages, Deploy from a branch, 
 | Simulator | Odds of selection and first rank, how many Prelims questions to attempt, where the next hours should go |
 | Interview, Plan | Mock board, phases, books, optional subject, backup |
 
-Marking, news briefs and the mock interview use Claude and work only in the claude.ai copy. Everything else works here. Progress in this copy stays in your browser; use Plan, Backup to move it.
+Marking, fresh questions, explanations and the mock interview use AI: Claude in the claude.ai copy, Gemini on the website. Everything else works without it.
+
+## Login, saving and free AI
+
+**AI works straight away.** On the website open Plan, press **Get a free key**, copy the key from Google AI Studio and save it in the box. The key stays in that browser and goes only to Google. On the free tier Google may use what you send to improve its products, so leave out private details.
+
+**Login and saving need a free Firebase project.** The owner does this once, in about ten minutes. No card is needed on the Spark plan.
+
+1. Open <https://console.firebase.google.com> and create a project. Google Analytics is not needed.
+2. **Authentication**: Get started, Sign-in method, Google, Enable, Save. Then Settings, Authorised domains, add `thanmayroobanathans.github.io`.
+3. **Firestore Database**: Create database, Standard edition, a location near you (Mumbai is `asia-south1`), **production mode**.
+4. Firestore, **Rules**: replace everything with the contents of [`firestore.rules`](firestore.rules) and publish. Do not skip this. It is what keeps each person's data private.
+5. Project settings (the gear), Your apps, the web icon `</>`, register an app. Copy the `{ ... }` part of `firebaseConfig`.
+6. Edit [`config.js`](../../edit/main/config.js), put that in place of `null`, and commit. In a few minutes the site shows **Sign in**.
+
+The values in `config.js` are meant to be public. A Gemini key is not: never put one in a file here.
+
+If sign-in fails inside another app, such as Telegram's own browser, open the site in Chrome.
 
 ## The simulator
 

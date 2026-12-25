@@ -31,9 +31,9 @@ input,select,textarea{font:16px/1.4 Mukta,sans-serif;color:var(--ink);background
 header{display:flex;align-items:center;gap:12px;padding:10px max(16px,calc((100vw - 1240px)/2),4vw)}header b{font:800 22px/1 var(--head);font-stretch:85%;white-space:nowrap}header .who{margin-left:auto;display:flex;gap:8px;align-items:center}header .who button{min-height:40px;padding:6px 12px;max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 nav{display:flex;gap:2px;overflow-x:auto;padding:0 max(16px,calc((100vw - 1240px)/2),4vw);border-bottom:2px solid var(--ink);position:sticky;top:0;background:var(--bg);z-index:5;scrollbar-width:none}
 nav a{flex:none;font:600 16px/1 var(--head);color:var(--ink);text-decoration:none;padding:14px 12px 13px;border-radius:3px 3px 0 0}nav a[aria-current]{background:var(--ink);color:var(--bg)}
-#note{background:var(--ink);color:var(--bg);padding:10px max(16px,4vw);font-size:15px}#note:empty{display:none}
+#note{position:fixed;inset:auto 0 0;z-index:9;background:var(--ink);color:var(--bg);padding:14px max(16px,4vw) calc(14px + env(safe-area-inset-bottom));font-size:16px}#note:empty{display:none}
 </style>
-<header><b>AIR 1 portal</b><span class="who"><button id="whoBtn" data-a="nav" data-v="plan">Set up</button><claude-comment></claude-comment><claude-share></claude-share></span></header>
+<header><b>AIR 1 portal</b><span class="who"><button id="whoBtn" data-a="nav" data-v="plan">Set up</button><button id="acctBtn" data-a="acct" hidden>Sign in</button><claude-comment></claude-comment><claude-share></claude-share></span></header>
 <nav id="nav" aria-label="Sections"></nav>
 <div id="note" role="status"></div>
 <style>
@@ -68,12 +68,15 @@ nav a{flex:none;font:600 16px/1 var(--head);color:var(--ink);text-decoration:non
 .lad{display:grid;grid-template-columns:52px minmax(0,1fr) 108px;gap:12px;align-items:center;padding:7px 0;border-top:1px solid var(--field)}.lad.wide{grid-template-columns:148px minmax(0,1fr) 62px}.lad b{font:600 16px/1.2 var(--head)}.lad span{text-align:right}
 .mk{display:flex;gap:10px;align-items:center;border-top:1px solid var(--field);padding:7px 0;font-weight:500}.mk span{flex:1;line-height:1.2}.mk input{width:84px;flex:none}.mk>small{width:46px;flex:none}.conf{gap:6px;margin-top:4px}.conf button{font-size:15px;padding:6px 12px;border-color:var(--rule);font-weight:500}
 /* plan */
+#account{scroll-margin-top:50px}
 .ph{display:grid;gap:14px}.ph li{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:6px 24px}.ph li.now{background:var(--field);margin-inline:-12px;padding-inline:12px}@media(max-width:600px){.ph li{grid-template-columns:minmax(0,1fr)}}
 .chk{display:flex;gap:12px;align-items:center;width:100%;text-align:left;border:0;padding:6px 0;font:16px/1.35 Mukta,sans-serif}.chk .b{flex:none;width:22px;height:22px}
 .bub{max-width:76ch;padding:12px 14px;border-radius:3px;margin-bottom:10px;white-space:pre-wrap;overflow-wrap:anywhere}.bub.them{background:var(--wash)}.bub.me{border:1.5px solid var(--rule);margin-left:auto}
 </style>
 <main id="main"><section class="band field"><h1>Road to AIR 1</h1><p>Opening your sheet.</p></section></main>
 <footer class="band field"><p class="soft" style="color:inherit;max-width:90ch;margin:0">Dates and rules come from UPSC notices as reported in 2026. General cut-offs: UPSC figures as reported by exam sites. Check every date on <a href="https://upsc.gov.in">upsc.gov.in</a> before you act on it. AIR 1 marks: UPSC marksheets as compiled by <a href="https://lotusarise.com/upsc/upsc-toppers/upsc-topper-marksheet/">LotusArise</a>. Practice questions were written for this portal and are not past UPSC questions; those are on the <a href="https://upsc.gov.in/examinations/previous-question-papers">UPSC question paper page</a>.</p></footer>
+<script src="config.js"></script>
+<script src="cloud.js"></script>
 <script src="data.js"></script>
 <script src="engine.js"></script>
 <script src="app.js"></script>
