@@ -37,9 +37,9 @@ Marking, fresh questions, explanations and the mock interview use AI: Claude in 
 1. Open <https://console.firebase.google.com> and create a project. Google Analytics is not needed.
 2. **Authentication**: Get started, Sign-in method, Google, Enable, Save. Then Settings, Authorised domains, add `thanmayroobanathans.github.io`.
 3. **Firestore Database**: Create database, Standard edition, a location near you (Mumbai is `asia-south1`), **production mode**.
-4. Firestore, **Rules**: replace everything with the contents of [`firestore.rules`](firestore.rules) and publish. Do not skip this. It is what keeps each person's data private.
+4. Firestore, **Rules**: replace everything with the contents of [`firestore.rules`](https://github.com/thanmayroobanathans/UPSC_PREP/blob/main/firestore.rules) and publish. Do not skip this. It is what keeps each person's data private.
 5. Project settings (the gear), Your apps, the web icon `</>`, register an app. Copy the `{ ... }` part of `firebaseConfig`.
-6. Edit [`config.js`](../../edit/main/config.js), put that in place of `null`, and commit. In a few minutes the site shows **Sign in**.
+6. Edit [`config.js`](https://github.com/thanmayroobanathans/UPSC_PREP/edit/main/config.js), put that in place of `null`, and commit. In a few minutes the site shows **Sign in**.
 
 The values in `config.js` are meant to be public. A Gemini key is not: never put one in a file here.
 
