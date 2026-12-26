@@ -1,14 +1,6 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "items": [
-  {
-   "title": "Food inflation broadens as price pressures spread across states: RBI",
-   "url": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece",
-   "source": "The Hindu, Economy",
-   "paper": "gs3",
-   "topic": "Growth, inflation and banking",
-   "also": []
-  },
   {
    "title": "India-US trade deal: IIFT chief seeks 10% tariff parity for labour-intensive sectors",
    "url": "https://www.thehindubusinessline.com/economy/india-us-trade-deal-iift-chief-seeks-10-tariff-parity-for-labour-intensive-sectors/article71855735.ece",
@@ -18,61 +10,62 @@
    "also": []
   },
   {
-   "title": "India-US interim trade agreement will provide greater tariff certainty for exports to the US, some tariff advantage: RBI Study",
-   "url": "https://www.thehindubusinessline.com/economy/india-us-interim-trade-agreement-will-provide-greater-tariff-certainty-for-exports-to-the-us-some-tariff-advantage-rbi-study/article71853928.ece",
-   "source": "BusinessLine, Economy",
-   "paper": "gs3",
-   "topic": "Trade and industry",
-   "also": []
-  },
-  {
-   "title": "Inflation more entrenched, food prices to remain under pressure in Dec: RBI report",
-   "url": "https://www.livemint.com/economy/inflation-more-entrenched-food-prices-remain-under-pressure-in-december-rbi-state-of-economy-report-11798123848035.html",
-   "source": "Mint, Economy",
-   "paper": "gs3",
-   "topic": "Growth, inflation and banking",
-   "also": []
-  },
-  {
-   "title": "Delimitation and the risk of erasing a political voice",
-   "url": "https://www.thehindu.com/opinion/lead/delimitation-and-the-risk-of-erasing-a-political-voice/article71853601.ece",
-   "source": "The Hindu, Lead",
-   "paper": "gs2",
-   "topic": "Federalism",
-   "also": []
-  },
-  {
-   "title": "India approves new bilateral investment treaty model, cuts arbitration wait to one year",
-   "url": "https://www.thehindubusinessline.com/economy/policy/india-approves-new-bilateral-investment-treaty-model-cuts-arbitration-wait-to-one-year/article71853830.ece",
-   "source": "BusinessLine, Economy",
-   "paper": "gs2",
-   "topic": "International relations",
-   "also": []
-  },
-  {
    "title": "DRDO conducts successful deep dive trials of High Endurance Autonomous Underwater Vehicles",
    "url": "https://www.thehindubusinessline.com/economy/logistics/drdo-conducts-successful-deep-dive-trials-of-high-endurance-autonomous-underwater-vehicles/article71856011.ece",
    "source": "BusinessLine, Economy",
    "paper": "gs3",
    "topic": "Defence",
    "also": [
-    "PIB"
+    "PIB",
+    "The Hindu"
    ]
   },
   {
-   "title": "After High Court stay on women assistance scheme, Punjab CM Mann says he would pursue legal, constitutional route to restore it",
-   "url": "https://www.thehindu.com/news/national/punjab/after-high-court-stay-on-women-assistance-scheme-punjab-cm-mann-says-he-would-pursue-legal-constitutional-route-to-restore-it/article71856572.ece",
-   "source": "The Hindu",
-   "paper": "gs2",
-   "topic": "Constitution and rights",
+   "title": "India-US trade deal: What India held on to",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms",
+   "source": "The Economic Times, Economy",
+   "paper": "gs3",
+   "topic": "Trade and industry",
    "also": []
   },
   {
-   "title": "Parliamentary panel seeks clarity on National Museum demolition",
-   "url": "https://www.thehindu.com/news/cities/Delhi/parliamentary-panel-seeks-clarity-on-national-museum-demolition/article71856612.ece",
-   "source": "The Hindu",
+   "title": "Farmers’ health Capital in MSP: The need for Budget 2027",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-health-capital-in-msp-the-need-for-budget-2027/article71856789.ece",
+   "source": "BusinessLine, Economy",
+   "paper": "gs3",
+   "topic": "Agriculture and food",
+   "also": []
+  },
+  {
+   "title": "India needs ₹2.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target",
+   "url": "https://www.thehindubusinessline.com/economy/india-needs-25-lakh-cr-annual-investment-in-renewables-from-2027-to-meet-500-gw-target/article71855699.ece",
+   "source": "BusinessLine, Economy",
+   "paper": "gs3",
+   "topic": "Infrastructure and energy",
+   "also": []
+  },
+  {
+   "title": "Ties in turmoil: on India-Bangladesh ties",
+   "url": "https://www.thehindu.com/opinion/editorial/ties-in-turmoil-on-india-bangladesh-ties/article71856690.ece",
+   "source": "The Hindu, Editorial",
    "paper": "gs2",
-   "topic": "Parliament and legislatures",
+   "topic": "India and its neighbourhood",
+   "also": []
+  },
+  {
+   "title": "From monsoon shocks to shrinking farm share: How 2026 tested Indian agriculture and what must change in 2027",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/from-monsoon-shocks-to-shrinking-farm-share-how-2026-tested-indian-agriculture-and-what-must-change-in-2027/article71857211.ece",
+   "source": "BusinessLine, Economy",
+   "paper": "gs1",
+   "topic": "Geography",
+   "also": []
+  },
+  {
+   "title": "100 Important Supreme Court Judgments Of 2026 - Part II [26-50]",
+   "url": "https://www.livelaw.in/top-stories/100-important-supreme-court-judgments-of-2026-part-ii-26-50-564069",
+   "source": "LiveLaw",
+   "paper": "gs2",
+   "topic": "Judiciary",
    "also": []
   },
   {
@@ -89,6 +82,14 @@
    "source": "BusinessLine, Economy",
    "paper": "gs1",
    "topic": "Society",
+   "also": []
+  },
+  {
+   "title": "LOK SABHA SPEAKER PAYS FLORAL TRIBUTES TO MAHAMANA PANDIT MADAN MOHAN MALAVIYA AND SHRI ATAL BIHARI VAJPAYEE",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355288",
+   "source": "PIB",
+   "paper": "gs2",
+   "topic": "Parliament and legislatures",
    "also": []
   },
   {
