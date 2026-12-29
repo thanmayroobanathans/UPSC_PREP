@@ -1,6 +1,16 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "items": [
+  {
+   "title": "Economists peg India's FY27 GDP growth at 7.5%, see inflation averaging 5.3%: Ficci survey",
+   "url": "https://economictimes.indiatimes.com/news/economy/finance/indias-fy27-gdp-growth-seen-at-75-inflation-at-53-ficci-survey/articleshow/137105324.cms",
+   "source": "The Economic Times, Economy",
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "also": [
+    "BusinessLine"
+   ]
+  },
   {
    "title": "Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal",
    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/donald-trump-threw-tariffs-visa-hurdles-and-tantrums-at-india-then-came-the-trade-deal/articleshow/137099655.cms",
@@ -10,82 +20,78 @@
    "also": []
   },
   {
-   "title": "Supreme Court Stays Madras High Court Order For Removal Of 245 Houses In Chennai's Kolathur",
-   "url": "https://www.livelaw.in/top-stories/supreme-court-stays-madras-high-court-order-for-removal-of-245-houses-in-chennais-kolathur-564199",
+   "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+   "source": "RBI",
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "also": []
+  },
+  {
+   "title": "Farmers shift to best suited crops amid water scarcity",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-shift-to-best-suited-crops-amid-water-scarcity/article71865297.ece",
+   "source": "BusinessLine, Economy",
+   "paper": "gs3",
+   "topic": "Agriculture and food",
+   "also": []
+  },
+  {
+   "title": "Taken by storm: On Jammu and Kashmir and climate change",
+   "url": "https://www.thehindu.com/opinion/editorial/taken-by-storm-on-jammu-and-kashmir-and-climate-change/article71865301.ece",
+   "source": "The Hindu, Editorial",
+   "paper": "gs3",
+   "topic": "Environment and climate",
+   "also": []
+  },
+  {
+   "title": "Appointment of Advocates/Judicial Officers as Judges/Additional Judges in the High Courts",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356114",
+   "source": "PIB",
+   "paper": "gs2",
+   "topic": "Judiciary",
+   "also": [
+    "LiveLaw"
+   ]
+  },
+  {
+   "title": "China and Central Asia Discuss Afghanistan",
+   "url": "https://thediplomat.com/2026/12/china-and-central-asia-discuss-afghanistan/",
+   "source": "The Diplomat",
+   "paper": "gs2",
+   "topic": "India and its neighbourhood",
+   "also": []
+  },
+  {
+   "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+   "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
+   "source": "The Hindu, World",
+   "paper": "gs2",
+   "topic": "International relations",
+   "also": []
+  },
+  {
+   "title": "PIL Moved Before Kerala High Court Challenging Proposal To Reduce Number Of POCSO Courts In State From 55 To 23",
+   "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-public-interest-litigation-pocso-courts-reduction-564316",
    "source": "LiveLaw",
    "paper": "gs2",
    "topic": "Judiciary",
    "also": []
   },
   {
-   "title": "India's exports may sustain growth momentum in FY27 as trade agreements widen market access: Govt",
-   "url": "https://www.thehindubusinessline.com/economy/indias-exports-may-sustain-growth-momentum-in-fy27-as-trade-agreements-widen-market-access-govt/article71861750.ece",
-   "source": "BusinessLine, Economy",
-   "paper": "gs3",
-   "topic": "Trade and industry",
-   "also": [
-    "The Economic Times"
-   ]
-  },
-  {
-   "title": "Winter Session of Parliament Day 5 LIVE: BJP accuses Opposition of 'ignoring tribals'; highlights Modi's outreach to Scheduled Tribes communities",
-   "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-   "source": "The Hindu",
-   "paper": "gs2",
-   "topic": "Welfare and vulnerable sections",
-   "also": []
-  },
-  {
-   "title": "Explained: The LBP irrigation system and how it is distributing water to farmers of three districts in T.N. in an El Niño year",
-   "url": "https://www.thehindu.com/news/national/tamil-nadu/explained-the-lbp-irrigation-system-and-how-it-is-distributing-water-to-farmers-of-three-districts-in-tn-in-an-el-nino-year/article71864073.ece",
-   "source": "The Hindu",
-   "paper": "gs3",
-   "topic": "Agriculture and food",
-   "also": []
-  },
-  {
-   "title": "Jailed MP Amritpal Singh won’t attend Parliament as HC quashes parole order",
-   "url": "https://www.thehindu.com/news/national/punjab-and-haryana-hc-sets-aside-amritsar-court-order-allowing-amritpal-to-attend-winter-session-of-parliament/article71862989.ece",
-   "source": "The Hindu",
-   "paper": "gs2",
-   "topic": "Parliament and legislatures",
-   "also": [
-    "LiveLaw"
-   ]
-  },
-  {
-   "title": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
-   "url": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
-   "source": "The Hindu",
+   "title": "A cow protection Bill that misses the bigger picture",
+   "url": "https://www.thehindu.com/opinion/lead/a-cow-protection-bill-that-misses-the-bigger-picture/article71865937.ece",
+   "source": "The Hindu, Lead",
    "paper": "gs2",
    "topic": "Parliament and legislatures",
    "also": []
   },
   {
-   "title": "Weak demand, rise in imports to keep pulses price under check despite dip in rabi sowing",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/weak-demand-rise-in-imports-to-keep-pulses-price-under-check-despite-dip-in-rabi-sowing/article71864108.ece",
-   "source": "BusinessLine, Economy",
-   "paper": "gs3",
-   "topic": "Agriculture and food",
+   "title": "Twin monsoon failures more frequent in T.N. over the past two decades",
+   "url": "https://www.thehindu.com/news/cities/chennai/twin-monsoon-failures-emerge-more-frequent-in-tn-over-the-past-two-decades/article71865559.ece",
+   "source": "The Hindu",
+   "paper": "gs1",
+   "topic": "Geography",
    "also": []
-  },
-  {
-   "title": "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
-   "url": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
-   "source": "The Hindu, Science",
-   "paper": "gs2",
-   "topic": "India and its neighbourhood",
-   "also": []
-  },
-  {
-   "title": "Flight operations at Srinagar airport suspended for 3rd consecutive day",
-   "url": "https://www.thehindubusinessline.com/economy/logistics/flight-operations-at-srinagar-airport-suspended-for-3rd-consecutive-day/article71864139.ece",
-   "source": "BusinessLine, Economy",
-   "paper": "gs3",
-   "topic": "Infrastructure and energy",
-   "also": [
-    "The Hindu"
-   ]
   },
   {
    "title": "India’s Gen Z is testing the speed of democracy",
@@ -93,14 +99,6 @@
    "source": "The Hindu, Lead",
    "paper": "gs4",
    "topic": "Ethics and probity",
-   "also": []
-  },
-  {
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC, World",
-   "paper": "gs1",
-   "topic": "Geography",
    "also": []
   }
  ]
