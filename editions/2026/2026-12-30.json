@@ -1,0 +1,805 @@
+{
+ "date": "2026-12-30",
+ "by": "Claude",
+ "stories": [
+  {
+   "paper": "gs3",
+   "topic": "Budget and taxation",
+   "pt": "pre-2-3",
+   "head": "GST officers set to lose the power to arrest",
+   "deck": "Parliament has cleared three Bills that move the tax from policing towards compliance. [1][2]",
+   "body": [
+    "Parliament has passed three Bills that change how the Goods and Services Tax is enforced. [1][2] The Lok Sabha passed them on 24 December 2026 and the Rajya Sabha returned them on 28 December. [1] They still need the President's assent and a notification before they apply. [1]",
+    "The largest change is to arrest. Section 69 of the Central GST Act, which lets a Commissioner authorise an arrest, is to be dropped. [1] Arrest under other laws stays possible. [1] The tax evaded will have to cross ₹5 crore, up from ₹1 crore, before a person can be prosecuted. [1] The compulsory minimum of six months in prison also goes, which leaves the sentence to the court. [1]",
+    "Small disputes get relief. No show-cause notice will be issued where the tax involved is under ₹10,000, and pending cases below that line are covered too. [1] A registration that lapses because returns were not filed can be restored once they are. [1]",
+    "The word \"returned\" is worth noticing. Under Article 109, a Money Bill goes to the Rajya Sabha only for recommendations, and it must send the Bill back within fourteen days. [3] The Lok Sabha may accept or reject what it suggests. [3]",
+    "Two facts sit on either side of the argument. The tax base has grown from 66.5 lakh taxpayers in 2017 to 1.70 crore in 2026, so more small firms now meet these rules. [1] Yet evasion detected rose from ₹49,384 crore in 2020-21 to ₹2.23 lakh crore in 2024-25, helped by e-invoicing and data analytics. [2]",
+    "One old complaint is untouched. A buyer can still lose input tax credit because the seller did not pay the tax. [1] A committee of officers is studying this, and its report may reach the GST Council in January 2027. [1]"
+   ],
+   "facts": [
+    "The GST Council is set up under Article 279A, and the Union Finance Minister chairs it. [4]",
+    "In the Council the Centre's vote weighs one-third and the States' votes together two-thirds; a decision needs three-fourths of the weighted votes. [4]",
+    "A Money Bill cannot be introduced in the Rajya Sabha. [3]",
+    "The threshold for prosecution under GST is to rise from ₹1 crore to ₹5 crore. [1]",
+    "Most changes to the Integrated GST law are proposed from 1 January 2027, and those to the Central GST law from 1 April 2027. [1]"
+   ],
+   "mains": {
+    "q": "Can a tax system rely on data in place of the power to arrest? Discuss with reference to the GST amendments of 2026.",
+    "points": [
+     "What changed: arrest power dropped, a ₹5 crore threshold, no notices under ₹10,000. [1]",
+     "For: less discretion for officers, and lower costs for small firms. [1][2]",
+     "Against: evasion detected had reached ₹2.23 lakh crore in 2024-25. [2]",
+     "What makes it work: e-invoicing and data analytics that find evasion without raids. [2]",
+     "Unfinished: input tax credit lost through a seller's default. [1]"
+    ]
+   },
+   "mcq": {
+    "q": "Consider the following statements about the GST Council: 1. It is chaired by the Union Finance Minister. 2. The votes of the States together carry a weight of two-thirds. 3. Its decisions need a simple majority of the weighted votes. Which of the statements given above are correct?",
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": 0,
+    "why": "Article 279A gives the States together two-thirds of the weight, but a decision needs at least three-fourths of the weighted votes. [4]"
+   },
+   "past": [
+    {
+     "y": 2025,
+     "p": "gs3",
+     "no": "11",
+     "m": 15,
+     "g": "Fiscal Health Index for States",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-9.pdf"
+    },
+    {
+     "y": 2021,
+     "p": "gs3",
+     "no": "2",
+     "m": 10,
+     "g": "Capital and revenue budgets",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-3-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "GST Amendment Bill 2026 passed by Lok Sabha: Key Changes",
+     "url": "https://gst.taxbykk.com/gst-news/enforcement/gst-amendment-bill-2026-passed-lok-sabha/",
+     "note": "GST by TaxByKK",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Parliament approves 3 GST amendment bills",
+     "url": "https://taxo.online/latest-news/29-12-2026-parliament-approves-3-gst-amendment-bills/",
+     "note": "TaxO, 29 Dec 2026",
+     "kind": "Report"
+    },
+    {
+     "n": 3,
+     "title": "Article 109, Constitution of India",
+     "url": "https://en.wikisource.org/wiki/Constitution_of_India_(2020)%2FPart_V",
+     "note": "2020 print",
+     "kind": "Constitution"
+    },
+    {
+     "n": 4,
+     "title": "Article 279A, Constitution of India",
+     "url": "https://en.wikisource.org/wiki/Constitution_of_India_(2020)%2FPart_XII",
+     "note": "2020 print",
+     "kind": "Constitution"
+    }
+   ]
+  },
+  {
+   "paper": "gs2",
+   "topic": "Federalism",
+   "pt": "pre-1-6",
+   "head": "Telangana resolves against a larger Lok Sabha",
+   "deck": "The dispute is about how a federation shares power when its States grow at different speeds. [1][2]",
+   "body": [
+    "The Telangana Assembly passed a resolution on 30 December 2026 against the Centre's new delimitation law. [1] It was carried by a voice vote, which members of the BRS and the BJP protested. [1]",
+    "The Constitution (132nd Amendment) Bill passed both Houses of Parliament earlier in December. [2] One Opposition leader in the Assembly said it already has the President's assent and has been notified. [1] The same report calls it both the 132nd Amendment Bill and the 107th Amendment Act, so check the number in the Gazette. [1]",
+    "The law raises the number of seats by half. [2] Kerala would go from 20 seats to 30, and Uttar Pradesh from 80 to 120. [2] Each State keeps its share, but the gap between those two grows from 60 seats to 90. [1] The Chief Minister argues that this gap, not the share, decides who can form a government. [1][2]",
+    "The rule being changed is an old bargain. Article 81 says each State's seats should match its population as nearly as is practicable. [3] Article 82 asks for a fresh count after every census, but it froze each State's allocation at the 1971 figures until the first census after 2026 is published. [3] While it lasted, population growth after 1971 changed no State's number of seats. [3]",
+    "The resolution asks for the House to stay at 543 and for women's reservation to begin within that number. [1] The BRS called the resolution one-sided and said it was futile after assent. [1]",
+    "The amendment route matters too. Article 368 asks for a two-thirds majority of members present and voting in each House. [4] Where a change touches the representation of States in Parliament, at least half the State legislatures must also ratify it before assent. [4]"
+   ],
+   "facts": [
+    "Article 82 provides for readjustment of Lok Sabha seats after each census. [3]",
+    "State-wise allocation of Lok Sabha seats rests on the 1971 census. [3]",
+    "Article 81 of the 2020 text allows up to 530 members from the States and 20 from the Union territories. [3]",
+    "A change in the representation of States in Parliament needs ratification by at least half the State legislatures. [4]"
+   ],
+   "mains": {
+    "q": "Equal value for each vote and a fair voice for each State pull in different directions. Examine this in the light of the delimitation debate.",
+    "points": [
+     "The principle: seats in proportion to population, under Article 81. [3]",
+     "The bargain: allocation frozen at 1971 figures under Article 82. [3]",
+     "The concern: equal percentage growth widens the gap in seats, 60 to 90 for Uttar Pradesh and Kerala. [1]",
+     "The other view: the resolution came after Parliament had passed the law. [1][2]",
+     "The safeguard: ratification by half the States under Article 368. [4]"
+    ]
+   },
+   "mcq": {
+    "q": "Until the 2026 change, the allocation of Lok Sabha seats among the States was based on which census?",
+    "o": [
+     "1951",
+     "1971",
+     "1991",
+     "2001"
+    ],
+    "a": 1,
+    "why": "Article 82 kept the allocation among States at the 1971 figures, while constituency boundaries inside States used the 2001 census. [3]"
+   },
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs2",
+     "no": "13",
+     "m": 15,
+     "g": "Asymmetric federalism and settling disputes",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-II-1.pdf"
+    },
+    {
+     "y": 2025,
+     "p": "gs2",
+     "no": "14",
+     "m": 15,
+     "g": "Centre-State finance from planning to recent reforms",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-1-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Telangana Assembly passes resolution against delimitation",
+     "url": "https://www.deccanherald.com/india/telangana/telangana-assembly-passes-resolution-against-delimitation-4272527",
+     "note": "Deccan Herald, 30 Dec 2026",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Telangana Assembly adopts resolution against Delimitation Bill",
+     "url": "https://www.siasat.com/telangana-assembly-adopts-resolution-against-delimitation-bill-3610632/",
+     "note": "Siasat, 30 Dec 2026",
+     "kind": "Report"
+    },
+    {
+     "n": 3,
+     "title": "Article 81, Constitution of India",
+     "url": "https://en.wikisource.org/wiki/Constitution_of_India_(2020)%2FPart_V",
+     "note": "2020 print",
+     "kind": "Constitution"
+    },
+    {
+     "n": 4,
+     "title": "Article 368, Constitution of India",
+     "url": "https://en.wikisource.org/wiki/Constitution_of_India_(2020)%2FPart_XX",
+     "note": "2020 print",
+     "kind": "Constitution"
+    }
+   ]
+  },
+  {
+   "paper": "gs2",
+   "topic": "International relations",
+   "pt": "pre-6-0",
+   "head": "US strike on Havana goes to the Security Council",
+   "deck": "The debate turns on two short parts of the UN Charter that every aspirant should know. [1][2]",
+   "body": [
+    "The Security Council held an emergency debate on 29 December 2026 on the American strike on Cuba. [1] US jets had hit a military site and a shipyard in Havana the day before. [1]",
+    "President Trump said the strike destroyed drones, missiles and submarine weapons that Cuba was secretly developing, and called them a direct threat. [3] Cuba's President rejected this and said his country had neither acquired nor developed arms to attack the United States. [3] He reported one person injured. [3] Cuba has since cut diplomatic relations with Washington. [3]",
+    "Secretary-General António Guterres called the attack a violation of international law. [3] The American ambassador said the President had done his duty to protect the homeland. [1] China and Russia condemned the strike. [1]",
+    "The Charter has a rule and an exception. The rule, in Article 2(4), bars the threat or use of force against another State's territory or independence. [2] The exception, in Article 51, keeps the right of self-defence if an armed attack occurs. [2] The hard question is whether a threat alone is enough. The text speaks of an attack that occurs. [2]",
+    "The Council's own rules limit what it can do. A decision on such a matter needs nine votes and no objection from a permanent member. [2] The United States is one of the permanent members, so it can block a decision against itself. [2]",
+    "The strike comes on top of a humanitarian crisis. The UN says 76 per cent of essential medicines are unavailable in Cuba, and that over 2.3 million people have gone without water supply for more than two weeks at a time. [3]"
+   ],
+   "facts": [
+    "Article 2(4) of the UN Charter bars the threat or use of force against any State. [2]",
+    "Article 51 preserves individual and collective self-defence if an armed attack occurs. [2]",
+    "Measures taken in self-defence must be reported at once to the Security Council. [2]",
+    "Security Council decisions on non-procedural matters need nine votes, including the permanent members. [2]"
+   ],
+   "mains": {
+    "q": "Is the UN Security Council able to restrain its own permanent members? Discuss with recent examples.",
+    "points": [
+     "The rule and the exception: Articles 2(4) and 51. [2]",
+     "The limit: permanent members can block a decision. [2]",
+     "The example: the strike on Havana and the emergency debate that followed. [1]",
+     "What the UN can still do: name a breach, call for restraint, send aid. [3]"
+    ]
+   },
+   "mcq": {
+    "q": "Which Article of the UN Charter preserves the right of self-defence if an armed attack occurs?",
+    "o": [
+     "Article 2",
+     "Article 27",
+     "Article 51",
+     "Article 99"
+    ],
+    "a": 2,
+    "why": "Article 51 keeps the inherent right of individual or collective self-defence until the Security Council has acted. [2]"
+   },
+   "past": [
+    {
+     "y": 2025,
+     "p": "gs2",
+     "no": "19",
+     "m": 15,
+     "g": "Energy security in foreign policy, and the Middle East",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-1-1.pdf"
+    },
+    {
+     "y": 2026,
+     "p": "gs2",
+     "no": "9",
+     "m": 10,
+     "g": "IPMDA, SAGAR and the Quad's Indo-Pacific aims",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-II-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "UN Security Council: US attack on Cuba",
+     "url": "https://news.un.org/en/story/2026/12/1169085",
+     "note": "UN News, 29 Dec 2026",
+     "kind": "Official release"
+    },
+    {
+     "n": 2,
+     "title": "Charter of the United Nations, full text",
+     "url": "https://www.un.org/en/about-us/un-charter/full-text",
+     "note": "United Nations",
+     "kind": "Official release"
+    },
+    {
+     "n": 3,
+     "title": "US military attack on Cuba violates international law says UN chief",
+     "url": "https://news.un.org/en/story/2026/12/1169081",
+     "note": "UN News, 28 Dec 2026",
+     "kind": "Official release"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "pt": "pre-2-1",
+   "head": "Banks can take a hit, says the RBI, but watch cyber risk",
+   "deck": "The Financial Stability Report finds Indian lenders strong and looks for danger outside the balance sheet. [1]",
+   "body": [
+    "The Reserve Bank released its Financial Stability Report for December 2026 on 30 December. [1] It finds that banks and non-bank lenders hold enough capital and cash, have fewer bad loans than before, and remain profitable. [1]",
+    "The main evidence is a stress test. The RBI asks what would happen to bank capital if the economy did badly. [1] Even in the adverse cases, the capital of the banking system as a whole stays well above the legal minimum. [1] The scenarios are hypothetical, not forecasts. [1]",
+    "The report is not only the RBI's own view. It carries the shared assessment of a sub-committee of the Financial Stability and Development Council. [1] The Council came into being in 2010 after the Raghuram Rajan Committee proposed the idea in 2008. [2] The Union Finance Minister chairs it, and it is not a statutory body. [2]",
+    "The worries lie elsewhere. Abroad, the report points to high public debt and to financial firms becoming tied together through the funding of artificial intelligence. [1] At home, it lists geopolitical shocks, cyber-attacks and risks from AI. [1]"
+   ],
+   "facts": [
+    "The Financial Stability Report reflects the assessment of the Sub-Committee of the Financial Stability and Development Council. [1]",
+    "The FSDC is chaired by the Union Finance Minister and is not a statutory body. [2]",
+    "The idea of the FSDC came from the Raghuram Rajan Committee of 2008. [2]",
+    "A macro stress test asks whether bank capital stays above the minimum in an adverse scenario. [1]"
+   ],
+   "mains": {
+    "q": "Sound balance sheets no longer guarantee financial stability. Comment.",
+    "points": [
+     "Strength today: capital, liquidity and asset quality. [1]",
+     "New risks: cyber-attacks, and firms linked through AI funding. [1]",
+     "The global channel: high public debt and geopolitical shocks. [1]",
+     "Who coordinates: the FSDC, which brings the regulators together. [2]"
+    ]
+   },
+   "mcq": {
+    "q": "With reference to the Financial Stability and Development Council, consider the following statements: 1. It is a statutory body. 2. It is chaired by the Governor of the Reserve Bank of India. Which of the statements given above is/are correct?",
+    "o": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "a": 3,
+    "why": "The Council is not a statutory body, and the Union Finance Minister chairs it. [2]"
+   },
+   "past": [
+    {
+     "y": 2024,
+     "p": "gs3",
+     "no": "2",
+     "m": 10,
+     "g": "Persistent food inflation and the RBI's reach",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-1-1.pdf"
+    },
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "2",
+     "m": 10,
+     "g": "Financial inclusion and the RBI's index",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "RBI releases the Financial Stability Report, December 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+     "note": "Reserve Bank of India, 30 Dec 2026",
+     "kind": "Official release"
+    },
+    {
+     "n": 2,
+     "title": "Financial Stability and Development Council",
+     "url": "https://en.wikipedia.org/wiki/Financial_Stability_and_Development_Council",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Agriculture and food",
+   "pt": "pre-2-5",
+   "head": "Half-full reservoirs put the rabi crop at risk",
+   "deck": "Water stored in the monsoon is the winter crop's insurance, and this year the cover is thin. [1][2]",
+   "body": [
+    "India's 178 major reservoirs held 55.52 per cent of their capacity on 17 December 2026, about 22.51 per cent below normal for the date. [1] The figures come from the Central Water Commission, an office under the Ministry of Jal Shakti. [1][3]",
+    "The average hides a wide gap between regions. Reservoirs in the south were at 34.62 per cent of capacity, about half their normal level, while those in the east were at 72.55 per cent. [1] The Krishna, Cauvery and Godavari basins are all rated deficient, and the Pennar highly deficient. [1]",
+    "Farmers have already responded. Rabi sowing stood at 554.06 lakh hectares on 18 December, 5.6 per cent less than a year before. [1] Wheat lost 20.28 lakh hectares. [1] Lentil and oilseeds gained ground, while gram fell sharply. [1]",
+    "The weather may not help. The India Meteorological Department expects El Niño to peak between December 2026 and February 2027 before it fades. [2] The government has warned that rising heat and dry soil could hurt wheat, mustard and lentil. [2]",
+    "The worry goes beyond the big dams. Of 1,025 reservoirs, large and small, 413 are half-empty. [4] Paddy, pulses, oilseeds and vegetables are at stake in at least eight States. [4]"
+   ],
+   "facts": [
+    "The Central Water Commission is an attached office under the Ministry of Jal Shakti. [3]",
+    "Wheat, gram, mustard and lentil are rabi crops. [1][2]",
+    "El Niño was expected to peak between December 2026 and February 2027. [2]",
+    "The Krishna, Cauvery, Godavari, Indus, Mahi and Sabarmati basins were rated deficient in December 2026. [1]"
+   ],
+   "mains": {
+    "q": "Drought relief in India begins too late. Suggest how reservoir data and crop choices can be used to act early.",
+    "points": [
+     "The signal: southern storage at 34.62 per cent of capacity by mid-December. [1]",
+     "The response on farms: less wheat, more lentil and oilseeds. [1]",
+     "The forecast: El Niño peaking by February 2027. [2]",
+     "The institutions: the Central Water Commission with State governments on water use. [3]"
+    ]
+   },
+   "mcq": {
+    "q": "The Central Water Commission functions under which ministry?",
+    "o": [
+     "Ministry of Agriculture and Farmers Welfare",
+     "Ministry of Jal Shakti",
+     "Ministry of Power",
+     "Ministry of Earth Sciences"
+    ],
+    "a": 1,
+    "why": "It is an attached office of the water resources department in the Ministry of Jal Shakti. [3]"
+   },
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "4",
+     "m": 10,
+     "g": "Weak farm marketing, and what e-commerce changes",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    },
+    {
+     "y": 2025,
+     "p": "gs3",
+     "no": "4",
+     "m": 10,
+     "g": "Farm supply chains: scope and value",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-9.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Rabi sowing falls 5.6% year-on-year in week to December 18, 2026",
+     "url": "https://www.chinimandi.com/rabi-sowing-falls-5-6-year-on-year-in-week-to-december-18-2026-upag/",
+     "note": "ChiniMandi",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "El Niño casts shadow over rabi harvest as sowing dips",
+     "url": "https://thefederal.com/category/farm-matters/el-nino-casts-shadow-over-rabi-harvest-as-sowing-dips-water-reserves-shrink-govt-267864",
+     "note": "The Federal",
+     "kind": "Report"
+    },
+    {
+     "n": 3,
+     "title": "Central Water Commission",
+     "url": "https://en.wikipedia.org/wiki/Central_Water_Commission",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Key rabi, zaid crops at stake as 413 Indian reservoirs are half-empty",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/key-rabi-zaid-crops-at-stake-as-413-indian-reservoirs-are-half-empty/article71869016.ece",
+     "note": "BusinessLine, 29 Dec 2026",
+     "kind": "Report"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "pt": "pre-2-1",
+   "head": "Protect crypto users now, write the full law later",
+   "deck": "A parliamentary panel wants safeguards under existing law, because India is not ready for more. [1][2]",
+   "body": [
+    "India is not yet ready for a complete law on virtual digital assets, the Standing Committee on Finance told Parliament on 29 December 2026. [1][2] Its 46th report asks instead for safeguards under the laws that already exist. [1]",
+    "The scale explains the concern. Verified users numbered 4.42 crore in October 2026. [1] Of the platforms registered in India, nine have shut or stopped working. [1] The panel wants to know whether customers of those nine got their assets back. [1]",
+    "The proposals are practical. Accounts for people under 18 should be barred, users should be warned of the risks, and platforms should pass a cyber audit each year. [1] The tax department should also study what the 30 per cent tax on gains and the 1 per cent deduction at source have done. [1]",
+    "The panel draws one careful line. Platforms must register with the Financial Intelligence Unit under the money-laundering law, but registration is not a licence. [1] Nor should any new rule suggest that these assets are safe, or are money. [1] The rupee comes first. [1]",
+    "The caution has a history. The Supreme Court set aside an RBI circular of 2018 on the subject in March 2020. [1] A committee report creates no obligation, so the next step is the government's reply. [1]"
+   ],
+   "facts": [
+    "Crypto platforms serving Indian users must register with FIU-IND under the Prevention of Money Laundering Act. [1]",
+    "Gains from virtual digital assets are taxed at 30 per cent, with 1 per cent deducted at source. [1]",
+    "The Supreme Court set aside the RBI's 2018 circular in March 2020. [1]",
+    "The 46th report of the Standing Committee on Finance deals with virtual digital assets. [1]"
+   ],
+   "mains": {
+    "q": "Taxing an asset without regulating it sends a mixed signal. Discuss with reference to virtual digital assets in India.",
+    "points": [
+     "Where the law stands: tax and anti-money-laundering rules, but no full framework. [1]",
+     "Why not regulate fully: it may confer legitimacy, and the State is not prepared. [1]",
+     "Why act now: 4.42 crore users, and nine platforms shut or not working. [1]",
+     "A middle path: audits, disclosure, separate customer assets, an early-warning system. [1][2]"
+    ]
+   },
+   "mcq": {
+    "q": "In India, platforms dealing in virtual digital assets must register with which body for anti-money-laundering purposes?",
+    "o": [
+     "Securities and Exchange Board of India",
+     "Reserve Bank of India",
+     "Financial Intelligence Unit - India",
+     "Enforcement Directorate"
+    ],
+    "a": 2,
+    "why": "Platforms that serve Indian users register with FIU-IND under the money-laundering law, and this is not a licence. [1]"
+   },
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "1",
+     "m": 10,
+     "g": "Digital rupee: how it works and progress so far",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    },
+    {
+     "y": 2024,
+     "p": "gs3",
+     "no": "2",
+     "m": 10,
+     "g": "Persistent food inflation and the RBI's reach",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-1-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "India crypto regulation: finance panel backs an 18+ floor and annual audits, not a new law",
+     "url": "https://cryptonews.net/news/legal/33963499/",
+     "note": "CryptoNews",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Virtual Digital Assets: Parliamentary panel says India not adequately prepared",
+     "url": "https://www.businesstoday.in/personal-finance/tax/story/virtual-digital-assets-parliamentary-panel-says-india-not-adequately-prepared-to-introduce-a-regulatory-framework-576281-2026-12-29",
+     "note": "Business Today, 29 Dec 2026",
+     "kind": "Report"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Science and technology",
+   "pt": "pre-5-5",
+   "head": "Gaganyaan craft passes its shake and heat tests",
+   "deck": "The first uncrewed flight is now a matter of final checks and assembly at Sriharikota. [1]",
+   "body": [
+    "The spacecraft for the first uncrewed Gaganyaan flight finished its environmental tests on 27 December 2026 at the UR Rao Satellite Centre in Bengaluru. [1] ISRO calls these critical flight-acceptance tests. [1]",
+    "A launch shakes a spacecraft hard, so the module was mounted on a shaker and vibrated at 1.48 times the level expected at lift-off. [1] More than 450 sensors recorded how it behaved, and the results matched the predictions closely. [1]",
+    "Space brings a second problem, which is heat and cold without air. In a vacuum chamber the module was taken from minus 30 to plus 50 degrees Celsius. [1] Engineers also checked in 138 configurations that its sensors and thrusters point the right way. [1]",
+    "More checks remain. Tests for electromagnetic interference, sound levels and solar panel deployment come before the module leaves for Sriharikota in January 2027. [1] There it will be joined with the Crew Escape System and the human-rated launch vehicle. [1] The launch is planned for the first quarter of 2027. [1][2]",
+    "Two more uncrewed missions, G2 and G3, will follow before astronauts fly. [2] The first crewed mission is targeted for 2028, in an orbit of about 400 km. [2]"
+   ],
+   "facts": [
+    "Gaganyaan is India's crewed orbital spacecraft, designed to carry three people to low Earth orbit. [3]",
+    "G1, G2 and G3 are uncrewed; the first crewed mission is called H1. [2]",
+    "The launch vehicle is a human-rated version of LVM3. [3]",
+    "A thermovac test copies the heat and cold of orbit in a vacuum. [1]",
+    "DRDO supplies life support items, including space food and the module's parachutes. [3]"
+   ],
+   "mains": {
+    "q": "What does India gain from human spaceflight that uncrewed missions cannot give it? Examine.",
+    "points": [
+     "The programme: three uncrewed flights before a crew in 2028. [2]",
+     "Technology: a human-rated rocket, crew escape and life support. [1][3]",
+     "Institutions: ISRO working with DRDO and HAL. [3]",
+     "The caution: tests such as vibration at 1.48 times launch levels show why schedules slip. [1]"
+    ]
+   },
+   "mcq": {
+    "q": "With reference to the Gaganyaan programme, consider the following statements: 1. The G1 mission will carry two astronauts. 2. The spacecraft is planned for low Earth orbit. Which of the statements given above is/are correct?",
+    "o": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "a": 1,
+    "why": "G1 is uncrewed, and the spacecraft is meant for low Earth orbit. [2][3]"
+   },
+   "past": [
+    {
+     "y": 2023,
+     "p": "gs3",
+     "no": "16",
+     "m": 15,
+     "g": "Chandrayaan-3 and its launch control",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-2-1.pdf"
+    },
+    {
+     "y": 2024,
+     "p": "gs3",
+     "no": "6",
+     "m": 10,
+     "g": "Electronic toll collection: technology and change",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-1-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Orbital Module for G1 has successfully completed its environment tests",
+     "url": "https://www.isro.gov.in/OrbitalModuleforG1.html",
+     "note": "ISRO, 28 Dec 2026",
+     "kind": "Official release"
+    },
+    {
+     "n": 2,
+     "title": "Gaganyaan-4",
+     "url": "https://en.wikipedia.org/wiki/Gaganyaan-4",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "Gaganyaan",
+     "url": "https://en.wikipedia.org/wiki/Gaganyaan",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Defence",
+   "pt": "pre-5-4",
+   "head": "Pinaka's guided rocket reaches full range",
+   "deck": "A better rocket that fits the launcher the Army already owns is a cheap way to reach further. [1][2]",
+   "body": [
+    "DRDO flight-tested an advanced version of the Pinaka Long Range Guided Rocket on 29 December 2026 at Chandipur in Odisha. [1] It flew to the maximum range asked of it and met the Army's provisional requirements. [1]",
+    "The test came exactly a year after the rocket's first flight on 29 December 2025, when it covered 120 km. [2] The new version adds guidance and control technology developed by DRDO. [1]",
+    "Range is the point. The enhanced Mark-I rocket reaches 45 km, while the long-range guided version reaches 120 km. [3]",
+    "The rocket can be fired from the Pinaka launcher already in service. [2] The Army therefore gains reach without buying a new vehicle. Pinaka was used in the Kargil War against positions on the mountain tops. [3]",
+    "The Armament Research and Development Establishment designed the rocket with the High Energy Materials Research Laboratory. [2]"
+   ],
+   "facts": [
+    "Pinaka is a multiple launch rocket system developed by DRDO for the Indian Army. [3]",
+    "The Long Range Guided Rocket version has a range of 120 km. [2][3]",
+    "The Integrated Test Range is at Chandipur, Odisha. [1]",
+    "Pinaka was used in the Kargil War. [3]"
+   ],
+   "mains": {
+    "q": "Upgrading systems already in service can matter more than buying new ones. Discuss with examples from Indian defence production.",
+    "points": [
+     "The example: a 120 km rocket for a launcher already in use. [2]",
+     "The gain: from 45 km to 120 km without a new vehicle. [3]",
+     "The base: DRDO laboratories working together on design. [2]",
+     "The test: meeting the Army's stated requirements. [1]"
+    ]
+   },
+   "mcq": {
+    "q": "Pinaka, often seen in the news, is a:",
+    "o": [
+     "Surface-to-air missile system",
+     "Multiple launch rocket system",
+     "Light combat helicopter",
+     "Anti-submarine torpedo"
+    ],
+    "a": 1,
+    "why": "Pinaka is a multiple launch rocket system developed by DRDO for the Indian Army. [3]"
+   },
+   "past": [
+    {
+     "y": 2025,
+     "p": "gs3",
+     "no": "20",
+     "m": 15,
+     "g": "Maritime and coastal security",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-9.pdf"
+    },
+    {
+     "y": 2023,
+     "p": "gs3",
+     "no": "19",
+     "m": 15,
+     "g": "Security challenges and the central agencies",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-2-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "DRDO flight-tests Pinaka Long Range Guided Rocket advanced version",
+     "url": "https://www.zeebiz.com/india/news-drdo-flight-tests-pinaka-long-range-guided-rocket-advanced-version-407841",
+     "note": "Zee Business, 30 Dec 2026",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Maiden flight test of Pinaka Long Range Guided Rocket",
+     "url": "https://www.newsonair.gov.in/drdo-successfully-conducts-maiden-flight-test-of-pinaka-long-range-guided-rocket-at-itr-chandipur",
+     "note": "All India Radio, 29 Dec 2025",
+     "kind": "Official release"
+    },
+    {
+     "n": 3,
+     "title": "Pinaka multi-barrel rocket launcher",
+     "url": "https://en.wikipedia.org/wiki/Pinaka_multi-barrel_rocket_launcher",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  }
+ ],
+ "also": [
+  {
+   "t": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+   "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+   "s": "RBI",
+   "k": "Growth, inflation and banking"
+  },
+  {
+   "t": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
+   "u": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
+   "s": "The Hindu",
+   "k": "Growth, inflation and banking"
+  },
+  {
+   "t": "Back from the border on Sheikh Hasina’s bid to return to Bangladesh",
+   "u": "https://www.thehindu.com/videos/back-from-the-border-on-sheikh-hasinas-bid-to-return-to-bangladesh/article71871748.ece",
+   "s": "The Hindu",
+   "k": "India and its neighbourhood"
+  },
+  {
+   "t": "Delhi High Court Grants Bail To Advocate Accused Of Creating Ruckus In Supreme Court, Making Allegations Against CJI Surya Kant",
+   "u": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-grants-bail-to-advocate-accused-of-creating-ruckus-in-supreme-court-making-allegations-against-cji-surya-kant-564392",
+   "s": "LiveLaw",
+   "k": "Judiciary"
+  },
+  {
+   "t": "UP Must Comply With Verdict Against Over 91% Reservation In 4 Medical Colleges; Plan To File SLP No Excuse: Allahabad High Court",
+   "u": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-up-comply-verdict-over-91-percent-reservation-medical-colleges-564384",
+   "s": "LiveLaw",
+   "k": "Judiciary"
+  },
+  {
+   "t": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+   "u": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
+   "s": "The Hindu",
+   "k": "Growth, inflation and banking"
+  },
+  {
+   "t": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+   "u": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+   "s": "RBI",
+   "k": "Growth, inflation and banking"
+  },
+  {
+   "t": "Thirty-four lakh beneficiaries under PM Surya Ghar receive zero electricity bills",
+   "u": "https://www.thehindubusinessline.com/economy/policy/thirty-four-lakh-beneficiaries-under-pm-surya-ghar-receive-zero-electricity-bills/article71869320.ece",
+   "s": "BusinessLine",
+   "k": "Infrastructure and energy"
+  },
+  {
+   "t": "Govt ensured adequate fertiliser supply despite Covid, Hormuz crises: Agriculture minister in LS",
+   "u": "https://www.thehindubusinessline.com/economy/agri-business/govt-ensured-adequate-fertiliser-supply-despite-covid-hormuz-crises-agriculture-minister-in-ls/article71868070.ece",
+   "s": "BusinessLine",
+   "k": "Agriculture and food"
+  },
+  {
+   "t": "State governments’ have primary responsibility for reporting illegal mining, enforcement: Parliament Committee",
+   "u": "https://www.thehindu.com/news/national/state-governments-have-primary-responsibility-for-reporting-illegal-mining-enforcement-parliament-committee/article71869671.ece",
+   "s": "The Hindu",
+   "k": "Parliament and legislatures"
+  },
+  {
+   "t": "India's growth to remain resilient in 2027, capex and exports to drive momentum, say economists",
+   "u": "https://economictimes.indiatimes.com/news/economy/indicators/indias-growth-to-remain-resilient-in-2027-capex-and-exports-to-drive-momentum-say-economists/articleshow/137145394.cms",
+   "s": "The Economic Times",
+   "k": "Trade and industry"
+  },
+  {
+   "t": "Ageing mother wants experts to decide if her disabled daughter needs hysterectomy; moves Gujarat High Court",
+   "u": "https://www.thehindu.com/news/national/gujarat/aging-mother-wants-experts-to-decide-if-her-disabled-daughter-needs-hysterectomy-moves-high-court/article71869259.ece",
+   "s": "The Hindu",
+   "k": "Judiciary"
+  },
+  {
+   "t": "Industrial inputs, capital goods dominate India’s imports from China as economy grows: Govt",
+   "u": "https://www.thehindubusinessline.com/economy/industrial-inputs-capital-goods-dominate-indias-imports-from-china-as-economy-grows-govt/article71869042.ece",
+   "s": "BusinessLine",
+   "k": "India and its neighbourhood"
+  },
+  {
+   "t": "Ninth Session of Eighteenth Lok Sabha Concludes; Productivity Exceeds 141 per Cent: Lok Sabha Speaker",
+   "u": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356900",
+   "s": "PIB",
+   "k": "Parliament and legislatures"
+  }
+ ],
+ "figures": [
+  {
+   "name": "Renewables, share of final energy use",
+   "show": "34.9%",
+   "year": "2021",
+   "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=IN"
+  },
+  {
+   "name": "Fine dust (PM2.5) people breathe",
+   "show": "54.1 µg/m³",
+   "year": "2023",
+   "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=IN"
+  },
+  {
+   "name": "People using the internet",
+   "show": "70%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IN"
+  },
+  {
+   "name": "Women in the Lok Sabha",
+   "show": "13.8%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=IN"
+  },
+  {
+   "name": "Remittances received, share of GDP",
+   "show": "3.9%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=IN"
+  },
+  {
+   "name": "Research spending, share of GDP",
+   "show": "0.8%",
+   "year": "2022",
+   "url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS?locations=IN"
+  },
+  {
+   "name": "Military spending, share of GDP",
+   "show": "2.3%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS?locations=IN"
+  },
+  {
+   "name": "Population",
+   "show": "146.4 crore",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IN"
+  }
+ ],
+ "check": null,
+ "no": 1
+}

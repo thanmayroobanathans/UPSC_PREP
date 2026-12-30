@@ -1,0 +1,40 @@
+const test = require('node:test'), assert = require('node:assert/strict'), fs = require('fs'), path = require('path');
+const { tex, esc, url } = require('../bot/latex.js'), W = require('../bot/writer.js'), E = require('../bot/edition.js'), TOPICS = require('../bot/topics.js');
+const S = [{ n: 1, kind: 'Report', title: 'Panel report', url: 'https://a.example/1', note: 'The Paper', text: 'The panel met on 4 March and backed a fund of ₹500 crore for rural roads.' }, { n: 2, kind: 'Wikipedia', title: 'Finance Commission', url: 'https://en.wikipedia.org/wiki/Finance_Commission', note: 'Wikipedia', text: 'The Finance Commission is set up under Article 280 every five years by the President.' }];
+const art = o => ({ head: 'Panel backs roads fund', deck: 'A fund is planned. [1]', body: ['The panel backed a fund of ₹500 crore for rural roads. [1]'], facts: ['The Finance Commission is set up under Article 280. [2]', 'It has 40 members. [2]'], mains: { q: 'Discuss.', points: ['Rural roads need a fund. [1]', 'The President sets up the Commission. [2]'] }, mcq: { q: 'Which Article?', o: ['1', '2', '280', '4'], a: 2, why: 'Article 280 sets it up. [2]' }, ...o });
+
+test('LaTeX commands in a story are printed, never run', () => {
+  assert.equal(esc('50% & _x_ {y} \\input{/etc/passwd} $z$ #1'), '50\\% \\& \\_x\\_ \\{y\\} \\textbackslash{}input\\{/etc/passwd\\} \\$z\\$ \\#1');
+  assert.equal(url('https://x.in/a}\\write18{ls}'), ''); assert.equal(url('javascript:alert(1)'), ''); assert.equal(url('https://x.in/a%20b?c=1&d=2'), 'https://x.in/a\\%20b?c=1\\&d=2');
+});
+test('sentences without support are cut, and the cut is counted', async () => {
+  const h = await W.hold(art({ body: ['The panel backed a fund of ₹500 crore for rural roads. [1] It will cost ₹900 crore. [1] The minister was delighted with the plan and praised every member of the panel warmly.'] }), S);
+  assert.deepEqual(h.body, ['The panel backed a fund of ₹500 crore for rural roads. [1]']); assert.deepEqual(h.facts, ['The Finance Commission is set up under Article 280. [2]']); assert.equal(h.check.cut, 3);
+});
+test('a short bridge stands only before a sourced sentence and without new names', async () => {
+  const f = async b => (await W.hold(art({ body: [b] }), S)).body[0] || '', ok = 'The panel backed a fund for rural roads. [1]';
+  assert.equal(await f('The money is the main point. ' + ok), 'The money is the main point. ' + ok); assert.equal(await f('Narmada is the main point. ' + ok), ok); assert.equal(await f(ok + ' The money is the main point.'), ok); assert.equal(await f('There were 3 reasons. ' + ok), ok);
+});
+test('a sentence the second check rejects goes too', async () => { const h = await W.hold(art(), S, async () => ({ bad: [1] })); assert.equal(h.body.length, 0) });
+test('sources are renumbered in the order the article uses them', () => {
+  const a = E.finish({ paper: 'gs2', topic: 'Federalism' }, art({ deck: 'The Commission is set up under Article 280. [2]' }), S); assert.match(a.deck, /\[1\]$/); assert.equal(a.src[0].title, 'Finance Commission'); assert.match(a.body[0], /\[2\]$/); assert.equal(a.pt, 'pre-1-6');
+});
+test('past questions come from the topic and carry a link to UPSC', () => { for (const t of Object.keys(TOPICS)) { const l = E.pastFor(t, 'state policy'); if (l === null) continue; assert.ok(l.length <= 2, t); for (const p of l) { assert.match(p.url, /^https:\/\//); assert.ok(p.g && p.y >= 2021) } } });
+test('the choice of stories spreads over topics and skips routine notices', () => {
+  const mk = (title, topic, paper, score) => ({ title, topic, paper, score, source: 'Mint', also: [], url: 'https://m/' + title }), l = [...Array(6)].map((_, i) => mk('Court story ' + i, 'Judiciary', 'gs2', 20 - i)).concat(mk('Money Market Operations as on 3 May', 'Growth, inflation and banking', 'gs3', 99), mk('Crop story', 'Agriculture and food', 'gs3', 5));
+  assert.deepEqual(E.choose(l).map(s => s.title), ['Court story 0', 'Court story 1', 'Crop story']);
+});
+test('without AI a release runs as issued, and background must be named in it', () => {
+  const body = 'The Finance Commission met today.\n' + 'It heard the States on grants. '.repeat(30), P = [{ n: 1, kind: 'Official release', title: 'Commission meets', url: 'https://pib.gov.in/1', note: 'Press Information Bureau', text: body }, { n: 2, kind: 'Wikipedia', title: 'Hinckley Institute', url: 'https://en.wikipedia.org/wiki/H', note: 'Wikipedia', text: 'An institute in Utah that gives scholarships.' }, { ...S[1], n: 3 }];
+  const a = E.asIssued({ source: 'PIB', title: 'Commission meets', topic: 'Federalism', paper: 'gs2' }, body, P); assert.deepEqual(a.src.map(x => x.title), ['Commission meets', 'Finance Commission']); assert.equal(E.asIssued({ source: 'Mint', title: 'x', topic: 'Federalism', paper: 'gs2' }, body, P), null);
+});
+test('headlines in capitals are calmed', () => assert.equal(E.brief([{ t: 'NINTH SESSION OF LOK SABHA CONCLUDES', s: 'PIB', k: 'x' }])[0].t, 'Ninth Session of Lok Sabha Concludes'));
+test('the run waits for 5 am in India and runs once a day', () => { const at = t => Date.parse('2026-12-30T' + t + ':00+05:30'); assert.equal(E.dueNow(at('04:50'), false), false); assert.equal(E.dueNow(at('05:01'), false), true); assert.equal(E.dueNow(at('07:00'), true), false) });
+test('every filed issue is complete and says what it is', () => {
+  const root = path.join(__dirname, '..'), list = JSON.parse(fs.readFileSync(path.join(root, 'editions/index.json'), 'utf8')); assert.ok(list.length); assert.deepEqual(list.map(x => x.d), list.map(x => x.d).sort().reverse()); assert.equal(new Set(list.map(x => x.no)).size, list.length);
+  for (const x of list.slice(0, 40)) {
+    const f = k => path.join(root, `editions/${x.d.slice(0, 4)}/${x.d}.${k}`), e = JSON.parse(fs.readFileSync(f('json'), 'utf8')); assert.equal(fs.readFileSync(f('pdf')).subarray(0, 5).toString(), '%PDF-'); assert.equal(e.stories.length, x.heads.length);
+    for (const s of e.stories) { const n = new Set(s.src.map(y => y.n)), used = [s.deck, ...s.body, ...s.facts, ...(s.mains?.points || []), s.mcq?.why || ''].join(' ').match(/\[(\d+)\]/g) || []; assert.ok(used.length, s.head); used.forEach(u => assert.ok(n.has(+u.slice(1, -1)), `${x.d} ${s.head} ${u}`)); s.src.forEach(y => assert.match(y.url, /^https:\/\//)); if (s.mcq) assert.ok(s.mcq.o.length === 4 && s.mcq.a >= 0 && s.mcq.a < 4) }
+    assert.match(tex(e, 'fonts'), /UPSC has no part in it/); assert.ok(!/100 ?%|guarantee|sure to clear/i.test(e.stories.map(s => s.head + s.deck).join(' ')));
+  }
+});

@@ -29,7 +29,8 @@ const Library = (() => {
   }
 
   /* ---------- the collections ---------- */
-  const get = async (url, ms = 15000) => { for (let k = 0; ; k++) { const r = await fetch(url, { signal: AbortSignal.timeout(ms) }); const j = r.ok ? await r.json() : null, busy = r.status === 429 || /too-busy|ratelimited|maxlag/.test(j?.error?.code || ''); if (j && !j.error) return j; if (!busy || k > 1) throw new Error(j?.error?.code || 'HTTP ' + r.status); await new Promise(ok => setTimeout(ok, 1500 * 2 ** k)) } }; // a busy library is asked again after 1.5 and 3 seconds, then left alone
+  const NODE = typeof window === 'undefined', HEAD = NODE ? { headers: { 'user-agent': 'AIR1Portal/3.0 (https://github.com/thanmayroobanathans/UPSC_PREP; study tool)' } } : {}; // the bot says who it is; a browser does so by itself
+  const get = async (url, ms = 15000) => { for (let k = 0; ; k++) { const r = await fetch(url, { signal: AbortSignal.timeout(ms), ...HEAD }); const j = r.ok ? await r.json() : null, busy = r.status === 429 || /too-busy|ratelimited|maxlag/.test(j?.error?.code || ''); if (j && !j.error) return j; if (!busy || k > 1) throw new Error(j?.error?.code || 'HTTP ' + r.status); await new Promise(ok => setTimeout(ok, (NODE ? 6000 : 1500) * 2 ** k)) } }; // a busy library is asked again after 1.5 and 3 seconds, then left alone
   const pool = async (list, n, f) => { const out = [], q = list.map((x, i) => [x, i]); await Promise.all(Array.from({ length: n }, async () => { for (let j; j = q.shift();) out[j[1]] = await f(j[0]) })); return out };
   const api = (host, o) => `https://${host}/w/api.php?` + new URLSearchParams({ format: 'json', formatversion: '2', origin: '*', ...o });
   async function wiki(queries, each = 3) {
@@ -57,7 +58,7 @@ const Library = (() => {
     for (const a of list.slice(0, 4)) {
       const part = partOf(a); if (!part) continue; const page = `Constitution of India (2020)/Part ${part}`;
       try {
-        seen[part] ||= get(api('en.wikisource.org', { action: 'parse', page, prop: 'text', redirects: '1', disablelimitreport: '1' }), 25000).then(j => { const d = new DOMParser().parseFromString(j.parse?.text || '', 'text/html'); d.querySelectorAll('style,script,sup,.reference').forEach(e => e.remove()); d.querySelectorAll('p,div,dd,li,br').forEach(e => e.append('\n')); return d.body.textContent.replace(/\u200b/g, '').replace(/[ \t]+/g, ' ').replace(/ *\n\s*/g, '\n') });
+        seen[part] ||= get(api('en.wikisource.org', { action: 'parse', page, prop: 'text', redirects: '1', disablelimitreport: '1' }), 25000).then(j => { if (NODE) return String(j.parse?.text || '').replace(/<(style|script|sup)[\s\S]*?<\/\1>/g, '').replace(/<\/(p|div|dd|li)>|<br ?\/?>/g, '\n').replace(/<[^>]+>/g, '').replace(/&#160;|&nbsp;/g, ' ').replace(/&#8203;|\u200b/g, '').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/[ \t]+/g, ' ').replace(/ *\n\s*/g, '\n'); const d = new DOMParser().parseFromString(j.parse?.text || '', 'text/html'); d.querySelectorAll('style,script,sup,.reference').forEach(e => e.remove()); d.querySelectorAll('p,div,dd,li,br').forEach(e => e.append('\n')); return d.body.textContent.replace(/\u200b/g, '').replace(/[ \t]+/g, ' ').replace(/ *\n\s*/g, '\n') });
         const t = cutArticle(await seen[part], a); if (t) out.push({ head: '', text: t.slice(0, 2200), src: { kind: 'Constitution', title: `Article ${a}, Constitution of India`, url: 'https://en.wikisource.org/wiki/' + encodeURIComponent(page.replace(/ /g, '_')), note: /^124[ABC]$/.test(a) ? 'struck down by the Supreme Court in 2015, so not in force' : 'text as printed in 2020; check later amendments' } });
       } catch { bad++ }
     }

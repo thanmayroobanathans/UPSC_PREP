@@ -16,7 +16,8 @@ For a public link, turn on GitHub Pages: Settings, Pages, Deploy from a branch, 
 
 | Screen | Use |
 | --- | --- |
-| Today | One session for the time you have: retest old mistakes, learn one topic, answer UPSC's questions on it, write an answer, log the news |
+| Today | One session for the time you have: retest old mistakes, learn one topic, answer UPSC's questions on it, write an answer, read the paper |
+| Newspaper | AIR 1 Daily: a fresh issue each morning as a LaTeX PDF and on the page, with sources, study notes, a test and an archive you can search |
 | Prelims | The real 2021 to 2026 papers on a 100-question answer sheet, marked with the official key against that year's cut-off; ten-question drills by topic; what your guesses really earn |
 | Mains answers | 474 real GS questions of 2021 to 2026, indexed by syllabus topic; timed writing; marking on five parts of the answer; rewrite the weakest part |
 | Mistakes | Every miss, why you missed it, and retests after 3, 10 and 30 days until it is right three times running |
@@ -79,13 +80,37 @@ How an answer is made: the AI turns your question into searches, the passages th
 
 Without an AI key you still get the passages. OpenAlex allows about 100 free searches a day for each internet connection. In the claude.ai copy, Claude searches the web instead.
 
-## The morning newspaper bot
+## AIR 1 Daily, the newspaper
 
-Every day at about 6:41 am in India, GitHub Actions runs `bot/daily.js`. It reads the public feeds of The Hindu, The Economic Times, BusinessLine, Mint, The Wall Street Journal, BBC, The Diplomat, LiveLaw, Mongabay India, Carbon Brief, UN News, NASA, PIB and RBI, drops sport, crime and party quarrels, merges repeats, ranks what is left by how well it fits the syllabus, and sends you:
+Each morning `bot/edition.js` picks up to eight stories that fit the syllabus and turns them into a paper. Every article ends with facts for Prelims, a Mains question with points, two real UPSC questions on the same topic, and its sources. A test on the issue closes the paper. The PDF is set with XeLaTeX and filed for good:
+
+- `editions/2026/2026-12-30.pdf` is the paper
+- `editions/2026/2026-12-30.tex` is its LaTeX source. To build it yourself: `cd editions/2026 && xelatex 2026-12-30.tex` (run it twice for the page numbers)
+- `editions/2026/2026-12-30.json` holds the articles for the website
+- `editions/index.json` lists every issue for the archive
+
+**What the articles are written from.** The full text of PIB, RBI and UN News releases; the headline and summary line that newspapers put in their public feeds, never the article itself; and background from Wikipedia, the Constitution, research abstracts and the World Bank. Each sentence names its source by number.
+
+**What checks them.** A sentence is cut if it names no source, if it holds a figure its source does not have, or if a second reading by the AI finds that the source does not back it. The last page says how many were cut. This catches most errors, not all, so open the source before you rely on a fact.
+
+### Switch on full articles
+
+1. Get a free key at [Google AI Studio](https://aistudio.google.com/apikey).
+2. In this repository: Settings, Secrets and variables, Actions, New repository secret. Name it `GEMINI_API_KEY` and paste the key. Never put it in a file here.
+3. In the Actions tab, open **daily news** and press **Run workflow**, or wait for the morning.
+
+Without the key the paper carries PIB releases as issued, with no study notes and no test. If no release can be read that day, no issue is filed.
+
+No newspaper can promise a rank. This one gives you the day's issues in the shape UPSC asks for them, and tells you what you did not take in.
+
+## The morning news bot
+
+Every morning after 5 am in India, GitHub Actions runs `bot/daily.js`. It reads the public feeds of The Hindu, The Economic Times, BusinessLine, Mint, The Wall Street Journal, BBC, The Diplomat, LiveLaw, Mongabay India, Carbon Brief, UN News, NASA, PIB and RBI, drops sport, crime and party quarrels, merges repeats, ranks what is left by how well it fits the syllabus, and sends you:
 
 - up to 12 stories sorted by GS paper, with links
 - one Mains question, with the points hidden until you tap
 - three Prelims quiz polls
+- the day's AIR 1 Daily as a PDF
 
 It sends headlines and links. It does not download or share newspaper PDFs, which are copyrighted. The same list appears under Current affairs in the portal, and every story that fits the syllabus is added to a monthly log in `news/`, which the Library searches.
 
@@ -96,7 +121,7 @@ It sends headlines and links. It does not download or share newspaper PDFs, whic
 3. Open your new bot in Telegram and press **Start**.
 4. In the Actions tab, open **daily news** and press **Run workflow**. The bot waits up to five minutes for your message, then replies with your chat id and today's news.
 5. Save that number as a second secret, `TELEGRAM_CHAT_ID`. For more people, separate the ids with commas.
-6. That is all. It runs by itself every morning.
+6. That is all. It runs by itself every morning. GitHub can start a timed run hours late, so several are booked through the night; the first one after 5 am does the work and the rest stop.
 
 If a paper refuses GitHub's servers, the run log says which feed was skipped and the rest still arrive. To see the messages without sending them: `node bot/daily.js --dry`. To change sources or topics, edit `bot/feeds.js`.
 

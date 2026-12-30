@@ -129,7 +129,7 @@ async function ai(btn, prompt, o = {}) {
 }
 
 /* ---------- views ---------- */
-const TABS = [['today', 'Today'], ['prelims', 'Prelims'], ['answers', 'Mains answers'], ['mist', 'Mistakes'], ['revise', 'Revision'], ['syllabus', 'Syllabus'], ['library', 'Library'], ['news', 'Current affairs'], ['marks', 'Marks'], ['interview', 'Interview'], ['plan', 'Plan']];
+const TABS = [['today', 'Today'], ['paper', 'Newspaper'], ['prelims', 'Prelims'], ['answers', 'Mains answers'], ['mist', 'Mistakes'], ['revise', 'Revision'], ['syllabus', 'Syllabus'], ['library', 'Library'], ['news', 'Current affairs'], ['marks', 'Marks'], ['interview', 'Interview'], ['plan', 'Plan']];
 let view = 'today';
 const KEEP = ['paper', 'q', 'mq', 'apaper', 'ayear', 'qs', 'qn', 'ownQ', 'omr', 'drill', 'topic', 'len', 'useAll', 'exact'];
 const U = { paper: 'pre', find: '', topic: '', apaper: 'gs2', q: null, mq: null, res: null, quiz: null, qs: 'mix', qn: 10, brief: null, nf: 'all', chat: null, shown: {}, ans: '', card: null, ...LS.get('ui', {}) };
@@ -143,7 +143,7 @@ const planSteps = m => {
   const l = [], n = dueM().length, c = due().length, q = nextMains();
   if (n) l.push(['mist', n > 10 ? `Retest 10 old mistakes, of ${n} due` : `Retest ${n} old mistake${n > 1 ? 's' : ''}`]); if (c) l.push(['revise', `Revise ${c} card${c > 1 ? 's and topics' : ' or topic'}`]);
   nextTopics(m > 100 ? 2 : 1).forEach(x => { const t = findTop(x.t).t; l.push(['topic', `Learn: ${t}`, x.t], ['drill', `UPSC's questions on ${t}`, x.t]) });
-  if (m >= 90) { if (q) l.push(['write', `Write: ${q.g}`, q.id]); l.push(['news', 'Log two items from the newspaper']) }
+  if (m >= 90) { if (q) l.push(['write', `Write: ${q.g}`, q.id]); l.push(freshEd() ? ['paper', 'Read AIR 1 Daily and take its test'] : ['news', 'Log two items from the newspaper']) }
   return l;
 };
 V.today = () => {
@@ -353,6 +353,41 @@ V.revise = () => {
   <h2 style="margin-top:32px">Your cards</h2>${cards.length ? `<ul class="list">${cards.slice(-60).reverse().map(([id, c]) => `<li class="task" style="grid-template-columns:minmax(0,1fr) auto"><div><strong>${h(c.f)}</strong><br><small>${h(c.b)}</small></div><button class="quiet" data-a="delcard" data-v="${id}">Delete</button></li>`).join('')}</ul>` : '<p>No cards yet. Wrong answers from tests can be added in one tap.</p>'}</section>`;
 };
 
+/* AIR 1 Daily: made each morning by bot/edition.js in the GitHub copy, one PDF, one LaTeX file and one JSON file a day */
+const SITE = 'https://thanmayroobanathans.github.io/UPSC_PREP/';
+let EDS = null, ED = {}; // the list of issues, and the ones opened so far
+const freshEd = () => EDS?.[0] && gap(EDS[0].d, ymd()) < 3 ? EDS[0] : null;
+const edFile = (d, x) => `editions/${d.slice(0, 4)}/${d}.${x}`;
+const loadEds = async () => { try { const r = await fetch('editions/index.json', { cache: 'no-cache' }), l = r.ok ? await r.json() : []; EDS = (Array.isArray(l) ? l : []).filter(e => /^\d{4}-\d\d-\d\d$/.test(e?.d) && Array.isArray(e.heads)) } catch { EDS = [] } stale = true; if (view === 'paper') { if (!EDS.length) render(); loadEd() } };
+const loadEd = async () => { const d = EDS?.some(e => e.d === U.ed) ? U.ed : EDS?.[0]?.d; if (!d || ED[d]) return; ED[d] = { wait: true }; try { const r = await fetch(edFile(d, 'json')); if (!r.ok) throw 0; ED[d] = await r.json() } catch { ED[d] = { bad: true } } if (view === 'paper') render(); if (ED[d].bad) delete ED[d] };
+const readEds = () => S.kv.d.read || {};
+const srcd = (t, src) => h(t).replace(/ ?((?:\[\d+\])+)/g, (m, c) => c.match(/\d+/g).map(n => { const s = src.find(x => x.n === +n); return s && /^https:\/\//.test(s.url) ? cite(s.n, s) : '' }).join(''));
+const bare = t => t.replace(/ ?\[\d+\]/g, '');
+const pName = k => ({ gs1: 'GS 1', gs2: 'GS 2', gs3: 'GS 3', gs4: 'GS 4' })[k] || k;
+const article = (s, i, d) => `<article class="art" id="art-${i}"><p class="kick">${h(pName(s.paper))} · ${h(s.topic)}</p><h2>${h(s.head)}</h2>${s.deck ? `<p class="deck">${srcd(s.deck, s.src)}</p>` : ''}<div class="cols">${s.body.map(p => `<p>${srcd(p, s.src)}</p>`).join('')}</div>${s.official ? `<p class="soft">${h(s.official)}</p>` : ''}
+  ${s.facts?.length || s.mains ? `<div class="study two"><div>${s.facts?.length ? `<h3>For Prelims</h3><ul>${s.facts.map(f => `<li>${srcd(f, s.src)}</li>`).join('')}</ul>` : ''}${s.past?.length ? `<h3>UPSC has asked</h3><ul>${s.past.map(p => `<li>${h(p.g)}. <a href="${h(p.url)}" target="_blank" rel="noopener">${h(p.y)}, ${h(pName(p.p))}, question ${h(p.no)}</a>, ${h(p.m)} marks</li>`).join('')}</ul>` : ''}</div>
+  ${s.mains ? `<div><h3>For Mains</h3><p><em>${h(s.mains.q)}</em></p><details><summary>Points worth making</summary><ul>${s.mains.points.map(p => `<li>${srcd(p, s.src)}</li>`).join('')}</ul></details></div>` : ''}</div>` : ''}
+  <div class="row">${s.facts?.length ? `<button data-a="edcard" data-v="${i}" ${ED[d].cards?.[i] ? 'disabled' : ''}>${ED[d].cards?.[i] ? 'Card added' : 'Make a recall card'}</button>` : ''}${s.mains ? `<button data-a="edwrite" data-v="${i}">Write the Mains answer</button>` : ''}</div>
+  <details><summary>${s.src.length} source${s.src.length === 1 ? '' : 's'}</summary><ol class="srcs">${s.src.map(x => `<li value="${x.n}">${/^https:\/\//.test(x.url) ? `<a href="${h(x.url)}" target="_blank" rel="noopener">${h(x.title)}</a>` : h(x.title)}${x.note ? `, ${h(x.note)}` : ''}</li>`).join('')}</ol></details></article>`;
+const archive = () => { const f = (U.edq || '').trim().toLowerCase(), l = EDS.map(e => [e, f ? e.heads.filter(x => x.toLowerCase().includes(f)) : e.heads]).filter(([e, m]) => m.length || nice(e.d).toLowerCase().includes(f)), R = readEds(); let mon = '';
+  return l.slice(0, U.edall ? 9999 : 31).map(([e, m]) => { const k = day(e.d).toLocaleDateString('en-IN', { month: 'long', year: 'numeric' }), top = k === mon ? '' : `<h3 style="margin:22px 0 4px">${mon = k}</h3>`; return `${top}<div class="iss"><b class="num">${day(e.d).getDate()}</b><div><button class="quiet" data-a="ed" data-v="${e.d}">${h((f && m.length ? m : e.heads)[0])}</button><small>${e.heads.length} article${e.heads.length === 1 ? '' : 's'}, ${e.pages} pages${R[e.d] ? ', read' : ''}</small></div><a href="${edFile(e.d, 'pdf')}" target="_blank" rel="noopener">PDF</a></div>` }).join('') + (l.length > 31 && !U.edall ? `<button class="quiet" data-a="edall">Show all ${l.length} issues</button>` : '') || '<p>No headline has that word.</p>' };
+V.paper = () => {
+  const intro = 'A daily paper for this exam, set in LaTeX. Each article is written from named sources and ends with what to learn for Prelims, a Mains question and what UPSC has asked before.';
+  if (!LIVE) return `<section class="band field"><h1>AIR 1 Daily</h1><p style="margin-top:10px">${intro}</p><p>The paper and its archive are kept on the website, because this copy cannot load files.</p><a class="btn go" href="${SITE}#paper" target="_blank" rel="noopener">Open the newspaper</a></section>`;
+  if (!EDS) return '<section class="band field"><h1>AIR 1 Daily</h1><p style="margin-top:10px">Opening the paper.</p></section>';
+  if (!EDS.length) return `<section class="band field"><h1>AIR 1 Daily</h1><p style="margin-top:10px">${intro}</p><p>No issue could be opened. Check your internet, then try again.</p><button class="go" data-a="edretry">Try again</button></section>`;
+  const e = EDS.find(x => x.d === U.ed) || EDS[0], E = ED[e.d], q = E?.stories?.filter(s => s.mcq).length, R = readEds()[e.d];
+  return `<section class="band field mast"><h1>AIR 1 Daily</h1><p class="dl"><span>${day(e.d).toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}</span><span>No. ${e.no}</span><span>${e.pages} pages</span></p>
+  <div class="row"><a class="btn go" href="${edFile(e.d, 'pdf')}" target="_blank" rel="noopener">Read the PDF</a><a class="btn" href="${edFile(e.d, 'pdf')}" download="AIR 1 Daily ${e.d}.pdf">Download</a>${q ? `<button data-a="edtest">Take the test (${q})</button>` : ''}<a href="${edFile(e.d, 'tex')}" target="_blank" rel="noopener">LaTeX source</a></div>
+  ${E?.stories ? `<ol class="toc">${E.stories.map((s, i) => `<li><button class="quiet" data-a="edgo" data-v="${i}">${h(s.head)}</button> <small>${h(pName(s.paper))}, ${h(s.topic)}</small></li>`).join('')}</ol>` : ''}</section>
+  ${E?.stories ? `<section class="band">${E.stories.map((s, i) => article(s, i, e.d)).join('')}
+  <div class="box"><h2>Finished reading?</h2><p style="margin-top:8px">${q ? `Close the articles and answer ${q} questions from this issue. What you miss goes into your mistake book.` : 'Mark it as read so the archive remembers.'}</p><div class="row">${q ? '<button class="go" data-a="edtest">Take the test</button>' : ''}<button data-a="edread" ${R ? 'disabled' : ''}>${R ? `Read on ${nice(R)}` : 'Mark as read'}</button></div></div>
+  <p class="soft" style="margin-top:18px">${E.by === 'sources' ? 'Official releases as issued, with background from the sources named.' : `Written by ${h(E.by)} from the sources named under each article.`}${E.check?.all ? ` A machine check removed ${E.check.cut} of ${E.check.all} sentences that the sources did not support.` : ''} A check can miss things, so open the source before you rely on a fact.</p></section>
+  ${E.figures?.length ? `<section class="band wash"><h2>India in figures</h2><p style="margin-top:8px">Newest World Bank values, with the year.</p><div class="figs">${E.figures.map(f => `<a href="${h(f.url)}" target="_blank" rel="noopener"><b class="num">${h(f.show)}</b><span>${h(f.name)}<small>${h(f.year)}</small></span></a>`).join('')}</div></section>` : ''}
+  ${E.also?.length ? `<section class="band"><h2>Also in the papers</h2><ul class="list">${E.also.map(x => `<li><a href="${/^https:\/\//.test(x.u) ? h(x.u) : '#paper'}" target="_blank" rel="noopener">${h(x.t)}</a><br><small>${h(x.s)}, ${h(x.k)}</small></li>`).join('')}</ul></section>` : ''}` : `<section class="band"><p>${E?.bad ? 'The articles could not be opened here. The PDF above has the whole issue.' : 'Opening the articles.'}</p></section>`}
+  <section class="band wash"><h2>Archive</h2><p style="margin-top:8px">${EDS.length === 1 ? 'This is the first issue. Each new one is added here.' : `${EDS.length} issues, ${EDS.filter(x => readEds()[x.d]).length} read.`}</p><label style="max-width:420px">Search the headlines<input id="edFind" type="search" value="${h(U.edq || '')}" placeholder="GST, Supreme Court, ISRO"></label><div id="edList">${archive()}</div></section>`;
+};
+
 let PAPER = null; // written every morning by bot/daily.js in the GitHub copy
 if (location.hostname.endsWith('.github.io') || location.hostname === 'localhost') fetch('news/today.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items) && /^\d{4}-\d\d-\d\d$/.test(j.date) && gap(j.date, ymd()) < 3) { PAPER = j; stale = true } }).catch(() => { });
 const PSEL = v => ['gs1', 'gs2', 'gs3', 'gs4', 'essay', 'pre'].map(k => `<option value="${k}" ${v === k ? 'selected' : ''}>${label(k)}</option>`).join('');
@@ -414,7 +449,7 @@ function render(top) {
   if (a && a !== 'find') document.getElementById(a)?.focus({ preventScroll: true });
 }
 const tidy = () => { if (S.papers.d[U.omr]?.done) U.omr = null; if (U.drill?.done) U.drill = null; if (U.quiz?.done) U.quiz = null; keep() }; // finished sheets are put away when you leave them
-const go = (v, id, at) => { if (v !== view) { tidy(); note('') } view = v; if (v === 'library') loadFigs(); if (location.hash.slice(1) !== v) history.replaceState(null, '', '#' + v); render(!id); if (id) $('#t-' + CSS.escape(id))?.scrollIntoView({ block: 'center' }); if (at) document.getElementById(at)?.scrollIntoView({ block: 'start' }) };
+const go = (v, id, at) => { if (v !== view) { tidy(); note('') } view = v; if (v === 'library') loadFigs(); if (v === 'paper' && LIVE) EDS?.length ? loadEd() : loadEds(); if (location.hash.slice(1) !== v) history.replaceState(null, '', '#' + v); render(!id); if (id) $('#t-' + CSS.escape(id))?.scrollIntoView({ block: 'center' }); if (at) document.getElementById(at)?.scrollIntoView({ block: 'start' }) };
 addEventListener('hashchange', () => { if (hash() !== view) go(hash()) });
 let down = false; addEventListener('pointerdown', () => down = true, true); addEventListener('pointerup', () => setTimeout(() => down = false, 50), true); addEventListener('pointercancel', () => down = false, true);
 const typing = () => main.contains(document.activeElement) && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
@@ -430,6 +465,8 @@ const setTopic = (id, o) => S.topics.put(id, { s: st(id), ...S.topics.d[id], ...
 const hashOf = t => { let n = 5381; for (const c of t) n = (n * 33 ^ c.codePointAt(0)) >>> 0; return n.toString(36) };
 const addCard = (f, b) => S.cards.put(uid(), { f, b, due: plus(ymd(), 1), iv: 0 });
 const shrink = f => new Promise((ok, no) => { const i = new Image(), u = URL.createObjectURL(f); i.onload = () => { const k = Math.min(1, 1600 / Math.max(i.width, i.height)), c = document.createElement('canvas'); c.width = i.width * k; c.height = i.height * k; c.getContext('2d').drawImage(i, 0, 0, c.width, c.height); URL.revokeObjectURL(u); c.toBlob(b => b ? ok(b) : no(), 'image/jpeg', .85) }; i.onerror = no; i.src = u });
+const curEd = () => EDS.some(e => e.d === U.ed) ? U.ed : EDS[0].d;
+const DAILY = { 'Growth, inflation and banking': 'economy', 'Budget and taxation': 'economy', 'Trade and industry': 'economy', 'Agriculture and food': 'economy', 'Infrastructure and energy': 'economy', 'Science and technology': 'science', Defence: 'science', Health: 'science', 'Environment and climate': 'environment', 'Disaster management': 'geography', Geography: 'geography', 'Heritage and culture': 'culture', 'Modern and world history': 'history' };
 const startQuiz = (l, ai) => { U.quiz = { l, a: l.map(() => null), ai }; go('prelims'); scrollTo(0, 0) };
 const topicOf = m => { const c = MCQT[MCQ.indexOf(m)]; return c ? Mastery.id(c) : '' };
 const pick = (s, n) => { const l = MCQ.filter(m => s === 'mix' ? m[0] !== 'csat' : m[0] === s); for (let i = l.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[l[i], l[j]] = [l[j], l[i]] } return l.slice(0, n).map(m => { if (m[2] === N3) return [...m, topicOf(m)]; const o = m[2].map((x, i) => [x, i]).sort(() => Math.random() - .5); return [m[0], m[1], o.map(x => x[0]), o.findIndex(x => x[1] === m[3]), m[4], topicOf(m)] }) };
@@ -479,6 +516,12 @@ Reply with JSON only: {"marks": number, "verdict": "one frank sentence", "earned
     if (!Array.isArray(r)) return; if (!lim.webSearch) note('Web search is off in this view, so these may be out of date.'); U.brief = r.slice(0, 8); if (view === 'news') render()
   },
   savebrief: v => { const b = U.brief[+v]; b.saved = true; S.news.put(uid(), { t: String(b.title), w: `${b.what} ${b.why}`, p: SYL.some(p => p.k === b.paper) ? b.paper : 'gs2', u: String(b.url || ''), d: ymd(), at: Date.now() }); bump('news'); render() },
+  ed: v => { U.ed = v; loadEd(); render(true) }, edall: () => { U.edall = true; render() }, edretry: () => { EDS = null; render(); loadEds() },
+  edgo: v => $('#art-' + v)?.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }),
+  edread: () => { const d = curEd(); if (!readEds()[d]) { S.kv.put('read', { ...readEds(), [d]: ymd() }); bump('news') } render() },
+  edcard: v => { const d = curEd(), s = ED[d].stories[+v]; addCard(`${s.head}\nName the ${s.facts.length} facts for Prelims.`, s.facts.map((f, i) => `${i + 1}. ${bare(f)}`).join('\n')); (ED[d].cards ||= {})[v] = true; render() },
+  edwrite: v => { const s = ED[curEd()].stories[+v]; U.ownQ = [s.paper, 15, s.mains.q, s.mains.points.map(bare)]; draft.own = ''; U.mq = U.res = U.rw = null; U.hint = false; clock = null; LS.set('clock', null); keep(); go('answers'); scrollTo(0, 0) },
+  edtest: () => { const d = curEd(), E = ED[d]; if (!E?.stories) return note('The articles are still opening. Try again in a moment.'); if (!readEds()[d]) { S.kv.put('read', { ...readEds(), [d]: ymd() }); bump('news') } startQuiz(E.stories.filter(s => s.mcq).map(s => [DAILY[s.topic] || 'polity', s.mcq.q.replace(/ (?=\d\. [A-Z])| (?=(?:Which|How many|Select) [^.]*(?:above|correct|below)[^.]*\?$)/g, '\n'), s.mcq.o, s.mcq.a, `${bare(s.mcq.why)}\nFrom: ${s.head}, AIR 1 Daily, ${nice(d)}`, s.pt || '']), false) },
   savepaper: v => { const b = PAPER.items[+v]; b.saved = true; S.news.put(uid(), { t: String(b.title), w: String(b.topic), p: SYL.some(p => p.k === b.paper) ? b.paper : 'gs2', u: String(b.url || ''), d: ymd(), at: Date.now() }); bump('news'); render() },
   explain: async (v, b) => {
     const x = findTop(v), r = await research(`${x.t} (${x.p.name}, ${x.g})`, `Explain the topic in under 260 words of plain text, no markdown, in four short parts. Start each part with its heading alone on a line: What it is; Facts Prelims asks; Angles for Mains; Where people go wrong. ${LIVE ? 'Leave a part out if the passages do not cover it.' : ''}`, b);
@@ -595,6 +638,7 @@ document.addEventListener('submit', e => { e.preventDefault(); F[e.target.datase
 let nt, dt; document.addEventListener('input', e => {
   const t = e.target;
   if (t.id === 'find') { U.find = t.value; const p = t.selectionStart; render(); const f = $('#find'); f.focus({ preventScroll: true }); f.setSelectionRange?.(p, p) }
+  if (t.id === 'edFind') { U.edq = t.value; $('#edList').innerHTML = archive() }
   if (t.id === 'ansBox') { draft[qKey()] = t.value; $('#wc').textContent = `${words(t.value)} of ${limitW(curQ())} words`; clearTimeout(dt); dt = setTimeout(() => LS.set('draft', draft), 400) }
   if (t.dataset.note) { const id = t.dataset.note, v = t.value; clearTimeout(nt); nt = setTimeout(() => setTopic(id, { n: v }), 700) }
   if (t.dataset.recall) { draft['r:' + t.dataset.recall] = t.value; clearTimeout(dt); dt = setTimeout(() => LS.set('draft', draft), 400) }
@@ -607,7 +651,7 @@ let nt, dt; document.addEventListener('input', e => {
 document.addEventListener('change', e => { const t = e.target; if (t.dataset.why && S.mist.d[t.dataset.why]) S.mist.put(t.dataset.why, { ...S.mist.d[t.dataset.why], why: t.value }); if (t.dataset.mnote && S.mist.d[t.dataset.mnote]) { clearTimeout(nt); S.mist.put(t.dataset.mnote, { ...S.mist.d[t.dataset.mnote], note: t.value }) } if (t.dataset.note) { clearTimeout(nt); setTopic(t.dataset.note, { n: t.value }) } });
 
 /* ---------- start ---------- */
-const start = d => { if (d?.draft) draft = { ...draft, ...d.draft }; if (d?.U) Object.assign(U, d.U); view = hash(); if (view === 'library') loadFigs(); render(); };
+const start = d => { if (d?.draft) draft = { ...draft, ...d.draft }; if (d?.U) Object.assign(U, d.U); view = hash(); if (view === 'library') loadFigs(); render(); if (LIVE) loadEds(); };
 window.claude?.hot?.snapshot?.(() => ({ draft, U: JSON.parse(JSON.stringify(U)) }));
 if (window.claude?.hot?.ready) window.claude.hot.ready(start); start(window.claude?.hot?.data);
 const use = n => window.claude?.use ? window.claude.use(n).catch(() => null) : Promise.resolve(null);

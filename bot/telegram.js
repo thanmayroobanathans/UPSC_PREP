@@ -10,6 +10,11 @@ async function call(token, method, body) {
   }
 }
 
+async function sendFile(token, chat, data, name, caption) {
+  const f = new FormData(); f.set('chat_id', String(chat)); f.set('caption', caption); f.set('parse_mode', 'HTML'); f.set('document', new Blob([data], { type: 'application/pdf' }), name);
+  let j; try { j = await (await fetch(`https://api.telegram.org/bot${token}/sendDocument`, { method: 'POST', body: f, signal: AbortSignal.timeout(90000) })).json() } catch { j = { description: 'Telegram could not be reached' } } if (!j.ok) throw new Error(`Telegram sendDocument: ${j.description}`);
+}
+
 // Telegram takes 4,096 characters after tags are removed. Counting the tags too keeps well inside it.
 const split = (blocks, max = 3900) => { const out = []; let c = ''; for (const b of blocks) { if (c && c.length + b.length + 2 > max) { out.push(c); c = '' } c += (c ? '\n\n' : '') + b } if (c) out.push(c); return out };
 
@@ -22,4 +27,4 @@ function newsMessages(d, dateText) {
 const questionMessage = (q, label) => `<b>${q[0] === 'essay' ? 'Sunday essay' : 'Write this today'}</b>\n${esc(label)}, ${q[1]} marks\n\n${esc(q[2])}\n\nPoints worth making:\n<tg-spoiler>${q[3].map(x => '• ' + esc(x)).join('\n')}</tg-spoiler>`;
 const pollBody = m => ({ question: m[1], options: m[2].map(text => ({ text })), type: 'quiz', correct_option_ids: [m[3]], explanation: m[4].length > 200 ? m[4].slice(0, 199) + '…' : m[4], is_anonymous: true });
 const fitsPoll = m => m[1].length <= 300 && m[2].every(o => o.length <= 100);
-module.exports = { call, esc, split, newsMessages, questionMessage, pollBody, fitsPoll, wait };
+module.exports = { call, sendFile, esc, split, newsMessages, questionMessage, pollBody, fitsPoll, wait };

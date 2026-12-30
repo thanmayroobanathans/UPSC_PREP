@@ -1,34 +1,73 @@
 name: daily news
 on:
-  schedule:
-    - cron: '11 1 * * *' # 6:41 am in India. GitHub can start scheduled runs late.
+  schedule: # GitHub can start scheduled runs hours late, so there are several. The first one after 5 am in India does the work and the rest stop at once.
+    - cron: '47 17 * * *'
+    - cron: '41 19 * * *'
+    - cron: '37 21 * * *'
+    - cron: '31 23 * * *'
+    - cron: '11 1 * * *'
+    - cron: '23 3 * * *'
   workflow_dispatch:
   push:
-    paths: ['bot/**'] # a change to the bot only runs the setup step, which stops at once if a chat id is saved
+    paths: ['bot/**'] # a change to the bot runs the setup step, which stops at once if a chat id is saved, and prints a test paper
 permissions:
   contents: write
 concurrency: daily-news
 jobs:
   send:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: What is due
+        id: due
+        run: |
+          if [ "$EVENT" = push ]; then echo "test=true" >> "$GITHUB_OUTPUT"
+          elif [ "$EVENT" = workflow_dispatch ]; then printf 'news=true\npaper=true\n' >> "$GITHUB_OUTPUT"
+          else node bot/edition.js --due | tee -a "$GITHUB_OUTPUT"; fi
+        env:
+          EVENT: ${{ github.event_name }}
       - name: Read the papers and send to Telegram
+        if: steps.due.outputs.news == 'true' || steps.due.outputs.test == 'true'
         run: node bot/daily.js ${{ github.event_name == 'push' && '--setup' || '' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      - name: Save today's list for the portal
+      - name: Install LaTeX
+        if: always() && (steps.due.outputs.paper == 'true' || steps.due.outputs.test == 'true')
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -yq --no-install-recommends texlive-xetex texlive-latex-recommended
+      - name: Write and print AIR 1 Daily
+        id: paper
+        if: always() && (steps.due.outputs.paper == 'true' || steps.due.outputs.test == 'true')
+        run: node bot/edition.js ${{ github.event_name == 'push' && '--test' || '' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Keep the test paper for a look
+        if: always() && steps.due.outputs.test == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-paper
+          path: /tmp/edition/*.pdf
+          if-no-files-found: ignore
+          retention-days: 5
+      - name: Save today's news and paper for the portal
         if: always()
         run: |
-          git add -A news
+          mkdir -p editions && git add -A news editions
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "News for $(TZ=Asia/Kolkata date +%F)"
           git pull --rebase
           git push
+      - name: Send the PDF to Telegram
+        if: always() && steps.due.outputs.paper == 'true' && steps.paper.outcome == 'success'
+        run: node bot/edition.js --send
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
