@@ -40,7 +40,7 @@ jobs:
         if: always() && (steps.due.outputs.paper == 'true' || steps.due.outputs.test == 'true')
         run: |
           sudo apt-get update -q
-          sudo apt-get install -yq --no-install-recommends texlive-xetex texlive-latex-recommended
+          sudo apt-get install -yq --no-install-recommends texlive-xetex texlive-latex-recommended texlive-fonts-recommended # the last one holds the font that links need
       - name: Write and print AIR 1 Daily
         id: paper
         if: always() && (steps.due.outputs.paper == 'true' || steps.due.outputs.test == 'true')

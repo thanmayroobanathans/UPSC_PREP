@@ -1,4 +1,5 @@
 // Turns one edition (JSON) into LaTeX. Pure: no network, no files. Compile with XeLaTeX.
+// Links need the pzdr font: texlive-fonts-recommended on Debian and Ubuntu.
 const COVER = require('./fonts/coverage.json');
 const has = c => { const n = c.codePointAt(0); return COVER.some(([a, b]) => n >= a && n <= b) };
 const SWAP = { '→': ' to ', '₂': '\u0001', '₃': '\u0002', '₄': '\u0003', '\u00a0': ' ', '\u2009': ' ', '\u202f': ' ', '\u2011': '-', '−': '–', '‑': '-', '≥': '≥' };
