@@ -2,19 +2,11 @@
  "date": "2026-12-30",
  "items": [
   {
-   "title": "Parliament Winter Session Day 7 LIVE: Lok Sabha adjourned sine die; Speaker Om Birla hails record number of private members' bills in single day",
-   "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece",
-   "source": "The Hindu",
-   "paper": "gs2",
-   "topic": "Parliament and legislatures",
-   "also": []
-  },
-  {
-   "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
-   "source": "RBI",
+   "title": "Three trade deals: What they mean on India's factory floors",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/three-trade-deals-what-they-mean-on-indias-factory-floors/freeform/137162978/",
+   "source": "The Economic Times, Economy",
    "paper": "gs3",
-   "topic": "Growth, inflation and banking",
+   "topic": "Trade and industry",
    "also": []
   },
   {
@@ -26,30 +18,12 @@
    "also": []
   },
   {
-   "title": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
-   "url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
-   "source": "The Hindu, Economy",
+   "title": "Chhattisgarh’s tilapia exports to US may get a boost from trade deal",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/chhattisgarhs-tilapia-exports-to-us-may-get-a-boost-from-trade-deal/article71872239.ece",
+   "source": "BusinessLine, Economy",
    "paper": "gs3",
-   "topic": "Growth, inflation and banking",
+   "topic": "Trade and industry",
    "also": []
-  },
-  {
-   "title": "Taken by storm: On Jammu and Kashmir and climate change",
-   "url": "https://www.thehindu.com/opinion/editorial/taken-by-storm-on-jammu-and-kashmir-and-climate-change/article71865301.ece",
-   "source": "The Hindu, Editorial",
-   "paper": "gs3",
-   "topic": "Environment and climate",
-   "also": []
-  },
-  {
-   "title": "Back from the border on Sheikh Hasina’s bid to return to Bangladesh",
-   "url": "https://www.thehindu.com/videos/back-from-the-border-on-sheikh-hasinas-bid-to-return-to-bangladesh/article71871748.ece",
-   "source": "The Hindu, Editorial",
-   "paper": "gs2",
-   "topic": "India and its neighbourhood",
-   "also": [
-    "BusinessLine"
-   ]
   },
   {
    "title": "Delhi High Court Grants Bail To Advocate Accused Of Creating Ruckus In Supreme Court, Making Allegations Against CJI Surya Kant",
@@ -60,14 +34,12 @@
    "also": []
   },
   {
-   "title": "Policies put electronics sector in top gear in 2026, exports to cross $60 bn by FY27-end",
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60-bn-by-fy27-end/articleshow/137131652.cms",
-   "source": "The Economic Times, Economy",
-   "paper": "gs3",
-   "topic": "Trade and industry",
-   "also": [
-    "BusinessLine"
-   ]
+   "title": "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report",
+   "url": "https://www.thehindu.com/news/international/chinas-support-to-pakistan-yarlung-tsangpo-dam-undercut-efforts-to-improve-ties-with-india-us-report/article71872406.ece",
+   "source": "The Hindu, World",
+   "paper": "gs2",
+   "topic": "India and its neighbourhood",
+   "also": []
   },
   {
    "title": "Disasters that shook the world in 2026",
@@ -78,11 +50,35 @@
    "also": []
   },
   {
+   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
+   "source": "RBI",
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "also": []
+  },
+  {
+   "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
+   "source": "RBI",
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "also": []
+  },
+  {
    "title": "UP Must Comply With Verdict Against Over 91% Reservation In 4 Medical Colleges; Plan To File SLP No Excuse: Allahabad High Court",
    "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-up-comply-verdict-over-91-percent-reservation-medical-colleges-564384",
    "source": "LiveLaw",
    "paper": "gs2",
    "topic": "Judiciary",
+   "also": []
+  },
+  {
+   "title": "India tests homegrown AI for translation of Parliament proceedings",
+   "url": "https://economictimes.indiatimes.com/news/economy/policy/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/articleshow/137165988.cms",
+   "source": "The Economic Times, Economy",
+   "paper": "gs2",
+   "topic": "Parliament and legislatures",
    "also": []
   },
   {
