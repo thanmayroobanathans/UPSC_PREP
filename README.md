@@ -89,7 +89,7 @@ Each morning `bot/edition.js` picks up to eight stories that fit the syllabus an
 - `editions/2026/2026-12-30.json` holds the articles for the website
 - `editions/index.json` lists every issue for the archive
 
-**What the articles are written from.** The full text of PIB, RBI and UN News releases; the headline and summary line that newspapers put in their public feeds, never the article itself; and background from Wikipedia, the Constitution, research abstracts and the World Bank. Each sentence names its source by number.
+**What the articles are written from.** The full text of RBI and UN News releases, and of PIB's when its site allows; the headline and summary line that newspapers put in their public feeds, never the article itself; and background from Wikipedia, the Constitution, research abstracts and the World Bank. Each sentence names its source by number.
 
 **What checks them.** A sentence is cut if it names no source, if it holds a figure its source does not have, or if a second reading by the AI finds that the source does not back it. The last page says how many were cut. This catches most errors, not all, so open the source before you rely on a fact.
 
@@ -99,7 +99,7 @@ Each morning `bot/edition.js` picks up to eight stories that fit the syllabus an
 2. In this repository: Settings, Secrets and variables, Actions, New repository secret. Name it `GEMINI_API_KEY` and paste the key. Never put it in a file here.
 3. In the Actions tab, open **daily news** and press **Run workflow**, or wait for the morning.
 
-Without the key the paper carries PIB releases as issued, with no study notes and no test. If no release can be read that day, no issue is filed.
+Without the key the paper is simpler: up to eight of the day's headlines, each with the idea behind the topic as Wikipedia explains it, and what UPSC has asked. There are no study notes and no test. PIB's site refuses GitHub's servers, so PIB releases usually come in as headlines only.
 
 No newspaper can promise a rank. This one gives you the day's issues in the shape UPSC asks for them, and tells you what you did not take in.
 

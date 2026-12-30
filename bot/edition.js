@@ -4,9 +4,9 @@
      node bot/edition.js --test     make one in /tmp/edition and change nothing here
      node bot/edition.js --set f    typeset and file an edition whose articles are in the JSON file f
      node bot/edition.js --send     send today's PDF to Telegram
-   GEMINI_API_KEY writes full articles. Without it the paper carries official releases as issued, with background. */
+   GEMINI_API_KEY writes full articles. Without it the paper carries official releases as issued, then the day's headlines with background from Wikipedia. */
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process'), root = path.join(__dirname, '..');
-const { load, digest, paras, clean } = require('./digest.js'), { tex } = require('./latex.js'), W = require('./writer.js'), T = require('./telegram.js'), TOPICS = require('./topics.js');
+const { load, digest, paras, clean } = require('./digest.js'), { tex } = require('./latex.js'), W = require('./writer.js'), T = require('./telegram.js'), TOPICS = require('./topics.js'), CONCEPTS = require('./concepts.js');
 const Library = require('../library.js'), { MAINSQ, MAINS, UPSC_AT } = require('../papers.js');
 const ist = d => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(d), hourIst = d => +new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', hour: '2-digit', hourCycle: 'h23' }).format(d);
 const file = (d, x) => `editions/${d.slice(0, 4)}/${d}.${x}`, index = () => { try { return JSON.parse(fs.readFileSync(path.join(root, 'editions/index.json'), 'utf8')) } catch { return [] } };
@@ -56,6 +56,21 @@ const asIssued = (s, body, S) => {
   return finish(s, { head: s.title, deck: '', body: [...text.map((p, i) => i === text.length - 1 ? `${p} [${rel.n}]` : p), ...back.map(x => `Background: ${x.text.replace(/\n/g, ' ').slice(0, 700).replace(/[^.]*$/, '')} [${x.n}]`)], facts: [], mains: null, mcq: null }, S);
 };
 
+// No AI and no release: the day's headline on a topic, linked, with one idea behind it as Wikipedia explains it (CC BY-SA, shortened).
+const conceptFor = (s, date, used = new Set()) => { const l = CONCEPTS[s.topic] || [], low = `${s.title} ${s.about || ''}`.toLowerCase(), n = Math.floor(Date.parse(date) / 864e5), turn = l.map((_, i) => l[(n + i) % l.length]).filter(t => !used.has(t)); return turn.find(t => low.includes(t.replace(/ \(.*|,? \d{4}.*/, '').toLowerCase())) || turn[0] || null };
+const lead = t => { const out = []; let n = 0; for (const p of t.replace(/\([^()]*(?:\([^()]*\)[^()]*)*\)/g, m => /[ːˈəɪʊ;]|lit\.|pronounced|IAST|listen|Hindi:/.test(m) ? '' : m).replace(/ +([,.])/g, '$1').replace(/ {2,}/g, ' ').split('\n').map(x => x.trim().replace(/(^|(?<=\.) )[^.]*:$/, '')).filter(x => x.length > 40 && /^[\p{Lu}\d“"‘']/u.test(x) && /[.”"’)]$/.test(x))) { const cut = p.length + n > 1900 ? p.slice(0, Math.max(0, 1900 - n)).replace(/(?<=[a-z\d)”"]{2}\.) (?!.*[a-z\d)”"]{2}\. ).*$|^(?!.*[a-z\d)”"]{2}\. ).*$/s, '') : p; if (cut.length > 40) out.push(cut); n += p.length; if (n > 1900) break } return out };
+async function backgrounds(titles) {
+  const got = {}; for (const t of titles) for (let k = 0; k < 4; k++) try {
+    const r = await fetch('https://en.wikipedia.org/w/api.php?' + new URLSearchParams({ action: 'query', format: 'json', redirects: 1, prop: 'extracts', exintro: 1, explaintext: 1, titles: t }), { headers: UA, signal: AbortSignal.timeout(25000) }); if (!r.ok) throw new Error('HTTP ' + r.status);
+    const p = Object.values((await r.json()).query?.pages || {})[0]; if (p?.extract) got[t] = { title: p.title, text: p.extract }; break;
+  } catch (e) { if (k === 3) console.log(`  Wikipedia: ${t} not read (${e.message})`); else await new Promise(r => setTimeout(r, 4000 * (k + 1))) }
+  return got;
+}
+function explained(s, page) {
+  const body = lead(page.text); if (W.words(body) < 60) return null; const url = 'https://en.wikipedia.org/wiki/' + encodeURIComponent(page.title.replace(/ /g, '_')).replace(/%2C/g, ','), S = [{ n: 1, kind: 'Report', title: s.title, url: s.url, note: s.source, text: s.title }, { n: 2, kind: 'Wikipedia', title: page.title, url, note: 'Wikipedia, CC BY-SA', text: page.text }];
+  const a = finish(s, { head: page.title.replace(/ \((?:India|finance|balance of payments)\)$/, ''), deck: `${`${s.title} ${s.about || ''}`.toLowerCase().includes(page.title.replace(/ \(.*/, '').toLowerCase()) ? '' : "Today's idea from this topic. "}In the papers: ${s.title.replace(/[.\s]+$/, '')}. [1]`, body: body.map(p => `${p} [2]`), facts: [], mains: null, mcq: null }, S); a.official = 'The background is the opening of the Wikipedia page, shortened. The news itself is at the link.'; return a;
+}
+
 const calm = t => t.replace(/[^A-Z]/g, '').length > t.replace(/[^A-Za-z]/g, '').length * .7 ? t.toLowerCase().replace(/(?<![a-z'’])[a-z](?=[a-z]{2})/g, x => x.toUpperCase()).replace(/ (The|And|For|Per|From|With)(?= )/g, x => x.toLowerCase()) : t; // some releases shout
 const brief = l => { const by = {}, on = {}; return l.filter(x => !DULL.test(x.t) && (by[x.s] = (by[x.s] || 0) + 1) <= (x.s === 'LiveLaw' ? 2 : 6) && (on[x.k] = (on[x.k] || 0) + 1) <= 4).slice(0, 14).map(x => ({ ...x, t: calm(x.t) })) };
 
@@ -67,11 +82,15 @@ async function make(date) {
   for (const [i, s] of (ask ? picked : [...picked.filter(s => s.source === 'PIB'), ...d.strong.filter(s => s.source === 'PIB' && !DULL.test(s.title) && !picked.some(p => p.url === s.url))].slice(0, 6)).entries()) {
     const p = plans[i] || {}, { S, body, missing } = await passagesFor(s, d.strong, { wiki: Array.isArray(p.wiki) ? p.wiki.map(String).slice(0, 2) : [], papers: String(p.papers || ''), articles: Array.isArray(p.articles) ? p.articles : [], figures: Array.isArray(p.figures) ? p.figures : [] }); let a = null;
     if (ask) try { a = await W.write(s, S, ask); if (a) { check.all += a.check.all; check.cut += a.check.cut; a = finish(s, a, S) } } catch (e) { console.log('  ' + e.message); if (e.key) ask = null }
-    a ||= asIssued(s, body, S); if (a && !ask) a.official = 'Released by the Press Information Bureau, Government of India, and reproduced as issued.'; console.log(`  ${a ? 'in ' : 'out'} ${s.title.slice(0, 80)} (${S.length} passages${missing.length ? `, no ${missing.join(' or ')}` : ''})`); if (a) out.push(a);
+    if (!a && (a = asIssued(s, body, S))) a.official = 'Released by the Press Information Bureau, Government of India, and reproduced as issued.'; console.log(`  ${a ? 'in ' : 'out'} ${s.title.slice(0, 80)} (${S.length} passages${missing.length ? `, no ${missing.join(' or ')}` : ''})`); if (a) out.push(a);
+  }
+  if (out.length < 4) { // no key, or the AI and the releases were both out of reach
+    const by = 8 - out.length, seen = new Set(out.map(a => a.topic)), names = new Set(), l = []; for (const s of choose(d.strong, 30)) { if (l.length >= by || seen.has(s.topic)) continue; const t = conceptFor(s, date, names); if (t) { seen.add(s.topic); names.add(t); l.push([s, t]) } }
+    const got = await backgrounds(l.map(x => x[1])); for (const [s, t] of l) { const a = got[t] && explained(s, got[t]); if (a) { out.push(a); console.log(`  in  ${s.topic}: ${a.head}`) } }
   }
   const used = new Set(out.flatMap(a => a.src.map(x => x.url))), also = brief(d.strong.filter(s => !used.has(s.url)).map(s => ({ t: s.title, u: s.url, s: s.source.split(',')[0], k: s.topic })));
   let figures = []; try { const f = await Library.figures(), n = Math.floor(Date.parse(date) / 864e5); figures = Array.from({ length: Math.min(8, f.length) }, (_, k) => f[(n * 8 + k) % f.length]).map(x => ({ name: x.name, show: Library.show(x), year: x.year, url: x.url })) } catch { console.log('  no World Bank figures today') }
-  return { date, by: ask && out.length ? 'Google\'s Gemini' : 'sources', stories: out, also, figures, check: ask && check.all ? check : null };
+  return { date, by: check.all ? 'Google\'s Gemini' : 'sources', stories: out, also, figures, check: check.all ? check : null };
 }
 function typeset(e, dir) { // LaTeX to PDF. Shell escape stays off.
   fs.mkdirSync(dir, { recursive: true }); const f = path.join(dir, e.date + '.tex'); fs.writeFileSync(f, tex(e, 'fonts')); fs.cpSync(path.join(__dirname, 'fonts'), path.join(dir, 'fonts'), { recursive: true });
@@ -86,7 +105,7 @@ function save(e) {
 }
 async function send(date) {
   const token = process.env.TELEGRAM_BOT_TOKEN?.trim(), chat = process.env.TELEGRAM_CHAT_ID?.trim(), f = path.join(root, file(date, 'pdf')); if (!token || !chat) return console.log('Telegram is not set up, so the PDF was not sent.'); if (!fs.existsSync(f)) return console.log('No edition to send.');
-  const e = index().find(x => x.d === date), cap = [`<b>AIR 1 Daily, ${T.esc(date)}</b>`, ...e.heads.map(x => '• ' + T.esc(x)), '', 'Read it, close it, then take the test at the end.'].join('\n').slice(0, 1000);
+  const e = index().find(x => x.d === date), cap = [`<b>AIR 1 Daily, ${T.esc(date)}</b>`, ...e.heads.map(x => '• ' + T.esc(x)), '', e.q ? 'Read it, close it, then take the test at the end.' : 'Read it, close it, then say each topic back in your own words.'].join('\n').slice(0, 1000);
   for (const id of chat.split(/[\s,]+/).filter(Boolean)) await T.sendFile(token, id, fs.readFileSync(f), `AIR 1 Daily ${date}.pdf`, cap); console.log('PDF sent.');
 }
 const dueNow = (now, exists) => !exists && hourIst(now) >= 5; // the workflow wakes several times a night; the first time after 5 am in India does the work
@@ -98,5 +117,5 @@ async function main() {
   if (a.includes('--test')) { const e = { ...await make(date), no: 0 }; if (!e.stories.length) return console.log('No article could be made.'); const t = typeset(e, '/tmp/edition'); fs.writeFileSync('/tmp/edition/edition.json', JSON.stringify(e, null, 1)); return console.log(`Test edition: ${t.pages} pages, ${e.stories.length} articles, by ${e.by}`) }
   if (exists) return console.log('Today\'s edition is already filed.'); const e = await make(date); if (!e.stories.length) return console.log('No article could be made today, so nothing was filed.'); save(e);
 }
-module.exports = { choose, brief, finish, asIssued, pastFor, dueNow, DULL };
+module.exports = { choose, conceptFor, lead, explained, brief, finish, asIssued, pastFor, dueNow, DULL };
 if (require.main === module) main().catch(e => { console.error(e.message); process.exit(1) });

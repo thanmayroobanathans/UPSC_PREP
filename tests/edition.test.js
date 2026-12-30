@@ -28,6 +28,14 @@ test('without AI a release runs as issued, and background must be named in it', 
   const body = 'The Finance Commission met today.\n' + 'It heard the States on grants. '.repeat(30), P = [{ n: 1, kind: 'Official release', title: 'Commission meets', url: 'https://pib.gov.in/1', note: 'Press Information Bureau', text: body }, { n: 2, kind: 'Wikipedia', title: 'Hinckley Institute', url: 'https://en.wikipedia.org/wiki/H', note: 'Wikipedia', text: 'An institute in Utah that gives scholarships.' }, { ...S[1], n: 3 }];
   const a = E.asIssued({ source: 'PIB', title: 'Commission meets', topic: 'Federalism', paper: 'gs2' }, body, P); assert.deepEqual(a.src.map(x => x.title), ['Commission meets', 'Finance Commission']); assert.equal(E.asIssued({ source: 'Mint', title: 'x', topic: 'Federalism', paper: 'gs2' }, body, P), null);
 });
+test('every news topic has background pages, and the day moves through them', () => {
+  const C = require('../bot/concepts.js'); for (const t of Object.keys(TOPICS)) assert.ok(C[t]?.length >= 3, t);
+  const s = { title: 'Rain delays play', topic: 'Judiciary' }, days = [1, 2, 3, 4].map(d => E.conceptFor(s, `2026-12-0${d}`)); assert.equal(new Set(days).size, 4); assert.equal(E.conceptFor({ title: 'Lok Adalat settles 9 lakh cases', topic: 'Judiciary' }, '2026-12-01'), 'Lok Adalat');
+});
+test('background keeps whole sentences and drops loose list lines', () => {
+  const long = 'The Council meets every year and reports to Parliament on its work. ', l = E.lead('Body one is set up by law and has nine members in all. It has three tiers:\nthe panchayat samiti at the block level, and\n' + long.repeat(40)); assert.equal(l[0], 'Body one is set up by law and has nine members in all.'); assert.equal(l.length, 2); assert.match(l[1], /its work\.$/); assert.ok(l[1].length < 1900);
+  const a = E.explained({ title: 'Panel meets', url: 'https://m/1', source: 'Mint', topic: 'Federalism', paper: 'gs2' }, { title: 'Finance Commission', text: long.repeat(8) }); assert.match(a.deck, /^Today's idea from this topic\. In the papers: Panel meets\. \[1\]$/); assert.equal(a.src[1].url, 'https://en.wikipedia.org/wiki/Finance_Commission');
+});
 test('headlines in capitals are calmed', () => assert.equal(E.brief([{ t: 'NINTH SESSION OF LOK SABHA CONCLUDES', s: 'PIB', k: 'x' }])[0].t, 'Ninth Session of Lok Sabha Concludes'));
 test('the run waits for 5 am in India and runs once a day', () => { const at = t => Date.parse('2026-12-30T' + t + ':00+05:30'); assert.equal(E.dueNow(at('04:50'), false), false); assert.equal(E.dueNow(at('05:01'), false), true); assert.equal(E.dueNow(at('07:00'), true), false) });
 test('every filed issue is complete and says what it is', () => {

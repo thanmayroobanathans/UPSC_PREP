@@ -43,7 +43,7 @@ function box(s, src) { // the study box under each article: facts and past quest
   return `\\par\\vspace{3mm}\\noindent\\colorbox{sheet}{\\begin{minipage}{\\dimexpr\\textwidth-2\\fboxsep}\\vspace{2.5mm}\\hspace*{1.5mm}${L && M ? cell(L, .47) + '\\hspace{.03\\linewidth}' + cell(M, .47) : cell(L || M, .97)}\\vspace{3mm}\\end{minipage}}\\par`;
 }
 const sources = src => `\\par\\vspace{1.5mm}{\\noindent\\fontsize{8}{10.4}\\selectfont\\color{soft}\\raggedright {\\semi Sources} ${src.map(x => `${x.n}\\,${link(x.url, esc(x.title.length > 95 ? x.title.slice(0, 93) + '…' : x.title))}${x.note ? ` (${esc(x.note)})` : ''}`).join('; ')}.\\par}`;
-const story = (s, i) => `${i ? '\\newpage' : ''}
+const story = (s, i) => `${!i ? '' : s.facts?.length || s.mains ? '\\newpage' : '\\par\\vspace{9mm}\\needroom{105mm}{\\color{rule}\\noindent\\rule{\\textwidth}{.6pt}}\\par\\vspace{2mm}'}
 \\phantomsection\\pdfbookmark[1]{${esc(s.head).replace(/\\textsubscript\{(\d)\}/g, '$1')}}{s${i}}\\label{s${i}}
 {\\setlength{\\parindent}{0pt}\\kick{${PAPER[s.paper]} · ${esc(s.topic)}}\\vspace{.8mm}{\\head\\fontsize{${i ? 30 : 34}}{${i ? 31 : 35}}\\selectfont\\raggedright ${esc(s.head)}\\par}\\vspace{2mm}${s.deck ? `\\deck{${cited(s.deck, s.src)}}\\vspace{1mm}` : ''}}
 \\begin{multicols}{2}\\fontsize{11.3}{15.2}\\selectfont
@@ -59,7 +59,7 @@ ${e.also.map(x => `${link(x.u, esc(x.t))} {\\color{soft}${esc(x.s)}}\\par\\vspac
 const question = (m, k) => { const short = m.o.every(o => o.length < 42), opt = (o, j) => `\\bub{${'ABCD'[j]}}${esc(o)}`; return `\\begin{minipage}{\\textwidth}\\fontsize{10.6}{13.6}\\selectfont\\raggedright{\\semi ${k + 1}.} ${esc(m.q).replace(/ (?=\d\. [A-Z])/g, '\\par\\hspace*{4mm}').replace(/ (?=(?:Which|How many|Select) [^.]*(?:above|correct|below)[^.]*\?$)/, '\\par ')}\\par\\vspace{1.2mm}${short ? [0, 2].map(j => `\\makebox[.5\\textwidth][l]{${opt(m.o[j], j)}}\\makebox[.48\\textwidth][l]{${opt(m.o[j + 1], j + 1)}}\\par\\vspace{.8mm}`).join('') : m.o.map((o, j) => `${opt(o, j)}\\par\\vspace{.8mm}`).join('')}\\end{minipage}\\par\\vspace{3.4mm}` };
 
 function tex(e, fonts = 'fonts') {
-  const n = e.stories.length, q = e.stories.map((s, i) => s.mcq && { ...s.mcq, i }).filter(Boolean), wrote = e.by === 'sources' ? 'Official text, reproduced as released, with background from the sources named under each article.' : `Written by ${esc(e.by)} from the sources named under each article.`;
+  const n = e.stories.length, q = e.stories.map((s, i) => s.mcq && { ...s.mcq, i }).filter(Boolean), wrote = e.by === 'sources' ? 'Headlines from public news feeds. Background and official text come from the sources named under each article.' : `Written by ${esc(e.by)} from the sources named under each article.`;
   return `% AIR 1 Daily, ${e.date}. Made by bot/latex.js. Compile with XeLaTeX, with the fonts folder beside this file.
 ${PRE.replace(/\\FONTS/g, fonts)}\\newcommand{\\DATE}{${esc(longDate(e.date))}}
 \\newcommand{\\needroom}[1]{\\par\\begingroup\\dimen0=\\pagegoal\\advance\\dimen0 by-\\pagetotal\\ifdim\\pagetotal>0pt\\ifdim\\dimen0<#1\\newpage\\fi\\fi\\endgroup}
