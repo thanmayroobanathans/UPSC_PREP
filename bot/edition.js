@@ -76,7 +76,7 @@ const brief = l => { const by = {}, on = {}; return l.filter(x => !DULL.test(x.t
 
 /* ---------- the day's paper ---------- */
 async function make(date) {
-  const stories = await load(), d = digest(stories, Date.now()), picked = choose(d.strong), key = process.env.GEMINI_API_KEY?.trim(); console.log(`Edition for ${date}: ${d.strong.length} syllabus stories, ${picked.length} chosen`);
+  const stories = await load(), d = digest(stories, Date.now()), picked = choose(d.strong), key = process.env.GEMINI_API_KEY?.trim(); console.log(`Edition for ${date}: ${d.strong.length} syllabus stories, ${picked.length} chosen. ${key ? 'GEMINI_API_KEY is set, so full articles will be written.' : 'GEMINI_API_KEY is not set, so this will be the simple paper.'}`);
   let ask = key ? W.gemini(key) : null, plans = [], check = { all: 0, cut: 0 }; const out = [];
   if (ask) try { const r = await ask(W.planPrompt(picked)); plans = Array.isArray(r) ? r : [] } catch (e) { console.log(e.message); if (e.key) ask = null }
   for (const [i, s] of (ask ? picked : [...picked.filter(s => s.source === 'PIB'), ...d.strong.filter(s => s.source === 'PIB' && !DULL.test(s.title) && !picked.some(p => p.url === s.url))].slice(0, 6)).entries()) {

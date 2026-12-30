@@ -39,8 +39,14 @@ jobs:
       - name: Install LaTeX
         if: always() && (steps.due.outputs.paper == 'true' || steps.due.outputs.test == 'true')
         run: |
-          sudo apt-get update -q
-          sudo apt-get install -yq --no-install-recommends texlive-xetex texlive-latex-recommended texlive-fonts-recommended # the last one holds the font that links need
+          # a slow download server is given up on after four minutes and tried again
+          O="-o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o DPkg::Lock::Timeout=60"
+          for n in 1 2 3; do
+            sudo timeout 90 apt-get $O update -q || true
+            sudo timeout 240 apt-get $O install -yq --no-install-recommends texlive-xetex texlive-latex-recommended texlive-fonts-recommended && break # the last one holds the font that links need
+            echo "Try $n did not finish"; sudo dpkg --configure -a || true
+          done
+          xelatex --version | head -1
       - name: Write and print AIR 1 Daily
         id: paper
         if: always() && (steps.due.outputs.paper == 'true' || steps.due.outputs.test == 'true')
