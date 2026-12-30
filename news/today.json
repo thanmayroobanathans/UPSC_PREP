@@ -1,38 +1,36 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "items": [
   {
-   "title": "Economists peg India's FY27 GDP growth at 7.5%, see inflation averaging 5.3%: Ficci survey",
-   "url": "https://economictimes.indiatimes.com/news/economy/finance/indias-fy27-gdp-growth-seen-at-75-inflation-at-53-ficci-survey/articleshow/137105324.cms",
-   "source": "The Economic Times, Economy",
-   "paper": "gs3",
-   "topic": "Growth, inflation and banking",
-   "also": [
-    "BusinessLine"
-   ]
-  },
-  {
-   "title": "Donald Trump threw tariffs, visa hurdles and tantrums at India. Then came the trade deal",
-   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/donald-trump-threw-tariffs-visa-hurdles-and-tantrums-at-india-then-came-the-trade-deal/articleshow/137099655.cms",
-   "source": "The Economic Times, Economy",
-   "paper": "gs3",
-   "topic": "Trade and industry",
+   "title": "Parliament Winter Session Day 7 LIVE: Lok Sabha adjourned sine die; Speaker Om Birla hails record number of private members' bills in single day",
+   "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece",
+   "source": "The Hindu",
+   "paper": "gs2",
+   "topic": "Parliament and legislatures",
    "also": []
   },
   {
-   "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+   "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
    "source": "RBI",
    "paper": "gs3",
    "topic": "Growth, inflation and banking",
    "also": []
   },
   {
-   "title": "Farmers shift to best suited crops amid water scarcity",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-shift-to-best-suited-crops-amid-water-scarcity/article71865297.ece",
-   "source": "BusinessLine, Economy",
+   "title": "GST reforms clear Parliament: No arrest powers, faster paperwork, and no tax notices below ₹10,000",
+   "url": "https://www.thehindu.com/videos/gst-reforms-clear-parliament-no-arrest-powers-faster-paperwork-and-no-tax-notices-below-10000/article71871664.ece",
+   "source": "The Hindu, Editorial",
+   "paper": "gs2",
+   "topic": "Parliament and legislatures",
+   "also": []
+  },
+  {
+   "title": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
+   "url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
+   "source": "The Hindu, Economy",
    "paper": "gs3",
-   "topic": "Agriculture and food",
+   "topic": "Growth, inflation and banking",
    "also": []
   },
   {
@@ -44,61 +42,55 @@
    "also": []
   },
   {
-   "title": "Appointment of Advocates/Judicial Officers as Judges/Additional Judges in the High Courts",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356114",
-   "source": "PIB",
+   "title": "Back from the border on Sheikh Hasina’s bid to return to Bangladesh",
+   "url": "https://www.thehindu.com/videos/back-from-the-border-on-sheikh-hasinas-bid-to-return-to-bangladesh/article71871748.ece",
+   "source": "The Hindu, Editorial",
    "paper": "gs2",
-   "topic": "Judiciary",
+   "topic": "India and its neighbourhood",
    "also": [
-    "LiveLaw"
+    "BusinessLine"
    ]
   },
   {
-   "title": "China and Central Asia Discuss Afghanistan",
-   "url": "https://thediplomat.com/2026/12/china-and-central-asia-discuss-afghanistan/",
-   "source": "The Diplomat",
-   "paper": "gs2",
-   "topic": "India and its neighbourhood",
-   "also": []
-  },
-  {
-   "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
-   "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
-   "source": "The Hindu, World",
-   "paper": "gs2",
-   "topic": "International relations",
-   "also": []
-  },
-  {
-   "title": "PIL Moved Before Kerala High Court Challenging Proposal To Reduce Number Of POCSO Courts In State From 55 To 23",
-   "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-public-interest-litigation-pocso-courts-reduction-564316",
+   "title": "Delhi High Court Grants Bail To Advocate Accused Of Creating Ruckus In Supreme Court, Making Allegations Against CJI Surya Kant",
+   "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-grants-bail-to-advocate-accused-of-creating-ruckus-in-supreme-court-making-allegations-against-cji-surya-kant-564392",
    "source": "LiveLaw",
    "paper": "gs2",
    "topic": "Judiciary",
    "also": []
   },
   {
-   "title": "A cow protection Bill that misses the bigger picture",
-   "url": "https://www.thehindu.com/opinion/lead/a-cow-protection-bill-that-misses-the-bigger-picture/article71865937.ece",
-   "source": "The Hindu, Lead",
-   "paper": "gs2",
-   "topic": "Parliament and legislatures",
+   "title": "Policies put electronics sector in top gear in 2026, exports to cross $60 bn by FY27-end",
+   "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60-bn-by-fy27-end/articleshow/137131652.cms",
+   "source": "The Economic Times, Economy",
+   "paper": "gs3",
+   "topic": "Trade and industry",
+   "also": [
+    "BusinessLine"
+   ]
+  },
+  {
+   "title": "Disasters that shook the world in 2026",
+   "url": "https://www.thehindu.com/news/international/world-disasters-accidents-natural-calamities-2026/article71871151.ece",
+   "source": "The Hindu, World",
+   "paper": "gs3",
+   "topic": "Disaster management",
    "also": []
   },
   {
-   "title": "Twin monsoon failures more frequent in T.N. over the past two decades",
-   "url": "https://www.thehindu.com/news/cities/chennai/twin-monsoon-failures-emerge-more-frequent-in-tn-over-the-past-two-decades/article71865559.ece",
-   "source": "The Hindu",
+   "title": "UP Must Comply With Verdict Against Over 91% Reservation In 4 Medical Colleges; Plan To File SLP No Excuse: Allahabad High Court",
+   "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-up-comply-verdict-over-91-percent-reservation-medical-colleges-564384",
+   "source": "LiveLaw",
+   "paper": "gs2",
+   "topic": "Judiciary",
+   "also": []
+  },
+  {
+   "title": "Bay circulation to bring rain to TN as western disturbances rule over weather in north",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/bay-circulation-to-bring-rain-to-tn-as-western-disturbances-rule-over-weather-in-north/article71871508.ece",
+   "source": "BusinessLine, Economy",
    "paper": "gs1",
    "topic": "Geography",
-   "also": []
-  },
-  {
-   "title": "India’s Gen Z is testing the speed of democracy",
-   "url": "https://www.thehindu.com/opinion/lead/indias-gen-z-is-testing-the-speed-of-democracy/article71862518.ece",
-   "source": "The Hindu, Lead",
-   "paper": "gs4",
-   "topic": "Ethics and probity",
    "also": []
   }
  ]
