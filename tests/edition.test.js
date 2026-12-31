@@ -53,9 +53,13 @@ test('every filed issue is complete and says what it is', () => {
     assert.match(tex(e, 'fonts'), /UPSC has no part in it/); assert.ok(!/100 ?%|guarantee|sure to clear/i.test(e.stories.map(s => s.head + s.deck).join(' ')));
   }
 });
+test('a busy model is asked again, and words around the JSON do no harm', async () => {
+  const real = global.fetch; let k = 0; global.fetch = async () => ++k < 5 ? new Response(JSON.stringify({ error: { status: 'UNAVAILABLE' } }), { status: 503 }) : new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: 'Here: {"a": "x } \\" y", "b": [1]} Done. {"c": 2}' }] } }] }));
+  try { assert.deepEqual(await W.gemini('k', { pause: 0, log() { } })('x'), { a: 'x } " y', b: [1] }) } finally { global.fetch = real }
+});
 test('a Gemini that keeps failing is given up on, and the run ends in time', async () => {
   const real = global.fetch, seen = []; global.fetch = async u => { seen.push(u); return new Response(JSON.stringify({ error: { status: 'UNAVAILABLE' } }), { status: 503 }) };
-  try { const ask = W.gemini('k', { pause: 0, log() { } }); for (let i = 0; i < 4; i++) await assert.rejects(ask('x'), e => !e.dead); await assert.rejects(ask('x'), e => e.dead); await assert.rejects(ask('x'), e => e.dead); assert.equal(seen.length, (W.MODELS.length - 1) * 2 + 5); // the last one standing gets five tries
+  try { const ask = W.gemini('k', { pause: 0, log() { } }); let n = 0; for (; n < 9; n++) { const e = await ask('x').catch(e => e); if (e.dead) break } assert.ok(n < 9, 'it gives up'); assert.equal(seen.length, (W.MODELS.length - 1) * 2 + 8); await assert.rejects(ask('x'), e => e.dead); assert.equal(seen.length, (W.MODELS.length - 1) * 2 + 8); // the last one standing gets eight tries
     await assert.rejects(W.gemini('k', { pause: 0, minutes: 0, log() { } })('x'), e => e.dead);
     global.fetch = async () => new Response(JSON.stringify({ error: { status: 'X' } }), { status: 403 }); await assert.rejects(W.gemini('secret-key', { pause: 0, log() { } })('x'), e => e.key && !/secret/.test(e.message)) } finally { global.fetch = real }
 });

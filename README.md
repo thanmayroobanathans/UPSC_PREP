@@ -33,7 +33,7 @@ The bar at the top has eight groups. Each opens the screens named under it.
 | Interview | Interview | A board that asks from your form, eight scores, or practice without AI |
 | Plan | Plan, Profile | Phases, books, profile, sign-in, AI key, backup file and restore |
 
-Marking, recall checks, the Commander's replies and the board use AI: Claude in the claude.ai copy, Gemini on the website. The daily plan, real papers, CSAT, mistakes, revision, readiness and weekly review need no AI and no internet once the page is open.
+Marking, recall checks, the Commander's replies and the board use AI: Claude in the claude.ai copy, Gemini on the website. The daily plan, real papers, CSAT, mistakes, revision, readiness and weekly review need no AI.
 
 **What it will not do.** It gives no chance of a rank, because nobody can work one out honestly. AI marks are practice marks, not UPSC marks. Questions written for this portal or by AI are never shown as UPSC's.
 

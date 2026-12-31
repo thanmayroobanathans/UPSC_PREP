@@ -1,26 +1,32 @@
 // Writes one article from numbered passages, then cuts every sentence the passages do not back.
 const Library = require('../library.js');
 const MODELS = ['gemini-4-hydrogen', 'gemini-3.8-flash', 'gemini-3.5-flash-lite'], wait = ms => new Promise(r => setTimeout(r, ms));
-const parse = t => { const s = t.replace(/^```(?:json)?\s*|\s*```$/g, ''); try { return JSON.parse(s) } catch { const m = s.match(/[[{][\s\S]*[\]}]/); return m ? JSON.parse(m[0]) : null } };
+// Reads the first whole JSON value, even when the model adds words before or after it.
+const parse = t => { const s = t.replace(/^```(?:json)?\s*|\s*```$/g, ''); try { return JSON.parse(s) } catch { } const i = s.search(/[[{]/); if (i < 0) return null; let d = 0, q = false; for (let k = i; k < s.length; k++) { const c = s[k]; if (q) { if (c === '\\') k++; else if (c === '"') q = false } else if (c === '"') q = true; else if (c === '{' || c === '[') d++; else if ((c === '}' || c === ']') && !--d) try { return JSON.parse(s.slice(i, k + 1)) } catch { return null } } return null };
 
 // Gemini's free plan. The key is read from the environment and never printed.
-// A model that keeps failing is rested (the last one standing gets five tries, with a longer wait), and the whole run has a deadline, so a slow day gives a simpler paper and never no paper.
+// Free models are often busy, so a story is tried in up to three rounds with a growing wait. A model that fails twice running is rested;
+// the last one standing gets eight tries. The whole run has a deadline, so a slow day gives a simpler paper and never no paper.
 function gemini(key, { pause = 6500, minutes = 22, call = 80000, log = console.log } = {}) {
-  let last = 0; const bad = {}, end = Date.now() + minutes * 6e4, dead = m => Object.assign(new Error(m), { dead: true }), out = new Set(), fail = (m, n = 1) => { bad[m] = (bad[m] || 0) + n; if (bad[m] >= (out.size === MODELS.length - 1 ? 5 : 2)) out.add(m) };
+  let last = 0; const bad = {}, end = Date.now() + minutes * 6e4, dead = m => Object.assign(new Error(m), { dead: true }), out = new Set(), fail = (m, n = 1) => { bad[m] = (bad[m] || 0) + n; if (bad[m] >= (out.size === MODELS.length - 1 ? 8 : 2)) out.add(m) };
   return async prompt => {
     const body = JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }); let why = 'no answer';
-    for (const model of MODELS) {
-      if (out.has(model)) continue; if (out.size === MODELS.length - 1 && bad[model]) await wait(Math.min(pause * 3 * bad[model], Math.max(0, end - Date.now()))); if (Date.now() >= end) throw dead('Gemini: out of time for today');
-      const due = last + pause - Date.now(); if (due > 0) await wait(due); last = Date.now();
-      try {
-        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body, signal: AbortSignal.timeout(Math.max(5000, Math.min(call, end - Date.now()))) }), j = await r.json();
-        if (r.ok) { const v = parse((j.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('')); if (v) { bad[model] = 0; return v } why = 'unreadable answer' }
-        else if (r.status === 401 || r.status === 403 || /API_KEY_INVALID/.test(JSON.stringify(j))) throw Object.assign(new Error('Gemini refused the key'), { key: true });
-        else { why = `HTTP ${r.status} ${String(j.error?.status || '')}`.trim(); if (r.status === 404 || (r.status === 429 && /PerDay|limit: 0/i.test(JSON.stringify(j)))) fail(model, 9) }
-      } catch (e) { if (e.key) throw e; why = e.name === 'TimeoutError' ? 'timed out' : e.message }
-      fail(model); log(`  ${model}: ${why}`);
+    for (let round = 0; round < 3; round++) {
+      if (round) await wait(Math.min(pause * 4 * round, Math.max(0, end - Date.now())));
+      for (const model of MODELS) {
+        if (out.has(model)) continue; if (Date.now() >= end) throw dead('Gemini: out of time for today');
+        const due = last + pause - Date.now(); if (due > 0) await wait(due); last = Date.now(); let n = 1;
+        try {
+          const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body, signal: AbortSignal.timeout(Math.max(5000, Math.min(call, end - Date.now()))) }), j = await r.json();
+          if (r.ok) { const v = parse((j.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('')); if (v) { bad[model] = 0; return v } why = 'unreadable answer' }
+          else if (r.status === 401 || r.status === 403 || /API_KEY_INVALID/.test(JSON.stringify(j))) throw Object.assign(new Error('Gemini refused the key'), { key: true });
+          else { why = `HTTP ${r.status} ${String(j.error?.status || '')}`.trim(); if (r.status === 404 || (r.status === 429 && /PerDay|limit: 0/i.test(JSON.stringify(j)))) { n = 9; why += r.status === 429 ? ', free quota for today used' : '' } }
+        } catch (e) { if (e.key) throw e; why = e.name === 'TimeoutError' ? 'timed out' : e.message }
+        fail(model, n); log(`  ${model}: ${why}`);
+      }
+      if (out.size === MODELS.length) throw dead('Gemini: no model is answering today, last: ' + why);
     }
-    if (out.size === MODELS.length) throw dead('Gemini: no model is answering today, last: ' + why); throw new Error('Gemini: ' + why);
+    throw new Error('Gemini: ' + why);
   };
 }
 
@@ -56,11 +62,11 @@ const join = l => l.map(x => x.text + (x.cites.length ? ' ' + x.cites.map(n => `
 async function hold(a, S, judge) {
   const all = S.map(s => s.title + ' ' + s.text).join(' ');
   const slots = [['deck', a.deck], ...a.body.map((x, i) => ['body', x, a.sh?.[i] || '']), ...a.facts.map(x => ['facts', x]), ...(a.mains?.points || []).map(x => ['points', x]), ['why', a.mcq?.why || '']].filter(x => x[1]).map(([k, t, s]) => { const l = Library.check(t, S).flat(); if (k === 'body') l.forEach((x, i) => { if (OWN.has(s) && reason(x, all)) x.free = true; else if (bridge(l, i, all)) x.link = l[i + 1] }); return { k, l, s } });
-  const every = slots.flatMap(s => s.l), good = every.filter(x => x.state === 'ok' || x.link || x.free), stands = x => (x.state === 'ok' || x.free || (x.link && stands(x.link))) && !bad.has(x); let bad = new Set();
-  if (judge && good.length) try { const r = await judge(judgePrompt(good, S)); bad = new Set((Array.isArray(r?.bad) ? r.bad : []).map(Number).map(i => good[i])) } catch (e) { if (e.key) throw e }
+  const every = slots.flatMap(s => s.l), good = every.filter(x => x.state === 'ok' || x.link || x.free), stands = x => (x.state === 'ok' || x.free || (x.link && stands(x.link))) && !bad.has(x); let bad = new Set(), judged = false;
+  if (judge && good.length) try { const r = await judge(judgePrompt(good, S)); judged = Array.isArray(r?.bad); bad = new Set((Array.isArray(r?.bad) ? r.bad : []).map(Number).map(i => good[i])) } catch (e) { if (e.key) throw e }
   const body = slots.filter(s => s.k === 'body').map(s => ({ s: s.s, l: s.l.filter(stands) })).filter(x => x.l.length), seen = new Set(), sh = body.map(x => x.s && !seen.has(x.s) ? (seen.add(x.s), x.s) : ''), own = body.map(x => x.l.some(y => y.free));
   const keep = k => slots.filter(s => s.k === k).map(s => s.l.filter(stands)).filter(l => l.length).map(join), points = keep('points'), why = keep('why')[0], m = a.mcq;
-  return { head: a.head, deck: keep('deck')[0] || '', body: body.map(x => join(x.l)), ...(a.sh ? { sh, own } : {}), facts: keep('facts'), mains: a.mains?.q && points.length > 1 ? { q: a.mains.q, points } : null, mcq: m && why && m.o.length === 4 && m.a >= 0 && m.a < 4 && m.q ? { ...m, why } : null, check: { all: every.length, cut: every.filter(x => !stands(x)).length } };
+  return { head: a.head, deck: keep('deck')[0] || '', body: body.map(x => join(x.l)), ...(a.sh ? { sh, own } : {}), facts: keep('facts'), mains: a.mains?.q && points.length > 1 ? { q: a.mains.q, points } : null, mcq: m && why && m.o.length === 4 && m.a >= 0 && m.a < 4 && m.q ? { ...m, why } : null, check: { judged, all: every.length, cut: every.filter(x => !stands(x)).length } };
 }
 const order = l => l.map((x, i) => [x, i]).sort((a, b) => SECTIONS.indexOf(a[0].s) - SECTIONS.indexOf(b[0].s) || a[1] - b[1]).map(x => x[0]);
 const partsOf = r => { const l = order((Array.isArray(r.parts) ? r.parts : []).map(x => ({ s: SECTIONS.find(n => n.toLowerCase() === str(x?.s).toLowerCase()), p: Array.isArray(x?.p) ? arr(x.p) : arr([x?.p]) })).filter(x => x.s && x.p.length)).flatMap(x => x.p.map(p => [x.s, p])); return l.length ? { sh: l.map(x => x[0]), body: l.map(x => x[1]) } : { body: arr(r.body) } }; // older answers have plain paragraphs

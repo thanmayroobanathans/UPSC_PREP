@@ -78,15 +78,17 @@ const calm = t => t.replace(/[^A-Z]/g, '').length > t.replace(/[^A-Za-z]/g, '').
 const brief = l => { const by = {}, on = {}; return l.filter(x => !DULL.test(x.t) && (by[x.s] = (by[x.s] || 0) + 1) <= (x.s === 'LiveLaw' ? 2 : 6) && (on[x.k] = (on[x.k] || 0) + 1) <= 4).slice(0, 14).map(x => ({ ...x, t: calm(x.t) })) };
 
 /* ---------- the day's paper ---------- */
-async function make(date) {
-  const stories = await load(), d = digest(stories, Date.now()), firstPib = d.strong.find(s => s.source === 'PIB'), pib = !firstPib || (await releaseText(firstPib)).length > 300, picked = choose(d.strong, 8, pib), key = process.env.GEMINI_API_KEY?.trim(); console.log(`Edition for ${date}: ${d.strong.length} syllabus stories, ${picked.length} chosen. ${key ? 'GEMINI_API_KEY is set, so full articles will be written.' : 'GEMINI_API_KEY is not set, so this will be the simple paper.'}`);
-  let ask = key ? W.gemini(key) : null, plans = [], check = { all: 0, cut: 0 }; const out = [];
+async function make(date, most = 8) { // most: how many stories the AI may write. A test run writes two, to save the free quota.
+  const stories = await load(), d = digest(stories, Date.now()), firstPib = d.strong.find(s => s.source === 'PIB'), pib = !firstPib || (await releaseText(firstPib)).length > 300, picked = choose(d.strong, most, pib), key = process.env.GEMINI_API_KEY?.trim(); console.log(`Edition for ${date}: ${d.strong.length} syllabus stories, ${picked.length} chosen. ${key ? 'GEMINI_API_KEY is set, so full articles will be written.' : 'GEMINI_API_KEY is not set, so this will be the simple paper.'}`);
+  let ask = key ? W.gemini(key) : null, plans = [], check = { all: 0, cut: 0 }; const out = [], again = [];
+  const written = async (s, S) => { const a = await W.write(s, S, ask); if (!a) return null; check.all += a.check.all; check.cut += a.check.cut; const f = finish(s, a, S); if (!a.check.judged) f.official = 'The second check by the AI could not run on this article, so open its sources before you rely on it.'; return f };
   if (ask) try { const r = await ask(W.planPrompt(picked)); plans = Array.isArray(r) ? r : [] } catch (e) { console.log(e.message); if (e.key || e.dead) ask = null }
   for (const [i, s] of (ask ? picked : [...picked.filter(s => s.source === 'PIB'), ...d.strong.filter(s => s.source === 'PIB' && !DULL.test(s.title) && !picked.some(p => p.url === s.url))].slice(0, 6)).entries()) {
     const p = plans[i] || {}, { S, body, missing } = await passagesFor(s, d.strong, { wiki: Array.isArray(p.wiki) ? p.wiki.map(String).slice(0, 2) : [], papers: String(p.papers || ''), articles: Array.isArray(p.articles) ? p.articles : [], figures: Array.isArray(p.figures) ? p.figures : [] }); let a = null;
-    if (ask) try { a = await W.write(s, S, ask); if (a) { check.all += a.check.all; check.cut += a.check.cut; a = finish(s, a, S) } } catch (e) { console.log('  ' + e.message); if (e.key || e.dead) ask = null }
+    if (ask) try { a = await written(s, S) } catch (e) { console.log('  ' + e.message); if (e.key || e.dead) ask = null; else again.push([s, S]) }
     if (!a && (a = asIssued(s, body, S))) a.official = 'Released by the Press Information Bureau, Government of India, and reproduced as issued.'; console.log(`  ${a ? 'in ' : 'out'} ${s.title.slice(0, 80)} (${S.length} passages${missing.length ? `, no ${missing.join(' or ')}` : ''})`); if (a) out.push(a);
   }
+  for (const [s, S] of again) if (ask && !out.some(a => a.src.some(x => x.url === s.url))) try { const a = await written(s, S); console.log(`  ${a ? 'in ' : 'out'} second try: ${s.title.slice(0, 70)}`); if (a) out.push(a) } catch (e) { console.log('  ' + e.message); if (e.key || e.dead) ask = null }
   if (out.length < 4) { // no key, or the AI and the releases were both out of reach
     const by = 8 - out.length, seen = new Set(out.map(a => a.topic)), names = new Set(), l = []; for (const s of choose(d.strong, 30)) { if (l.length >= by || seen.has(s.topic)) continue; const t = conceptFor(s, date, names); if (t) { seen.add(s.topic); names.add(t); l.push([s, t]) } }
     const got = await backgrounds(l.map(x => x[1])); for (const [s, t] of l) { const a = got[t] && explained(s, got[t]); if (a) { out.push(a); console.log(`  in  ${s.topic}: ${a.head}`) } }
@@ -117,7 +119,7 @@ async function main() {
   let sent = false; try { sent = JSON.parse(fs.readFileSync(path.join(root, 'news/today.json'), 'utf8')).date === date } catch { }
   if (a.includes('--due')) return console.log(`news=${dueNow(now, sent)}\npaper=${dueNow(now, exists)}`); if (a.includes('--send')) return send(date);
   if (a[0] === '--set') return save(JSON.parse(fs.readFileSync(a[1], 'utf8')));
-  if (a.includes('--test')) { const e = { ...await make(date), no: 0 }; if (!e.stories.length) return console.log('No article could be made.'); const t = typeset(e, '/tmp/edition'); fs.writeFileSync('/tmp/edition/edition.json', JSON.stringify(e, null, 1)); return console.log(`Test edition: ${t.pages} pages, ${e.stories.length} articles, by ${e.by}`) }
+  if (a.includes('--test')) { const e = { ...await make(date, 2), no: 0 }; if (!e.stories.length) return console.log('No article could be made.'); const t = typeset(e, '/tmp/edition'); fs.writeFileSync('/tmp/edition/edition.json', JSON.stringify(e, null, 1)); return console.log(`Test edition: ${t.pages} pages, ${e.stories.length} articles, by ${e.by}`) }
   if (exists) return console.log('Today\'s edition is already filed.'); const e = await make(date); if (!e.stories.length) return console.log('No article could be made today, so nothing was filed.'); save(e);
 }
 module.exports = { labels, choose, conceptFor, lead, explained, brief, finish, asIssued, pastFor, dueNow, DULL };
