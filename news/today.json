@@ -1,20 +1,20 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "items": [
+  {
+   "title": "Chill and fog: On the winter session of Parliament",
+   "url": "https://www.thehindu.com/opinion/editorial/chill-and-fog-on-the-winter-session-of-parliament/article71873171.ece",
+   "source": "The Hindu, Editorial",
+   "paper": "gs2",
+   "topic": "Parliament and legislatures",
+   "also": []
+  },
   {
    "title": "Three trade deals: What they mean on India's factory floors",
    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/three-trade-deals-what-they-mean-on-indias-factory-floors/freeform/137162978/",
    "source": "The Economic Times, Economy",
    "paper": "gs3",
    "topic": "Trade and industry",
-   "also": []
-  },
-  {
-   "title": "GST reforms clear Parliament: No arrest powers, faster paperwork, and no tax notices below ₹10,000",
-   "url": "https://www.thehindu.com/videos/gst-reforms-clear-parliament-no-arrest-powers-faster-paperwork-and-no-tax-notices-below-10000/article71871664.ece",
-   "source": "The Hindu, Editorial",
-   "paper": "gs2",
-   "topic": "Parliament and legislatures",
    "also": []
   },
   {
@@ -50,20 +50,14 @@
    "also": []
   },
   {
-   "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 30, 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
-   "source": "RBI",
-   "paper": "gs3",
-   "topic": "Growth, inflation and banking",
-   "also": []
-  },
-  {
-   "title": "RBI imposes monetary penalty on Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith, Gulbarga, Karnataka",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
-   "source": "RBI",
-   "paper": "gs3",
-   "topic": "Growth, inflation and banking",
-   "also": []
+   "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
+   "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
+   "source": "The Hindu",
+   "paper": "gs2",
+   "topic": "Federalism",
+   "also": [
+    "LiveLaw"
+   ]
   },
   {
    "title": "UP Must Comply With Verdict Against Over 91% Reservation In 4 Medical Colleges; Plan To File SLP No Excuse: Allahabad High Court",
@@ -74,11 +68,19 @@
    "also": []
   },
   {
-   "title": "India tests homegrown AI for translation of Parliament proceedings",
-   "url": "https://economictimes.indiatimes.com/news/economy/policy/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/articleshow/137165988.cms",
-   "source": "The Economic Times, Economy",
-   "paper": "gs2",
-   "topic": "Parliament and legislatures",
+   "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+   "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
+   "source": "The Hindu, Economy",
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "also": []
+  },
+  {
+   "title": "RBI releases the Financial Stability Report, December 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+   "source": "RBI",
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
    "also": []
   },
   {
