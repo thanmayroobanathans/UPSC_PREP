@@ -2,6 +2,14 @@
  "date": "2026-12-31",
  "items": [
   {
+   "title": "India’s inflation rises to 6.17% in November, stays above RBI’s comfort zone",
+   "url": "https://www.thehindubusinessline.com/economy/indias-inflation-rises-to-617-in-november-stays-above-rbis-comfort-zone/article71875197.ece",
+   "source": "BusinessLine, Economy",
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "also": []
+  },
+  {
    "title": "US to impose 15% tariff on imports of refined copper from January 1, 2027",
    "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-to-impose-15-tariff-on-imports-of-refined-copper-from-january-1-2027/articleshow/137186571.cms",
    "source": "The Economic Times, Economy",
@@ -71,14 +79,6 @@
    "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
    "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
    "source": "The Hindu, Economy",
-   "paper": "gs3",
-   "topic": "Growth, inflation and banking",
-   "also": []
-  },
-  {
-   "title": "RBI releases the Financial Stability Report, December 2026",
-   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
-   "source": "RBI",
    "paper": "gs3",
    "topic": "Growth, inflation and banking",
    "also": []
