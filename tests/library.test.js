@@ -37,3 +37,7 @@ test('the prompt holds the passages, and headlines need two words in common', ()
   const log = [{ t: 'Finance Commission grants to states tied to reform', u: 'https://a', s: 'The Hindu', d: '2026-12-24', k: 'Federalism' }, { t: 'Commission of inquiry into bridge collapse', u: 'https://b', s: 'Mint', d: '2026-12-24', k: 'Disaster' }];
   assert.deepEqual(L.findNews('Finance Commission grants', log).map(x => x.src.url), ['https://a']);
 });
+test('figures spelt out are checked like figures', () => {
+  assert.deepEqual(L.spelt('Article one hundred thirty-six, within ninety days, or sixty; one of two'), ['136', '90', '60']); const S = [{ n: 1, title: 'SLP', text: 'File within 90 days under Article 136, or sixty days.' }], st = t => L.check(t, S)[0][0].state;
+  assert.equal(st('It must come within ninety days. [1]'), 'ok'); assert.equal(st('It must come within 60 days. [1]'), 'ok'); assert.equal(st('It must come within eighty days. [1]'), 'figure');
+});

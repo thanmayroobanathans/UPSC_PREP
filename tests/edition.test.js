@@ -21,6 +21,9 @@ test('sections print in order, with their own reasoning only where allowed', asy
   const h = await W.hold(a, S); assert.equal(h.body[0], 'The panel met on 4 March. [1]'); assert.match(h.body[2], /This suggests that money/); assert.doesNotMatch(h.body[2], /Narmada/); assert.deepEqual(h.own, [false, false, true]);
   const f = E.finish({ paper: 'gs2', topic: 'Federalism' }, h, S); assert.deepEqual(f.lb, ['as reported, not checked', 'Wikipedia', 'AI analysis, partly sourced']); assert.match(tex({ date: '2026-12-31', no: 2, by: 'x', stories: [f], also: [], figures: [], check: null }), /\\sect\{Constitution and law\}\{Wikipedia\}/);
 });
+test('a sentence is printed once, and one left hanging by a cut goes too', async () => {
+  const r = 'The panel backed a fund of ₹500 crore for rural roads. [1]', h = await W.hold(art({ body: [r, 'The panel has ninety-one members. [1] Its fund is for rural roads. [1] ' + r.replace('The panel', 'On 4 March the panel'), r] }), S); assert.deepEqual(h.body, [r, r.replace('The panel', 'On 4 March the panel')]); assert.equal(h.check.cut, 4);
+});
 test('a page of PIB that cannot be read earns its headline nothing extra', () => { const mk = (title, source, score, topic) => ({ title, topic, paper: 'gs2', score, source, also: [], url: 'https://m/' + title }), l = [mk('Release', 'PIB', 5, 'Judiciary'), mk('Report', 'Mint', 7, 'Federalism')]; assert.equal(E.choose(l)[0].title, 'Release'); assert.equal(E.choose(l, 8, false)[0].title, 'Report') });
 test('a sentence the second check rejects goes too', async () => { const h = await W.hold(art(), S, async () => ({ bad: [1] })); assert.equal(h.body.length, 0) });
 test('sources are renumbered in the order the article uses them', () => {

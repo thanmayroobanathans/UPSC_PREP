@@ -11,7 +11,7 @@
    "body": [
     "The Reserve Bank of India released the December 2026 edition of its Financial Stability Report. [1] According to a BusinessLine report, the central bank noted that the Indian economy has shown resilience despite substantial global headwinds. [2] Additionally, a report by The Hindu highlighted that payment frauds in India jumped nearly 30% to ₹5,022 crore in 2026. [3]",
     "Global financial conditions tightened alongside heightened geopolitical uncertainty and a reassessment of artificial intelligence investment prospects. [1] At the same time, the volume of fraudulent transactions reported in India's payment systems grew from 25.03 lakh in 2025 to 35.2 lakh in 2026. [3]",
-    "Its mandate includes maintaining price stability while keeping in mind the objective of growth. [4] The central bank utilizes various tools, including capital adequacy norms, liquidity management, and macroprudential measures, to balance financial stability with economic development. [5]",
+    "The central bank utilizes various tools, including capital adequacy norms, liquidity management, and macroprudential measures, to balance financial stability with economic development. [5]",
     "The Financial Stability Report reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council regarding financial system resilience. [1] The RBI Governor oversees the regulation and supervision of the financial system, including issuing guidelines for banks and non-banking financial companies. [6] Furthermore, macroprudential policies are employed to limit systemic risks and ensure the robustness of the financial sector. [5][7]",
     "The domestic economy remains anchored by strong macroeconomic fundamentals, sound corporate balance sheets, and a well-capitalised banking system. [1] Macro stress tests confirm that the banking system maintains aggregate capital ratios well above regulatory minima even under adverse hypothetical scenarios. [1] Non-banking financial companies and insurance firms also remain financially sound, supported by strong capitalisation, healthy profitability, low non-performing assets, and adequate solvency buffers. [1]",
     "The domestic economy and financial system remain exposed to geopolitical shocks, elevated global public debt, and emerging cyber and artificial intelligence-related risks. [1] Operational risks driven by cyber attacks and growing financial interconnectedness linked to artificial intelligence financing could amplify global and domestic financial stability risks over time. [1] Furthermore, payment frauds present an ongoing operational challenge for the banking system. [3]",
@@ -149,22 +149,19 @@
     "It was reported that India's inflation rises to 6.17% in November, staying above RBI's comfort zone. [1]",
     "Since 2016, the Reserve Bank of India has a legally mandated consumer price inflation target of 4%, with a band of 2–6%. [2] The Reserve Bank of India Act, 1934 was amended by the Finance Act, 2016, to provide a statutory framework for a Monetary Policy Committee for maintaining price stability while keeping in mind growth. [3]",
     "Higher consumer prices are adding to monetary policy pressures after the central bank delivered its biggest interest rate increase in over four years. [1] A good environment of price stability creates saving mobilisation and sustained economic growth. [4]",
-    "Persistent inflation above the mandated comfort zone complicates the central bank's task of balancing growth objectives with price stability. One risk is that prolonged high inflation may destabilize inflation expectations and force aggressive tightening.",
-    "Higher consumer prices are adding to monetary policy pressures after the central bank delivered its biggest interest rate increase in over four years. [1] A good environment of price stability creates saving mobilisation and sustained economic growth. [4]"
+    "Persistent inflation above the mandated comfort zone complicates the central bank's task of balancing growth objectives with price stability. One risk is that prolonged high inflation may destabilize inflation expectations and force aggressive tightening."
    ],
    "sh": [
     "What happened",
     "Background",
     "Economy",
-    "Critical analysis",
-    ""
+    "Critical analysis"
    ],
    "lb": [
     "as reported, not checked",
     "Wikipedia",
     "Wikipedia, as reported, not checked",
-    "AI analysis, partly sourced",
-    ""
+    "AI analysis, partly sourced"
    ],
    "facts": [],
    "mains": {
@@ -712,7 +709,7 @@
     ]
    },
    "mcq": {
-    "q": "According to the provided text, what is the maximum permissible gap between two consecutive sessions of Parliament?",
+    "q": "What is the maximum permissible gap between two consecutive sessions of Parliament?",
     "o": [
      "Three months",
      "Four months",
@@ -910,7 +907,7 @@
  ],
  "check": {
   "all": 174,
-  "cut": 10
+  "cut": 13
  },
  "no": 2
 }
