@@ -46,3 +46,9 @@ test('every filed issue is complete and says what it is', () => {
     assert.match(tex(e, 'fonts'), /UPSC has no part in it/); assert.ok(!/100 ?%|guarantee|sure to clear/i.test(e.stories.map(s => s.head + s.deck).join(' ')));
   }
 });
+test('a Gemini that keeps failing is given up on, and the run ends in time', async () => {
+  const real = global.fetch, seen = []; global.fetch = async u => { seen.push(u); return new Response(JSON.stringify({ error: { status: 'UNAVAILABLE' } }), { status: 503 }) };
+  try { const ask = W.gemini('k', { pause: 0, log() { } }); await assert.rejects(ask('x'), e => !e.dead); await assert.rejects(ask('x'), e => e.dead); await assert.rejects(ask('x'), e => e.dead); assert.equal(seen.length, W.MODELS.length * 2);
+    await assert.rejects(W.gemini('k', { pause: 0, minutes: 0, log() { } })('x'), e => e.dead);
+    global.fetch = async () => new Response(JSON.stringify({ error: { status: 'X' } }), { status: 403 }); await assert.rejects(W.gemini('secret-key', { pause: 0, log() { } })('x'), e => e.key && !/secret/.test(e.message)) } finally { global.fetch = real }
+});

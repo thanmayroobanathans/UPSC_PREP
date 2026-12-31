@@ -4,20 +4,23 @@ const MODELS = ['gemini-4-hydrogen', 'gemini-3.8-flash', 'gemini-3.5-flash-lite'
 const parse = t => { const s = t.replace(/^```(?:json)?\s*|\s*```$/g, ''); try { return JSON.parse(s) } catch { const m = s.match(/[[{][\s\S]*[\]}]/); return m ? JSON.parse(m[0]) : null } };
 
 // Gemini's free plan. The key is read from the environment and never printed.
-function gemini(key, pause = 6500) {
-  let last = 0;
+// A model that keeps failing is rested, and the whole run has a deadline, so a slow day gives a simpler paper and never no paper.
+function gemini(key, { pause = 6500, minutes = 22, call = 80000, log = console.log } = {}) {
+  let last = 0; const bad = {}, end = Date.now() + minutes * 6e4, dead = m => Object.assign(new Error(m), { dead: true });
   return async prompt => {
     const body = JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }); let why = 'no answer';
-    for (let round = 0; round < 2; round++) for (const model of MODELS) {
+    for (const model of MODELS) {
+      if ((bad[model] || 0) >= 2) continue; if (Date.now() > end) throw dead('Gemini: out of time for today');
       const due = last + pause - Date.now(); if (due > 0) await wait(due); last = Date.now();
       try {
-        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body, signal: AbortSignal.timeout(150000) }), j = await r.json();
-        if (r.ok) { const v = parse((j.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('')); if (v) return v; why = 'unreadable answer'; continue }
-        if (r.status === 401 || r.status === 403 || /API_KEY_INVALID/.test(JSON.stringify(j))) throw Object.assign(new Error('Gemini refused the key'), { key: true });
-        why = `HTTP ${r.status}`; if (r.status === 429) await wait(20000);
+        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': key }, body, signal: AbortSignal.timeout(Math.max(5000, Math.min(call, end - Date.now()))) }), j = await r.json();
+        if (r.ok) { const v = parse((j.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || '').join('')); if (v) { bad[model] = 0; return v } why = 'unreadable answer' }
+        else if (r.status === 401 || r.status === 403 || /API_KEY_INVALID/.test(JSON.stringify(j))) throw Object.assign(new Error('Gemini refused the key'), { key: true });
+        else { why = `HTTP ${r.status} ${String(j.error?.status || '')}`.trim(); if (r.status === 404 || (r.status === 429 && /PerDay|limit: 0/i.test(JSON.stringify(j)))) bad[model] = 2 }
       } catch (e) { if (e.key) throw e; why = e.name === 'TimeoutError' ? 'timed out' : e.message }
+      bad[model] = (bad[model] || 0) + 1; log(`  ${model}: ${why}`);
     }
-    throw new Error('Gemini: ' + why);
+    if (MODELS.every(m => (bad[m] || 0) >= 2)) throw dead('Gemini: no model is answering today, last: ' + why); throw new Error('Gemini: ' + why);
   };
 }
 
@@ -54,4 +57,4 @@ async function hold(a, S, judge) {
 const shape = r => r && { head: str(r.head).replace(/\s*\[\d+\]/g, ''), deck: str(r.deck), body: arr(r.body), facts: arr(r.facts), mains: r.mains ? { q: str(r.mains.q).replace(/\s*\[\d+\]/g, ''), points: arr(r.mains.points) } : null, mcq: r.mcq ? { q: str(r.mcq.q).replace(/\s*\[\d+\]/g, ''), o: arr(r.mcq.o), a: Number.isInteger(+r.mcq.a) ? +r.mcq.a : -1, why: str(r.mcq.why) } : null };
 const words = l => l.join(' ').replace(/\[\d+\]/g, '').split(/\s+/).filter(Boolean).length;
 async function write(story, S, ask) { const a = shape(await ask(writePrompt(story, S))); if (!a?.head || !a.body.length) return null; const h = await hold(a, S, ask); return words(h.body) >= 110 ? h : null } // too little left standing: no article
-module.exports = { gemini, planPrompt, writePrompt, judgePrompt, write, hold, shape, words };
+module.exports = { MODELS, gemini, planPrompt, writePrompt, judgePrompt, write, hold, shape, words };

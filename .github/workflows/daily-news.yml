@@ -16,7 +16,7 @@ concurrency: daily-news
 jobs:
   send:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -26,7 +26,7 @@ jobs:
         id: due
         run: |
           if [ "$EVENT" = push ]; then echo "test=true" >> "$GITHUB_OUTPUT"
-          elif [ "$EVENT" = workflow_dispatch ]; then printf 'news=true\npaper=true\n' >> "$GITHUB_OUTPUT"
+          elif [ "$EVENT" = workflow_dispatch ]; then { node bot/edition.js --due | grep news; echo paper=true; } | tee -a "$GITHUB_OUTPUT" # by hand: the news goes out once a day, the paper is made or sent again
           else node bot/edition.js --due | tee -a "$GITHUB_OUTPUT"; fi
         env:
           EVENT: ${{ github.event_name }}
@@ -36,6 +36,13 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Save the news at once, so it is never sent twice
+        if: always() && steps.due.outputs.news == 'true'
+        run: |
+          git add -A news && git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "News for $(TZ=Asia/Kolkata date +%F)" && git pull --rebase && git push
       - name: Install LaTeX
         if: always() && (steps.due.outputs.paper == 'true' || steps.due.outputs.test == 'true')
         run: |
@@ -49,6 +56,7 @@ jobs:
           xelatex --version | head -1
       - name: Write and print AIR 1 Daily
         id: paper
+        timeout-minutes: 35
         if: always() && (steps.due.outputs.paper == 'true' || steps.due.outputs.test == 'true')
         run: node bot/edition.js ${{ github.event_name == 'push' && '--test' || '' }}
         env:

@@ -78,10 +78,10 @@ const brief = l => { const by = {}, on = {}; return l.filter(x => !DULL.test(x.t
 async function make(date) {
   const stories = await load(), d = digest(stories, Date.now()), picked = choose(d.strong), key = process.env.GEMINI_API_KEY?.trim(); console.log(`Edition for ${date}: ${d.strong.length} syllabus stories, ${picked.length} chosen. ${key ? 'GEMINI_API_KEY is set, so full articles will be written.' : 'GEMINI_API_KEY is not set, so this will be the simple paper.'}`);
   let ask = key ? W.gemini(key) : null, plans = [], check = { all: 0, cut: 0 }; const out = [];
-  if (ask) try { const r = await ask(W.planPrompt(picked)); plans = Array.isArray(r) ? r : [] } catch (e) { console.log(e.message); if (e.key) ask = null }
+  if (ask) try { const r = await ask(W.planPrompt(picked)); plans = Array.isArray(r) ? r : [] } catch (e) { console.log(e.message); if (e.key || e.dead) ask = null }
   for (const [i, s] of (ask ? picked : [...picked.filter(s => s.source === 'PIB'), ...d.strong.filter(s => s.source === 'PIB' && !DULL.test(s.title) && !picked.some(p => p.url === s.url))].slice(0, 6)).entries()) {
     const p = plans[i] || {}, { S, body, missing } = await passagesFor(s, d.strong, { wiki: Array.isArray(p.wiki) ? p.wiki.map(String).slice(0, 2) : [], papers: String(p.papers || ''), articles: Array.isArray(p.articles) ? p.articles : [], figures: Array.isArray(p.figures) ? p.figures : [] }); let a = null;
-    if (ask) try { a = await W.write(s, S, ask); if (a) { check.all += a.check.all; check.cut += a.check.cut; a = finish(s, a, S) } } catch (e) { console.log('  ' + e.message); if (e.key) ask = null }
+    if (ask) try { a = await W.write(s, S, ask); if (a) { check.all += a.check.all; check.cut += a.check.cut; a = finish(s, a, S) } } catch (e) { console.log('  ' + e.message); if (e.key || e.dead) ask = null }
     if (!a && (a = asIssued(s, body, S))) a.official = 'Released by the Press Information Bureau, Government of India, and reproduced as issued.'; console.log(`  ${a ? 'in ' : 'out'} ${s.title.slice(0, 80)} (${S.length} passages${missing.length ? `, no ${missing.join(' or ')}` : ''})`); if (a) out.push(a);
   }
   if (out.length < 4) { // no key, or the AI and the releases were both out of reach
