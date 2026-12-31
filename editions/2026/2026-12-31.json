@@ -1,0 +1,916 @@
+{
+ "date": "2026-12-31",
+ "by": "Google's Gemini",
+ "stories": [
+  {
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "pt": "pre-2-1",
+   "head": "RBI Releases Financial Stability Report Highlighting Indian Banking Resilience",
+   "deck": "The Reserve Bank of India's December 2026 Financial Stability Report matters because it assesses the resilience of the financial system amid global headwinds and emerging risks. [1]",
+   "body": [
+    "The Reserve Bank of India released the December 2026 edition of its Financial Stability Report. [1] According to a BusinessLine report, the central bank noted that the Indian economy has shown resilience despite substantial global headwinds. [2] Additionally, a report by The Hindu highlighted that payment frauds in India jumped nearly 30% to ₹5,022 crore in 2026. [3]",
+    "Global financial conditions tightened alongside heightened geopolitical uncertainty and a reassessment of artificial intelligence investment prospects. [1] At the same time, the volume of fraudulent transactions reported in India's payment systems grew from 25.03 lakh in 2025 to 35.2 lakh in 2026. [3]",
+    "Its mandate includes maintaining price stability while keeping in mind the objective of growth. [4] The central bank utilizes various tools, including capital adequacy norms, liquidity management, and macroprudential measures, to balance financial stability with economic development. [5]",
+    "The Financial Stability Report reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council regarding financial system resilience. [1] The RBI Governor oversees the regulation and supervision of the financial system, including issuing guidelines for banks and non-banking financial companies. [6] Furthermore, macroprudential policies are employed to limit systemic risks and ensure the robustness of the financial sector. [5][7]",
+    "The domestic economy remains anchored by strong macroeconomic fundamentals, sound corporate balance sheets, and a well-capitalised banking system. [1] Macro stress tests confirm that the banking system maintains aggregate capital ratios well above regulatory minima even under adverse hypothetical scenarios. [1] Non-banking financial companies and insurance firms also remain financially sound, supported by strong capitalisation, healthy profitability, low non-performing assets, and adequate solvency buffers. [1]",
+    "The domestic economy and financial system remain exposed to geopolitical shocks, elevated global public debt, and emerging cyber and artificial intelligence-related risks. [1] Operational risks driven by cyber attacks and growing financial interconnectedness linked to artificial intelligence financing could amplify global and domestic financial stability risks over time. [1] Furthermore, payment frauds present an ongoing operational challenge for the banking system. [3]",
+    "Although current metrics confirm robust capital buffers and low non-performing assets across formal intermediaries, emerging technological vulnerabilities require constant institutional adaptation. One risk is that rapid innovation in digital payments may outpace existing supervisory frameworks, potentially magnifying retail fraud losses. Another concern is that global geopolitical realignments could suddenly restrict capital flows, testing domestic resilience beyond standard stress-test parameters.",
+    "Continued vigilance is warranted to monitor geopolitical shocks and emerging cyber and artificial intelligence-related risks. [1] Policymakers must enhance cybersecurity infrastructure to curb the rising volume of fraudulent transactions in payment systems. [3] This suggests that proactive macroprudential oversight combined with tighter digital security standards will remain essential for safeguarding long-term financial stability.",
+    "One priority is deepening institutional coordination among financial sector regulators to address cross-sectoral technology risks before they materialize as systemic threats."
+   ],
+   "sh": [
+    "What happened",
+    "Why it happened",
+    "Background",
+    "Governance",
+    "Economy",
+    "Challenges",
+    "Critical analysis",
+    "Way forward",
+    ""
+   ],
+   "lb": [
+    "official release, as reported, not checked",
+    "official release, as reported, not checked",
+    "research, Wikipedia",
+    "official release, research, Wikipedia",
+    "official release",
+    "official release, as reported, not checked",
+    "AI analysis",
+    "AI analysis, partly sourced",
+    ""
+   ],
+   "facts": [
+    "The Reserve Bank of India released the December 2026 Financial Stability Report. [1]",
+    "Payment frauds in India jumped nearly 30% to reach ₹5,022 crore in 2026. [3]",
+    "The volume of fraudulent transactions in India's payment systems rose from 25.03 lakh in 2025 to 35.2 lakh in 2026. [3]",
+    "Macro stress tests show that aggregate capital ratios in the banking system remain well above regulatory minima. [1]",
+    "The Reserve Bank of India Act outlines the central bank's role in regulating the issue of banknotes and securing monetary stability. [4]"
+   ],
+   "mains": {
+    "q": "Examine the role of the Reserve Bank of India in maintaining financial stability and supporting economic growth amidst emerging global and technological challenges.",
+    "points": [
+     "The RBI assesses systemic resilience through periodic Financial Stability Reports prepared with the FSDC Sub-Committee. [1]",
+     "Macroprudential policies and stress tests confirm adequate capital buffers and low non-performing assets in banks and NBFCs. [1]",
+     "Rising cyber threats and a 30 percent increase in payment frauds to ₹5,022 crore in 2026 pose new operational risks. [3]",
+     "Global headwinds, geopolitical uncertainty, and artificial intelligence-related financing vulnerabilities test domestic resilience. [1]",
+     "Balancing stringent regulatory supervision with credit flow for growth remains a central operational challenge. [5]"
+    ]
+   },
+   "mcq": {
+    "q": "According to the December 2026 Financial Stability Report, which of the following statements regarding the Indian financial system is correct?",
+    "o": [
+     "The banking system's aggregate capital ratios remain well above regulatory minima even under adverse hypothetical scenarios.",
+     "Payment frauds in India decreased by nearly 30% in 2026.",
+     "The central bank reported that non-banking financial companies are facing high non-performing assets.",
+     "Global financial conditions eased significantly due to a reassessment of artificial intelligence prospects."
+    ],
+    "a": 0,
+    "why": "Macro stress tests reaffirm the banking system's resilience with aggregate capital ratios well above regulatory minima, whereas payment frauds increased and global financial conditions tightened. [1][3]"
+   },
+   "past": [
+    {
+     "y": 2024,
+     "p": "gs3",
+     "no": "2",
+     "m": 10,
+     "g": "Persistent food inflation and the RBI's reach",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-1-1.pdf"
+    },
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "2",
+     "m": 10,
+     "g": "Financial inclusion and the RBI's index",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "RBI releases the Financial Stability Report, December 2026",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+     "note": "Reserve Bank of India",
+     "kind": "Official release"
+    },
+    {
+     "n": 2,
+     "title": "Indian economy shows resilience; remains exposed to AI-related risks: RBI",
+     "url": "https://www.thehindubusinessline.com/economy/indian-economy-shows-resilience-remains-exposed-to-ai-related-risks-rbi/article71872531.ece",
+     "note": "BusinessLine, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 3,
+     "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
+     "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
+     "note": "The Hindu, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 4,
+     "title": "Reserve Bank of India",
+     "url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 5,
+     "title": "RBI'S REGULATORY FRAMEWORK: BALANCING STABILITY AND GROWTH IN INDIAN BANKING",
+     "url": "https://doi.org/10.29121/shodhkosh.v5.i2.2024.6110",
+     "note": "ShodhKosh: Journal of Visual and Performing Arts, 2024, cited 3 times",
+     "kind": "Research paper"
+    },
+    {
+     "n": 6,
+     "title": "Governor of the Reserve Bank of India",
+     "url": "https://en.wikipedia.org/wiki/Governor_of_the_Reserve_Bank_of_India",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 7,
+     "title": "The Vienna Initiative",
+     "url": "https://en.wikipedia.org/wiki/The_Vienna_Initiative",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "pt": "pre-2-1",
+   "head": "India's Inflation Rises To 6.17 Percent In November",
+   "deck": "India's inflation rate rose to 6.17 percent in November, remaining above the Reserve Bank of India's comfort zone and increasing monetary policy pressures. [1]",
+   "body": [
+    "It was reported that India's inflation rises to 6.17% in November, staying above RBI's comfort zone. [1]",
+    "Since 2016, the Reserve Bank of India has a legally mandated consumer price inflation target of 4%, with a band of 2–6%. [2] The Reserve Bank of India Act, 1934 was amended by the Finance Act, 2016, to provide a statutory framework for a Monetary Policy Committee for maintaining price stability while keeping in mind growth. [3]",
+    "Higher consumer prices are adding to monetary policy pressures after the central bank delivered its biggest interest rate increase in over four years. [1] A good environment of price stability creates saving mobilisation and sustained economic growth. [4]",
+    "Persistent inflation above the mandated comfort zone complicates the central bank's task of balancing growth objectives with price stability. One risk is that prolonged high inflation may destabilize inflation expectations and force aggressive tightening.",
+    "Higher consumer prices are adding to monetary policy pressures after the central bank delivered its biggest interest rate increase in over four years. [1] A good environment of price stability creates saving mobilisation and sustained economic growth. [4]"
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "Economy",
+    "Critical analysis",
+    ""
+   ],
+   "lb": [
+    "as reported, not checked",
+    "Wikipedia",
+    "Wikipedia, as reported, not checked",
+    "AI analysis, partly sourced",
+    ""
+   ],
+   "facts": [],
+   "mains": {
+    "q": "Discuss the statutory framework of inflation targeting in India and examine the challenges posed by rising inflation to monetary policy management.",
+    "points": [
+     "The RBI Act was amended in 2016 to establish a statutory Monetary Policy Committee framework. [3]",
+     "The mandated consumer price inflation target is 4%, with a tolerance band of 2–6%. [2]",
+     "India's inflation rose to 6.17% in November, staying above the RBI comfort zone. [1]",
+     "Higher consumer prices add to monetary policy pressures following significant interest rate hikes. [1]",
+     "Price stability creates saving mobilisation and sustained economic growth. [4]"
+    ]
+   },
+   "mcq": {
+    "q": "Consider the following statements regarding India's inflation targeting framework: 1. The inflation target of 4% with a band of 2-6% has been in place since 2016. 2. The Monetary Policy Committee consists of six members, all appointed exclusively by the Central Government. Which of the statements given above is/are correct?",
+    "o": [
+     "1 only",
+     "2 only",
+     "Both 1 and 2",
+     "Neither 1 nor 2"
+    ],
+    "a": 0,
+    "why": "Statement 1 is correct because the RBI has had a legally mandated consumer price inflation target of 4% with a 2-6% band since 2016. [2] Statement 2 is incorrect because three members are from the RBI and three are appointed by the Central Government. [3]"
+   },
+   "past": [
+    {
+     "y": 2024,
+     "p": "gs3",
+     "no": "2",
+     "m": 10,
+     "g": "Persistent food inflation and the RBI's reach",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-1-1.pdf"
+    },
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "1",
+     "m": 10,
+     "g": "Digital rupee: how it works and progress so far",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "India’s inflation rises to 6.17% in November, stays above RBI’s comfort zone",
+     "url": "https://www.thehindubusinessline.com/economy/indias-inflation-rises-to-617-in-november-stays-above-rbis-comfort-zone/article71875197.ece",
+     "note": "BusinessLine, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Indian rupee",
+     "url": "https://en.wikipedia.org/wiki/Indian_rupee",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "Monetary policy of India",
+     "url": "https://en.wikipedia.org/wiki/Monetary_policy_of_India",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Inflation in India",
+     "url": "https://en.wikipedia.org/wiki/Inflation_in_India",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs2",
+   "topic": "Federalism",
+   "pt": "pre-1-6",
+   "head": "Centre Constitutes Delimitation Commission Under Retired Judge",
+   "deck": "The Centre has formed a Delimitation Commission headed by former Supreme Court judge Satish Chandra Sharma to redraw electoral boundaries. [1][2]",
+   "body": [
+    "The Centre has constituted a Delimitation Commission and appointed former Supreme Court judge Satish Chandra Sharma as its chairperson. [1][2] Five Lok Sabha members and five MLAs from each State will be nominated as associate members to assist the Commission without voting rights or decision-signing authority. [1] The Commission was formed on 30 December 2026. [2][3]",
+    "The most recent delimitation commission was set up on 12 July 2002 after the 2001 census with retired Supreme Court judge Justice Kuldip Singh as chairperson. [2] Its recommendations were approved by President Pratibha Patil on 19 February 2008 after the Cabinet Committee on Political Affairs decided to implement the order. [2] The present delimitation of constituencies is based on the 2001 census under the Delimitation Act, 2002. [2]",
+    "Article 82 of the Constitution governs the reallocation of seats in the Lok Sabha and the division of each State into territorial constituencies after every census. [4][5] Article 170 similarly provides for the composition and delimitation of state legislative assemblies. [5] The Constitution specifies that the ratio between a State's allocated seats and its population should be the same across States, while the 1971 census figures are used for seat allocation until the first census after 2026 is published. [4]",
+    "Delimitation commissions are independent bodies constituted under dedicated parliamentary legislation to redraw boundaries of legislative assembly and Lok Sabha constituencies. [2][5] They consider population figures alongside geographical features, existing administrative boundaries, and public convenience. [5] The orders of the Delimitation Commission cannot be challenged in any court of law and are laid before the Lok Sabha and respective State Legislative Assemblies without permitting modifications. [2]",
+    "The upcoming delimitation process raises vital questions regarding federal representation and population growth disparities across Indian states. This suggests that striking a balance between demographic weight and federal equity will remain a formidable challenge for lawmakers. One risk is that states which successfully controlled population growth may feel politically marginalized by a potential shift in seat shares."
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "Constitution and law",
+    "Governance",
+    "Critical analysis"
+   ],
+   "lb": [
+    "Wikipedia, as reported, not checked",
+    "Wikipedia",
+    "Constitution's text, Wikipedia",
+    "Wikipedia",
+    "AI analysis"
+   ],
+   "facts": [
+    "Former Supreme Court judge Satish Chandra Sharma was appointed chairperson of the Delimitation Commission formed on 30 December 2026. [2][3]",
+    "Article 82 of the Constitution governs the readjustment of Lok Sabha seats and territorial constituencies after each census. [4][5]",
+    "Seat allocations for States in the Lok Sabha have used 1971 census figures under constitutional provisions until the first census after 2026. [4]",
+    "The previous delimitation commission was set up on 12 July 2002 with Justice Kuldip Singh as its chairperson. [2]",
+    "Orders of the Delimitation Commission cannot be challenged in any court of law according to its statutory framework. [2]"
+   ],
+   "mains": {
+    "q": "Examine the constitutional framework of delimitation in India and discuss its implications for federal equilibrium and inter-state representation.",
+    "points": [
+     "Article 82 and Article 170 of the Constitution mandate readjustment of representation and constituency boundaries following a census. [5]",
+     "Seat allocation ratios are tied to population figures subject to constitutional freezes such as the use of the 1971 census. [4]",
+     "Delimitation commissions operate as independent statutory bodies whose final orders cannot be questioned in any court of law. [2][5]",
+     "Associate members from Parliament and state legislatures assist the commission without having voting rights or the power to sign decisions. [1]"
+    ]
+   },
+   "mcq": {
+    "q": "Which of the following provisions governs the readjustment of Lok Sabha seat allocations after each census according to the Constitution?",
+    "o": [
+     "Article 80",
+     "Article 82",
+     "Article 356",
+     "Article 370"
+    ],
+    "a": 1,
+    "why": "Article 82 of the Constitution mandates the readjustment of Lok Sabha seat allocations and territorial constituencies upon the completion of each census. [4][5]"
+   },
+   "past": [
+    {
+     "y": 2025,
+     "p": "gs2",
+     "no": "14",
+     "m": 15,
+     "g": "Centre-State finance from planning to recent reforms",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-1-1.pdf"
+    },
+    {
+     "y": 2024,
+     "p": "gs2",
+     "no": "13",
+     "m": 15,
+     "g": "Recent changes in Centre-State relations; building trust",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-3-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Centre constitutes Delimitation Commission, appoints former SC judge Satish Chandra Sharma as chairperson",
+     "url": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
+     "note": "The Hindu",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Delimitation Commission of India",
+     "url": "https://en.wikipedia.org/wiki/Delimitation_Commission_of_India",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "One Hundred and Seventh Amendment of The Constitution of India",
+     "url": "https://en.wikipedia.org/wiki/One_Hundred_and_Seventh_Amendment_of_The_Constitution_of_India",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Article 82, Constitution of India",
+     "url": "https://en.wikisource.org/wiki/Constitution_of_India_(2020)%2FPart_V",
+     "note": "text as printed in 2020; check later amendments",
+     "kind": "Constitution"
+    },
+    {
+     "n": 5,
+     "title": "Delimitation in India",
+     "url": "https://en.wikipedia.org/wiki/Delimitation_in_India",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Trade and industry",
+   "pt": "pre-2-4",
+   "head": "US to Impose 15% Tariff on Refined Copper Imports",
+   "deck": "The United States has announced a new 15% tariff on refined copper imports effective January 1, 2027, to protect domestic production. [1]",
+   "body": [
+    "It was reported that the US will impose a 15% tariff on refined copper imports from January 1, 2027. [1]",
+    "US President Donald Trump has instituted this tariff, which is scheduled to increase to 30% a year later. [1]",
+    "The measure is intended to bolster domestic copper production and address national security concerns regarding import dependence. [1]",
+    "Tariffs serve as an import tax imposed by a national government or customs territory to regulate foreign trade and safeguard domestic industry. [2]",
+    "This approach reflects the historical use of protective tariffs as key instruments of protectionism alongside import quotas and non-tariff barriers. [2]",
+    "Tariffs were also utilized during the first presidency of Donald Trump through protectionist trade initiatives against other nations, notably China. [2]",
+    "In January 2018, tariffs of 30% to 50% were placed on solar panels and washing machines, followed in March 2018 by 25% tariffs on steel and 10% on aluminum. [2]",
+    "Historically, protective trade measures have created tension between the ideological allure of free trade and the political reality of protectionism. [3]",
+    "Import duties act as a source of revenue and a form of policy regulation that burdens foreign goods to support local enterprises. [2]",
+    "Historically, tariffs were also used by governments as a source of fiscal revenue alongside the desire to shelter domestic industry from foreign competition. [3]",
+    "Past implementations of heavy tariffs, such as the Smoot-Hawley Tariff Act, faced criticism for provoking international retaliation and reducing global trade rather than achieving net job creation. [4]",
+    "One risk is that predictable trade tensions could reemerge and disrupt global supply chains. Another concern is that escalating duties might ultimately fail to secure long-term industrial recovery. This suggests that unilateral protective measures often carry broad macroeconomic externalities.",
+    "Multilateral dispute settlement systems like the WTO provide frameworks for resolving international trade friction through adjudication and amicable solutions. [5]",
+    "Policymakers could benefit from balancing domestic security goals with reciprocal trade agreements to mitigate trade wars. Future strategies might require closer alignment with international trade law to prevent severe economic retaliation. This implies that sustainable industrial growth relies as much on cooperative diplomacy as on import restrictions."
+   ],
+   "sh": [
+    "What happened",
+    "",
+    "Why it happened",
+    "",
+    "",
+    "Background",
+    "",
+    "",
+    "Economy",
+    "",
+    "Critical analysis",
+    "",
+    "Way forward",
+    ""
+   ],
+   "lb": [
+    "as reported, not checked",
+    "",
+    "Wikipedia, as reported, not checked",
+    "",
+    "",
+    "research, Wikipedia",
+    "",
+    "",
+    "research, Wikipedia",
+    "",
+    "AI analysis, partly sourced",
+    "",
+    "AI analysis, partly sourced",
+    ""
+   ],
+   "facts": [
+    "US President Donald Trump imposed a 15% tariff on refined copper imports starting January 1, 2027. [1]",
+    "The tariff on refined copper imports is set to increase to 30% a year after January 1, 2027. [1]",
+    "A tariff is an import tax imposed by a national government or customs territory that is paid by the importer. [2]",
+    "In March 2018, tariffs of 25% on steel and 10% on aluminum were imposed by the US administration. [2]",
+    "The WTO dispute settlement body has been operational since 1995. [5]"
+   ],
+   "mains": {
+    "q": "Examine the motivations and potential economic implications of modern protectionist trade policies and tariffs.",
+    "points": [
+     "Tariffs are deployed to boost domestic production and address national security concerns over import dependence. [1]",
+     "Protectionist measures burden foreign products to regulate foreign trade and safeguard domestic industries. [2]",
+     "Historical precedents show that aggressive tariffs can provoke international retaliation and reduce global trade. [4]",
+     "Past US administrations have utilized targeted tariffs on goods like steel, aluminum, solar panels, and washing machines. [2]"
+    ]
+   },
+   "mcq": {
+    "q": "When is the 15% tariff on refined copper imports announced by the US scheduled to take effect?",
+    "o": [
+     "January 1, 2025",
+     "January 1, 2026",
+     "January 1, 2027",
+     "January 1, 2028"
+    ],
+    "a": 2,
+    "why": "The US has imposed a 15% tariff on refined copper imports starting from January 1, 2027. [1]"
+   },
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "12",
+     "m": 15,
+     "g": "Start-ups: jobs, innovation and hurdles",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    },
+    {
+     "y": 2025,
+     "p": "gs3",
+     "no": "12",
+     "m": 15,
+     "g": "Production-linked incentives: reason and results",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-9.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "US to impose 15% tariff on imports of refined copper from January 1, 2027",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-to-impose-15-tariff-on-imports-of-refined-copper-from-january-1-2027/articleshow/137186571.cms",
+     "note": "The Economic Times, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Tariff",
+     "url": "https://en.wikipedia.org/wiki/Tariff",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "On the Ocean of Protectionism : The Structure of Swedish Tariffs and Trade 1780–1830",
+     "url": "https://openalex.org/W2155334044",
+     "note": "Uppsala University Publications (Uppsala University), 2015, cited 15 times",
+     "kind": "Research paper"
+    },
+    {
+     "n": 4,
+     "title": "History of tariffs in the United States",
+     "url": "https://en.wikipedia.org/wiki/History_of_tariffs_in_the_United_States",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 5,
+     "title": "International trade law",
+     "url": "https://en.wikipedia.org/wiki/International_trade_law",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs2",
+   "topic": "India and its neighbourhood",
+   "pt": "pre-6-1",
+   "head": "US report highlights China-India tensions over Pakistan and dam",
+   "deck": "Understanding geopolitical strains is vital for aspirants tracking regional security and transboundary water issues. [1][2]",
+   "body": [
+    "A United States report stated that China's support for Pakistan and the Yarlung Tsangpo dam project undermine efforts to improve ties with India. [1] China approved the construction of the Medog Hydropower Station in December 2024, with construction officially commencing on 19 July 2025. [3]",
+    "In July 2025, high-level discussions occurred between China's Wang Yi and Indian External Affairs Minister S. Jaishankar to address trade and commodity issues. [2]",
+    "China's engagement with India's neighbors and its growing military cooperation with Pakistan further strain India's geopolitical landscape. [2] Meanwhile, China has reportedly agreed to address India's concerns over export curbs on key commodities following diplomatic talks. [2]",
+    "The Medog Hydropower Station is intended to be the world's largest hydropower dam, costing about 1 trillion yuan or $127 billion. [3] India and Bangladesh expressed concerns over operational impacts after 2030, citing risks to water security, environmental stability, and regional livelihoods. [2][3] Arunachal Pradesh Chief Minister Pema Khandu described the dam as an existential threat to indigenous communities such as the Adi tribe. [2]",
+    "The simultaneous occurrence of diplomatic engagement and aggressive infrastructure development reflects a deeply contradictory bilateral framework. This suggests that tactical economic accommodations cannot easily override structural security divergences. One risk is that transboundary water control could become a permanent instrument of regional coercion."
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "International relations",
+    "Environment",
+    "Critical analysis"
+   ],
+   "lb": [
+    "Wikipedia, as reported, not checked",
+    "Wikipedia",
+    "Wikipedia",
+    "Wikipedia",
+    "AI analysis"
+   ],
+   "facts": [
+    "The Medog Hydropower Station construction officially commenced on 19 July 2025. [3]",
+    "The Medog dam project is estimated to cost about 1 trillion yuan or $127 billion. [3]",
+    "The Yarlung Tsangpo is the longest river of Tibet and the fifth longest in China. [3]",
+    "High-level discussions between Wang Yi and S. Jaishankar took place in July 2025. [2]",
+    "Arunachal Pradesh Chief Minister Pema Khandu termed the dam an existential threat to the Adi tribe. [2]"
+   ],
+   "mains": {
+    "q": "Examine the implications of China's hydro-political projects on the Brahmaputra River for India-China bilateral relations and regional water security.",
+    "points": [
+     "The construction of the massive Medog Hydropower Station raises severe water security concerns for downstream regions in India and Bangladesh. [2][3]",
+     "Indian officials warn that the project could allow China to divert or control river flows affecting the Siang and Brahmaputra rivers. [2]",
+     "Geopolitical strains are compounded by China's military cooperation with Pakistan and broader great power ambitions. [1][2]",
+     "Bilateral ties maintain a complex balance between diplomatic engagement on trade and persistent strategic rivalry. [2]"
+    ]
+   },
+   "mcq": null,
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs2",
+     "no": "20",
+     "m": 15,
+     "g": "China's Belt and Road in South Asia: meaning for India",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-II-1.pdf"
+    },
+    {
+     "y": 2021,
+     "p": "gs2",
+     "no": "10",
+     "m": 10,
+     "g": "China as America's rival",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-8-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report",
+     "url": "https://www.thehindu.com/news/international/chinas-support-to-pakistan-yarlung-tsangpo-dam-undercut-efforts-to-improve-ties-with-india-us-report/article71872406.ece",
+     "note": "The Hindu, World",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "China–India relations",
+     "url": "https://en.wikipedia.org/wiki/China%E2%80%93India_relations",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "Yarlung Tsangpo",
+     "url": "https://en.wikipedia.org/wiki/Yarlung_Tsangpo",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs2",
+   "topic": "Judiciary",
+   "pt": "pre-1-5",
+   "head": "Allahabad High Court Directs UP to Comply with Medical College Reservation Verdict",
+   "deck": "It was reported that the Allahabad High Court ruled that a plan to file an SLP is no excuse for non-compliance with the verdict against excessive reservation. [1]",
+   "body": [
+    "It was reported that the Allahabad High Court instructed Uttar Pradesh to comply with its verdict against over ninety-one percent reservation in four government medical colleges. [1] The High Court stated that its directions must be followed unless stayed or modified by the Supreme Court. [1]",
+    "The case concerns directions issued against excessive reservation in four government medical colleges within the state. [1] Plans by the state to file a Special Leave Petition were held to be no excuse for failing to follow the judgment. [1]",
+    "Article fifteen of the Constitution of India prohibits discrimination on grounds of religion, race, caste, sex, or place of birth. [2] Clause four and five of Article fifteen enable the State to make special provisions for the advancement of socially and educationally backward classes, Scheduled Castes, and Scheduled Tribes regarding educational admissions. [2] Article sixteen provides for equality of opportunity in matters of public employment and permits reservations for inadequately represented backward classes. [2] A Special Leave Petition under Article one hundred thirty-six provides an aggrieved party discretionary permission to appeal against any judgment or order of a High Court. [3][4]",
+    "Special Leave Petitions can be filed against any judgment or order of a High Court within ninety days, or within sixty days if the High Court refuses a certificate of fitness for appeal. [3] This special leave to appeal does not grant an automatic right but requires the raising of a legal question of significant importance or public implication. [5]",
+    "The interim period between a High Court judgment and potential Supreme Court relief often creates administrative friction regarding compliance. This tension highlights the judiciary's insistence on immediate adherence to binding orders over speculative legal remedies. One risk is that protracted litigation could disrupt admissions if lower court directives remain unimplemented.",
+    "State authorities must balance their statutory right of appeal with their immediate constitutional obligation to execute judicial mandates. Adhering strictly to established timelines for higher appeals can prevent avoidable confrontations with the High Court. This suggests that systematic institutional compliance remains vital for upholding the rule of law in reservation matters."
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "Constitution and law",
+    "Challenges",
+    "Critical analysis",
+    "Way forward"
+   ],
+   "lb": [
+    "as reported, not checked",
+    "as reported, not checked",
+    "Constitution's text, Wikipedia",
+    "Wikipedia",
+    "AI analysis",
+    "AI analysis"
+   ],
+   "facts": [
+    "Article 15 of the Constitution of India prohibits discrimination on grounds of religion, race, caste, sex, or place of birth. [2]",
+    "Clause 4 of Article 16 allows the State to provide for the reservation of appointments in favour of backward classes. [2]",
+    "An aggrieved party may file a Special Leave Petition against a High Court judgment within 90 days. [3]",
+    "An SLP can be filed within 60 days against a High Court order refusing to grant a certificate of fitness for appeal. [3]"
+   ],
+   "mains": {
+    "q": "Examine the scope of Special Leave Petitions under Article 136 of the Constitution and discuss the judicial obligations of state authorities pending appeal.",
+    "points": [
+     "An SLP is a residual power meant to address substantial questions of law or gross injustice, not an automatic right of appeal. [3][5]",
+     "High Court directions remain legally binding and must be complied with unless explicitly stayed or modified by the Supreme Court. [1]",
+     "Proposing to file an SLP does not constitute a valid legal excuse for delaying compliance with existing judicial verdicts. [1]"
+    ]
+   },
+   "mcq": {
+    "q": "Which of the following provisions under the Constitution relates to equality of opportunity in matters of public employment?",
+    "o": [
+     "Article 14",
+     "Article 15",
+     "Article 16",
+     "Article 21"
+    ],
+    "a": 2,
+    "why": "Article 16 of the Constitution of India provides for equality of opportunity in matters of public employment. [2]"
+   },
+   "past": [
+    {
+     "y": 2025,
+     "p": "gs2",
+     "no": "13",
+     "m": 15,
+     "g": "Collegium, compared with American judicial appointments",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-1-1.pdf"
+    },
+    {
+     "y": 2022,
+     "p": "gs2",
+     "no": "1",
+     "m": 10,
+     "g": "How the Supreme Court made environment a constitutional matter",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-ii-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "UP Must Comply With Verdict Against Over 91% Reservation In 4 Medical Colleges; Plan To File SLP No Excuse: Allahabad High Court",
+     "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-up-comply-verdict-over-91-percent-reservation-medical-colleges-564384",
+     "note": "LiveLaw",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Article 15, Constitution of India",
+     "url": "https://en.wikisource.org/wiki/Constitution_of_India_(2020)%2FPart_III",
+     "note": "text as printed in 2020; check later amendments",
+     "kind": "Constitution"
+    },
+    {
+     "n": 3,
+     "title": "Special Leave Petitions in India",
+     "url": "https://en.wikipedia.org/wiki/Special_Leave_Petitions_in_India",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Capital punishment in India",
+     "url": "https://en.wikipedia.org/wiki/Capital_punishment_in_India",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 5,
+     "title": "Devu G. Nair v. State of Kerala",
+     "url": "https://en.wikipedia.org/wiki/Devu_G._Nair_v._State_of_Kerala",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs2",
+   "topic": "Parliament and legislatures",
+   "pt": "pre-1-3",
+   "head": "Winter Session and Parliamentary Deliberation",
+   "deck": "An editorial highlights concerns over pushing important Bills through Parliament without sufficient deliberation. [1]",
+   "body": [
+    "The Hindu published an editorial titled Chill and fog: On the winter session of Parliament, which reported that important Bills should not be pushed through without deliberation. [1]",
+    "The calendar of events for the legislature in India is not fixed, though Parliament usually convenes three times a year. [2] These include the budget session at the beginning of the calendar year, the monsoon session during the mid-year, and the winter session held between November and December at the end of the year. [2][3] The winter session serves as the final parliamentary session of the calendar year, allowing Members of Parliament to review government policies and initiatives. [3]",
+    "Parliamentary committees are formed to deliberate specific matters at length and are divided into standing committees and ad hoc committees. [3] Standing committees are permanent bodies with continuing work, whereas ad hoc committees are appointed for specific purposes and cease to exist after submitting their reports. [3]"
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    ""
+   ],
+   "lb": [
+    "as reported, not checked",
+    "Wikipedia",
+    ""
+   ],
+   "facts": [],
+   "mains": {
+    "q": "Discuss the significance of regular parliamentary sessions and rigorous committee scrutiny in maintaining legislative accountability in India.",
+    "points": [
+     "Parliamentary sessions ensure a comprehensive review of government policies and initiatives. [3]",
+     "Members of Parliament examine government performance through questions, motions, and debates. [3]",
+     "Parliamentary committees deliberate specific matters at length through standing and ad hoc formations. [3]"
+    ]
+   },
+   "mcq": {
+    "q": "According to the provided text, what is the maximum permissible gap between two consecutive sessions of Parliament?",
+    "o": [
+     "Three months",
+     "Four months",
+     "Six months",
+     "One year"
+    ],
+    "a": 2,
+    "why": "Article 85 specifies that six months shall not intervene between the last sitting in one session and the first sitting of the next. [3][4]"
+   },
+   "past": [
+    {
+     "y": 2023,
+     "p": "gs2",
+     "no": "16",
+     "m": 15,
+     "g": "Parliamentary committees, and the financial ones",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-5-1.pdf"
+    },
+    {
+     "y": 2021,
+     "p": "gs2",
+     "no": "14",
+     "m": 15,
+     "g": "Legislative Councils: provisions and record",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-8-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Chill and fog: On the winter session of Parliament",
+     "url": "https://www.thehindu.com/opinion/editorial/chill-and-fog-on-the-winter-session-of-parliament/article71873171.ece",
+     "note": "The Hindu, Editorial",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Special session of the Parliament of India",
+     "url": "https://en.wikipedia.org/wiki/Special_session_of_the_Parliament_of_India",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "Parliament of India",
+     "url": "https://en.wikipedia.org/wiki/Parliament_of_India",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Article 85, Constitution of India",
+     "url": "https://en.wikisource.org/wiki/Constitution_of_India_(2020)%2FPart_V",
+     "note": "text as printed in 2020; check later amendments",
+     "kind": "Constitution"
+    }
+   ]
+  }
+ ],
+ "also": [
+  {
+   "t": "Three trade deals: What they mean on India's factory floors",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/three-trade-deals-what-they-mean-on-indias-factory-floors/freeform/137162978/",
+   "s": "The Economic Times",
+   "k": "Trade and industry"
+  },
+  {
+   "t": "Chhattisgarh’s tilapia exports to US may get a boost from trade deal",
+   "u": "https://www.thehindubusinessline.com/economy/agri-business/chhattisgarhs-tilapia-exports-to-us-may-get-a-boost-from-trade-deal/article71872239.ece",
+   "s": "BusinessLine",
+   "k": "Trade and industry"
+  },
+  {
+   "t": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
+   "u": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
+   "s": "The Hindu",
+   "k": "Trade and industry"
+  },
+  {
+   "t": "India tests homegrown AI for translation of Parliament proceedings",
+   "u": "https://economictimes.indiatimes.com/news/economy/policy/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/articleshow/137165988.cms",
+   "s": "The Economic Times",
+   "k": "Parliament and legislatures"
+  },
+  {
+   "t": "Caught in drought: On Tamil Nadu’s declaration of Statewide drought",
+   "u": "https://www.thehindu.com/opinion/editorial/caught-in-drought-on-tamil-nadus-declaration-of-statewide-drought/article71873190.ece",
+   "s": "The Hindu",
+   "k": "Agriculture and food"
+  },
+  {
+   "t": "China to proceed with Brahmaputra mega dam despite new concerns",
+   "u": "https://www.thehindu.com/news/international/china-to-proceed-with-brahmaputra-mega-dam-despite-new-concerns/article71432282.ece",
+   "s": "The Hindu",
+   "k": "India and its neighbourhood"
+  },
+  {
+   "t": "Is Kashmir under the throes of new factors governing the shift in climate patterns?",
+   "u": "https://www.thehindu.com/sci-tech/energy-and-environment/is-kashmir-under-the-throes-of-new-factors-governing-the-shift-in-climate-patterns/article71872347.ece",
+   "s": "The Hindu",
+   "k": "Environment and climate"
+  },
+  {
+   "t": "EAM Jaishankar reviews India's 2026 diplomatic achievements, calls it \"Year of Europe\" citing India-EU FTA",
+   "u": "https://www.thehindubusinessline.com/economy/eam-jaishankar-reviews-indias-2026-diplomatic-achievements-calls-it-year-of-europe-citing-india-eu-fta/article71875076.ece",
+   "s": "BusinessLine",
+   "k": "Trade and industry"
+  },
+  {
+   "t": "China’s push to bring robots into everyday life",
+   "u": "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece",
+   "s": "The Hindu",
+   "k": "India and its neighbourhood"
+  },
+  {
+   "t": "₹9,000 crore Rythu Bharosa assistance for 71 lakh Telangana farmers on February 8: CM Revanth",
+   "u": "https://www.thehindu.com/news/national/telangana/9000-crore-rythu-bharosa-assistance-for-71-lakh-telangana-farmers-on-february-8-cm-revanth/article71872692.ece",
+   "s": "The Hindu",
+   "k": "Agriculture and food"
+  },
+  {
+   "t": "100 Important Supreme Court Judgments Of 2026 | Part 1",
+   "u": "https://www.livelaw.in/videos/supreme-court-uapa-umar-khalid-law-legal-news-clat-judiciary-upsc-news-india-564419",
+   "s": "LiveLaw",
+   "k": "Judiciary"
+  },
+  {
+   "t": "Despite El Nino impacting crops, no shortage of foodgrains: Shivraj Singh Chouhan",
+   "u": "https://www.thehindubusinessline.com/economy/agri-business/despite-el-nino-impacting-crops-no-shortage-of-foodgrains-shivraj-singh-chouhan/article71872618.ece",
+   "s": "BusinessLine",
+   "k": "Agriculture and food"
+  },
+  {
+   "t": "Kerala High Court Dismisses PIL Against Lakshadweep Police Order Regulating Public Assemblies, Says Petitioner Lacks Locus",
+   "u": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-pil-lakshadweep-police-order-petitioner-lacks-locus-standii-564413",
+   "s": "LiveLaw",
+   "k": "Judiciary"
+  },
+  {
+   "t": "Year End Review 2026: Ministry of Panchayati Raj",
+   "u": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357356",
+   "s": "PIB",
+   "k": "Local government"
+  }
+ ],
+ "figures": [
+  {
+   "name": "GDP growth",
+   "show": "7.8%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IN"
+  },
+  {
+   "name": "GDP per person",
+   "show": "US$ 2,670",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=IN"
+  },
+  {
+   "name": "Consumer price inflation",
+   "show": "2.4%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IN"
+  },
+  {
+   "name": "Agriculture, share of GDP",
+   "show": "16.5%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS?locations=IN"
+  },
+  {
+   "name": "Manufacturing, share of GDP",
+   "show": "13.5%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=IN"
+  },
+  {
+   "name": "Services, share of GDP",
+   "show": "49.1%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?locations=IN"
+  },
+  {
+   "name": "Jobs in agriculture, share of all jobs",
+   "show": "41.6%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS?locations=IN"
+  },
+  {
+   "name": "Unemployment, ILO model",
+   "show": "4.2%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=IN"
+  }
+ ],
+ "check": {
+  "all": 174,
+  "cut": 10
+ },
+ "no": 2
+}
