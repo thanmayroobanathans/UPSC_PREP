@@ -15,6 +15,13 @@ test('a short bridge stands only before a sourced sentence and without new names
   const f = async b => (await W.hold(art({ body: [b] }), S)).body[0] || '', ok = 'The panel backed a fund for rural roads. [1]';
   assert.equal(await f('The money is the main point. ' + ok), 'The money is the main point. ' + ok); assert.equal(await f('Narmada is the main point. ' + ok), ok); assert.equal(await f(ok + ' The money is the main point.'), ok); assert.equal(await f('There were 3 reasons. ' + ok), ok);
 });
+test('sections print in order, with their own reasoning only where allowed', async () => {
+  const parts = [{ s: 'Critical analysis', p: ['The panel backed a fund for rural roads. [1] This suggests that money, more than law, is the obstacle. One risk is that Narmada is forgotten.'] }, { s: 'Gossip', p: ['x'] }, { s: 'what happened', p: ['The panel met on 4 March. [1] This suggests that nobody was ready.'] }, { s: 'Constitution and law', p: 'The Commission is set up under Article 280. [2]' }];
+  const a = W.shape({ head: 'H', deck: 'A fund is planned. [1]', parts, facts: [], mains: null, mcq: null }); assert.deepEqual(a.sh, ['What happened', 'Constitution and law', 'Critical analysis']);
+  const h = await W.hold(a, S); assert.equal(h.body[0], 'The panel met on 4 March. [1]'); assert.match(h.body[2], /This suggests that money/); assert.doesNotMatch(h.body[2], /Narmada/); assert.deepEqual(h.own, [false, false, true]);
+  const f = E.finish({ paper: 'gs2', topic: 'Federalism' }, h, S); assert.deepEqual(f.lb, ['as reported, not checked', 'Wikipedia', 'AI analysis, partly sourced']); assert.match(tex({ date: '2026-12-31', no: 2, by: 'x', stories: [f], also: [], figures: [], check: null }), /\\sect\{Constitution and law\}\{Wikipedia\}/);
+});
+test('a page of PIB that cannot be read earns its headline nothing extra', () => { const mk = (title, source, score, topic) => ({ title, topic, paper: 'gs2', score, source, also: [], url: 'https://m/' + title }), l = [mk('Release', 'PIB', 5, 'Judiciary'), mk('Report', 'Mint', 7, 'Federalism')]; assert.equal(E.choose(l)[0].title, 'Release'); assert.equal(E.choose(l, 8, false)[0].title, 'Report') });
 test('a sentence the second check rejects goes too', async () => { const h = await W.hold(art(), S, async () => ({ bad: [1] })); assert.equal(h.body.length, 0) });
 test('sources are renumbered in the order the article uses them', () => {
   const a = E.finish({ paper: 'gs2', topic: 'Federalism' }, art({ deck: 'The Commission is set up under Article 280. [2]' }), S); assert.match(a.deck, /\[1\]$/); assert.equal(a.src[0].title, 'Finance Commission'); assert.match(a.body[0], /\[2\]$/); assert.equal(a.pt, 'pre-1-6');
@@ -48,7 +55,7 @@ test('every filed issue is complete and says what it is', () => {
 });
 test('a Gemini that keeps failing is given up on, and the run ends in time', async () => {
   const real = global.fetch, seen = []; global.fetch = async u => { seen.push(u); return new Response(JSON.stringify({ error: { status: 'UNAVAILABLE' } }), { status: 503 }) };
-  try { const ask = W.gemini('k', { pause: 0, log() { } }); await assert.rejects(ask('x'), e => !e.dead); await assert.rejects(ask('x'), e => e.dead); await assert.rejects(ask('x'), e => e.dead); assert.equal(seen.length, W.MODELS.length * 2);
+  try { const ask = W.gemini('k', { pause: 0, log() { } }); for (let i = 0; i < 4; i++) await assert.rejects(ask('x'), e => !e.dead); await assert.rejects(ask('x'), e => e.dead); await assert.rejects(ask('x'), e => e.dead); assert.equal(seen.length, (W.MODELS.length - 1) * 2 + 5); // the last one standing gets five tries
     await assert.rejects(W.gemini('k', { pause: 0, minutes: 0, log() { } })('x'), e => e.dead);
     global.fetch = async () => new Response(JSON.stringify({ error: { status: 'X' } }), { status: 403 }); await assert.rejects(W.gemini('secret-key', { pause: 0, log() { } })('x'), e => e.key && !/secret/.test(e.message)) } finally { global.fetch = real }
 });

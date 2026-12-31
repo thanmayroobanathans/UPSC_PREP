@@ -14,10 +14,10 @@ const preId = c => `pre-${'abcdefg'.indexOf(c[0])}-${parseInt(c[1], 36)}`, UA = 
 
 /* ---------- which stories ---------- */
 const DULL = /monetary penalty|auction|money market operations|weekly statistical|premature redemption|reference rate|sectoral deployment|(grants?|granted|denies|denied|gets|refuses) .{0,12}bail|result of|top \d+ .*judgments|photos?\b|\blive\b|year that was|biggest news|disasters that shook|deadly disasters/i;
-const official = s => s.source === 'PIB' ? 3 : s.source === 'RBI' || s.source === 'UN News' ? 2 : 0;
-function choose(l, n = 8) {
+const official = (s, pib = true) => s.source === 'PIB' ? pib ? 3 : 0 : s.source === 'RBI' || s.source === 'UN News' ? 2 : 0;
+function choose(l, n = 8, pib = true) { // pib: whether its pages can be read today. If not, its headline is worth no more than any other.
   const seen = {}, paper = {}, out = [];
-  for (const s of l.filter(s => !DULL.test(s.title)).map(s => ({ ...s, rank: s.score + official(s) * 1.5 + s.also.length * 3 + (s.full?.length > 900 ? 6 : 0) + (s.about?.length > 120 ? 2 : 0) })).sort((a, b) => b.rank - a.rank)) {
+  for (const s of l.filter(s => !DULL.test(s.title)).map(s => ({ ...s, rank: s.score + official(s, pib) * 1.5 + s.also.length * 3 + (s.full?.length > 900 ? 6 : 0) + (s.about?.length > 120 ? 2 : 0) })).sort((a, b) => b.rank - a.rank)) {
     if (out.length >= n) break; if ((seen[s.topic] || 0) >= 2 || (paper[s.paper] || 0) >= Math.ceil(n * .6)) continue; seen[s.topic] = (seen[s.topic] || 0) + 1; paper[s.paper] = (paper[s.paper] || 0) + 1; out.push(s);
   }
   return out;
@@ -43,11 +43,14 @@ async function passagesFor(s, all, plan) {
 // Two real Mains questions on the topic, those that share words with the article first, then the newest.
 const VAGUE = new Set(['new', 'recent', 'system', 'india', 'indian', 'daily', 'life', 'change', 'changes', 'force', 'national', 'state', 'states', 'question', 'role', 'long', 'longer', 'article', 'asia', 'use', 'used', 'less', 'help', 'power', 'years']);
 const pastFor = (topic, text = '') => { const [, c, near = ''] = TOPICS[topic] || []; if (!c) return null; const [p, k] = c.split('-'), codes = [k, ...near.split(' ').filter(Boolean)], has = new Set(Library.toks(text).filter(w => !VAGUE.has(w))), l = []; for (const y of Object.keys(MAINSQ).sort((a, b) => b - a)) MAINSQ[y][p].forEach((s, i) => { if (codes.includes(s.slice(0, 2))) l.push({ hit: new Set(Library.toks(s.slice(3)).filter(w => has.has(w))).size + (s.startsWith(k + ' ') ? 1.5 : 0), y: +y, p, no: String(i + 1), m: p === 'gs4' ? i < 13 ? 10 : 20 : i < 10 ? 10 : 15, g: s.slice(3), url: /^https:/.test(MAINS[y][p][0]) ? MAINS[y][p][0] : UPSC_AT + MAINS[y][p][0] }) }); return p === 'gs4' ? null : l.filter(x => x.hit).sort((a, b) => b.hit - a.hit || b.y - a.y).slice(0, 2).map(({ hit, ...x }) => x) };
+// Where a section comes from, printed beside its heading. A report is a report, not a checked fact.
+const KIND = { 'Official release': 'official release', Constitution: "Constitution's text", Figure: 'World Bank data', 'Research paper': 'research', Wikipedia: 'Wikipedia', Report: 'as reported, not checked', Headline: 'as reported, not checked' };
+const labels = (a, by) => a.sh.map((h, i) => { if (!h) return ''; const l = new Set(); let own = false; for (let k = i; k < a.body.length && (k === i || !a.sh[k]); k++) { own ||= a.own?.[k]; for (const n of a.body[k].match(/\[\d+\]/g) || []) { const x = by.get(+n.slice(1, -1)); if (x) l.add(KIND[x.kind] || x.kind) } } const s = [...l].sort((x, y) => Object.values(KIND).indexOf(x) - Object.values(KIND).indexOf(y)).join(', '); return own ? 'AI analysis' + (s ? ', partly sourced' : '') : s });
 const finish = (s, a, S) => { // number the sources the article really uses 1, 2, 3 ... joining parts of one page
   const text = [a.deck, ...a.body, ...a.facts, ...(a.mains?.points || []), a.mcq?.why || ''], at = new Map(), src = [], by = new Map(S.map(x => [x.n, x]));
   for (const n of text.join(' ').match(/\[\d+\]/g)?.map(x => +x.slice(1, -1)) || []) { if (at.has(n) || !by.has(n)) continue; const x = by.get(n); let k = src.find(y => y.url === x.url); if (!k) src.push(k = { n: src.length + 1, title: x.title.replace(/: [^:]*$/, m => x.kind === 'Wikipedia' ? '' : m), url: x.url, note: x.note.replace(/, part \d+$/, ''), kind: x.kind }); at.set(n, k.n) }
   const re = t => t.replace(/(\s*\[\d+\])+/g, m => { const l = [...new Set(m.match(/\d+/g).map(n => at.get(+n)).filter(Boolean))].sort((x, y) => x - y); return l.length ? ' ' + l.map(n => `[${n}]`).join('') : '' });
-  return { paper: s.paper, topic: s.topic, pt: TOPICS[s.topic] ? preId(TOPICS[s.topic][0]) : '', head: a.head, deck: re(a.deck), body: a.body.map(re), facts: a.facts.map(re), mains: a.mains && { q: a.mains.q, points: a.mains.points.map(re) }, mcq: a.mcq && { ...a.mcq, why: re(a.mcq.why) }, past: pastFor(s.topic, [a.head, a.head, ...a.facts, a.mains?.q || ''].join(' ')), src };
+  return { paper: s.paper, topic: s.topic, pt: TOPICS[s.topic] ? preId(TOPICS[s.topic][0]) : '', head: a.head, deck: re(a.deck), body: a.body.map(re), ...(a.sh ? { sh: a.sh, lb: labels(a, by) } : {}), facts: a.facts.map(re), mains: a.mains && { q: a.mains.q, points: a.mains.points.map(re) }, mcq: a.mcq && { ...a.mcq, why: re(a.mcq.why) }, past: pastFor(s.topic, [a.head, a.head, ...a.facts, a.mains?.q || ''].join(' ')), src };
 };
 // No AI: a release from PIB as issued (its copyright policy allows this, with the source named), then background passages.
 const asIssued = (s, body, S) => {
@@ -76,7 +79,7 @@ const brief = l => { const by = {}, on = {}; return l.filter(x => !DULL.test(x.t
 
 /* ---------- the day's paper ---------- */
 async function make(date) {
-  const stories = await load(), d = digest(stories, Date.now()), picked = choose(d.strong), key = process.env.GEMINI_API_KEY?.trim(); console.log(`Edition for ${date}: ${d.strong.length} syllabus stories, ${picked.length} chosen. ${key ? 'GEMINI_API_KEY is set, so full articles will be written.' : 'GEMINI_API_KEY is not set, so this will be the simple paper.'}`);
+  const stories = await load(), d = digest(stories, Date.now()), firstPib = d.strong.find(s => s.source === 'PIB'), pib = !firstPib || (await releaseText(firstPib)).length > 300, picked = choose(d.strong, 8, pib), key = process.env.GEMINI_API_KEY?.trim(); console.log(`Edition for ${date}: ${d.strong.length} syllabus stories, ${picked.length} chosen. ${key ? 'GEMINI_API_KEY is set, so full articles will be written.' : 'GEMINI_API_KEY is not set, so this will be the simple paper.'}`);
   let ask = key ? W.gemini(key) : null, plans = [], check = { all: 0, cut: 0 }; const out = [];
   if (ask) try { const r = await ask(W.planPrompt(picked)); plans = Array.isArray(r) ? r : [] } catch (e) { console.log(e.message); if (e.key || e.dead) ask = null }
   for (const [i, s] of (ask ? picked : [...picked.filter(s => s.source === 'PIB'), ...d.strong.filter(s => s.source === 'PIB' && !DULL.test(s.title) && !picked.some(p => p.url === s.url))].slice(0, 6)).entries()) {
@@ -117,5 +120,5 @@ async function main() {
   if (a.includes('--test')) { const e = { ...await make(date), no: 0 }; if (!e.stories.length) return console.log('No article could be made.'); const t = typeset(e, '/tmp/edition'); fs.writeFileSync('/tmp/edition/edition.json', JSON.stringify(e, null, 1)); return console.log(`Test edition: ${t.pages} pages, ${e.stories.length} articles, by ${e.by}`) }
   if (exists) return console.log('Today\'s edition is already filed.'); const e = await make(date); if (!e.stories.length) return console.log('No article could be made today, so nothing was filed.'); save(e);
 }
-module.exports = { choose, conceptFor, lead, explained, brief, finish, asIssued, pastFor, dueNow, DULL };
+module.exports = { labels, choose, conceptFor, lead, explained, brief, finish, asIssued, pastFor, dueNow, DULL };
 if (require.main === module) main().catch(e => { console.error(e.message); process.exit(1) });

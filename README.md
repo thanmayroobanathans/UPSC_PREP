@@ -14,20 +14,28 @@ For a public link, turn on GitHub Pages: Settings, Pages, Deploy from a branch, 
 
 ## What it does
 
-| Screen | Use |
-| --- | --- |
-| Today | One session for the time you have: retest old mistakes, learn one topic, answer UPSC's questions on it, write an answer, read the paper |
-| Newspaper | AIR 1 Daily: a fresh issue each morning as a LaTeX PDF and on the page, with sources, study notes, a test and an archive you can search |
-| Prelims | The real 2021 to 2026 papers on a 100-question answer sheet, marked with the official key against that year's cut-off; ten-question drills by topic; what your guesses really earn |
-| Mains answers | 474 real GS questions of 2021 to 2026, indexed by syllabus topic; timed writing; marking on five parts of the answer; rewrite the weakest part |
-| Mistakes | Every miss, why you missed it, and retests after 3, 10 and 30 days until it is right three times running |
-| Syllabus | For each topic: what UPSC asked, where to read it, recall from memory with a check, then a test |
-| Library | Ask anything. It searches research papers, Wikipedia, the Constitution, World Bank figures and the news log, answers only from what it found, and checks each sentence |
-| Revision, Current affairs | Cards and topics on a widening schedule; a log tied to the syllabus |
-| Marks | Mock scores against ten years of AIR 1 marksheets |
-| Interview, Plan | Mock board, phases, books, optional subject, backup |
+The bar at the top has eight groups. Each opens the screens named under it.
 
-Answer marking, recall checks, explanations, extra questions and the mock interview use AI: Claude in the claude.ai copy, Gemini on the website. Sitting papers, drills, the mistake book and the daily plan need no AI.
+| Group | Screen | Use |
+| --- | --- | --- |
+| Today | Commander | Reads your record and says what to do next, why, and what proof to leave with. Sessions of 45, 90, 150 or any number of minutes. Missed days shrink the pile; they never double it |
+| Prelims | Prelims | The real 2021 to 2026 papers on a 100-question answer sheet, marked with the official key; drills by topic; seconds on each question; what your guesses really earn |
+| | CSAT | Timed sets whose keys are worked out by calculation, six reading passages, speed and choice of questions, and a log for UPSC's own papers. Kept apart from GS |
+| Mains | Mains answers | 474 real GS questions of 2021 to 2026; exam or practice conditions; a rubric whose weights you set; what was wrong, shallow or off the point; rewrite and compare |
+| | Essay | Six planning stages, the full essay, a mark with its reasons, and every version kept |
+| | Ethics | Case studies in six steps, a checklist that opens only after your own answer, thinkers with one use each |
+| | Optional | 48 subjects in UPSC's own syllabus wording, with links to its papers |
+| Memory | Mistakes | One book for every miss, from papers, CSAT, answers, recall and boards. Ten causes, each with its cure. Back after 3, 10 and 30 days; mastered only after three right running |
+| | Revision | Four ratings. Each gap grows from how long you really held it and shrinks before the exam |
+| Knowledge | Syllabus | UPSC's wording beside each topic, and four separate levels: covered, recalled, applied, retained |
+| | Newspaper, Current affairs, Library | AIR 1 Daily and its archive; a search by word, paper, topic, institution, Article, source or date; answers held to their sources |
+| Progress | Readiness, Weekly review, Marks | Nine parts of the exam, each split into measured, estimated and unknown; trends; a review every Monday that finds the real problem and redraws the week |
+| Interview | Interview | A board that asks from your form, eight scores, or practice without AI |
+| Plan | Plan, Profile | Phases, books, profile, sign-in, AI key, backup file and restore |
+
+Marking, recall checks, the Commander's replies and the board use AI: Claude in the claude.ai copy, Gemini on the website. The daily plan, real papers, CSAT, mistakes, revision, readiness and weekly review need no AI and no internet once the page is open.
+
+**What it will not do.** It gives no chance of a rank, because nobody can work one out honestly. AI marks are practice marks, not UPSC marks. Questions written for this portal or by AI are never shown as UPSC's.
 
 ## Login, saving and free AI
 
@@ -48,12 +56,16 @@ If sign-in fails inside another app, such as Telegram's own browser, open the si
 
 ## How it works out what to study
 
-`mastery.js` holds every sum, and `npm test` checks them. There is no forecast in it.
+`mastery.js` and `engine.js` hold every sum, and `npm test` checks them. There is no forecast of a rank in them.
+
+- **Today's session**: due mistakes, then due reviews, each capped at about a quarter of the time. After that the plan picks whichever kind of work has had less than its share in the last 14 days. The shares depend on the phase, your profile and the last weekly review.
 
 - **Marks open in a topic** = questions a year UPSC asked on it (2021 to 2026) × 2 marks × the share you get wrong.
-- **The share you get wrong** starts at 65% for every topic, with the weight of three answers, and moves to your own record. An answer loses half its weight in 180 days. A right answer you called a guess counts for less than one you were sure of.
+- **The share you get wrong** starts at 65% for every topic, with the weight of three answers (your profile moves that start), and moves to your own record. An answer loses half its weight in 180 days. A right answer you called a guess counts for less than one you were sure of.
 - **Prelims marking** is UPSC's: 200 marks shared over the questions UPSC kept, one-third off for a wrong answer.
 - **Guessing**: one right in four breaks even. The Prelims screen shows your own record at each level of sureness.
+- **Levels of a topic.** Covered: you read it. Recalled: you wrote it out without the book. Applied: at least 60% right in your last ten tries, with five or more, or a marked answer at half marks. Retained: still right three weeks later.
+- **The weekly review** looks for one cause first: a plan too big, forgetting, reading without proof, exam technique, falling accuracy or no writing. A bad week never adds hours.
 - 2025 and 2026 are kept out of drills until you sit them, so they still work as full mocks.
 
 ### Where the paper data comes from
@@ -82,14 +94,14 @@ Without an AI key you still get the passages. OpenAlex allows about 100 free sea
 
 ## AIR 1 Daily, the newspaper
 
-Each morning `bot/edition.js` picks up to eight stories that fit the syllabus and turns them into a paper. Every article ends with facts for Prelims, a Mains question with points, two real UPSC questions on the same topic, and its sources. A test on the issue closes the paper. The PDF is set with XeLaTeX and filed for good:
+Each morning `bot/edition.js` picks up to eight stories that fit the syllabus and turns them into a paper. An article is set in sections, from *What happened* and *Background* to *Critical analysis* and *Way forward*, using only those its sources can fill. Every article ends with facts for Prelims, a Mains question with points, two real UPSC questions on the same topic, and its sources. A test on the issue closes the paper. The PDF is set with XeLaTeX and filed for good:
 
 - `editions/2026/2026-12-30.pdf` is the paper
 - `editions/2026/2026-12-30.tex` is its LaTeX source. To build it yourself: `cd editions/2026 && xelatex 2026-12-30.tex` (run it twice for the page numbers)
 - `editions/2026/2026-12-30.json` holds the articles for the website
 - `editions/index.json` lists every issue for the archive
 
-**What the articles are written from.** The full text of RBI and UN News releases, and of PIB's when its site allows; the headline and summary line that newspapers put in their public feeds, never the article itself; and background from Wikipedia, the Constitution, research abstracts and the World Bank. Each sentence names its source by number.
+**What the articles are written from.** The full text of RBI and UN News releases, and of PIB's when its site allows; the headline and summary line that newspapers put in their public feeds, never the article itself; and background from Wikipedia, the Constitution, research abstracts and the World Bank. Each sentence names its source by number. Beside each heading stands where the section comes from: an official release, the Constitution's text, World Bank data, research, Wikipedia, or *as reported, not checked*. In the last two sections the AI may add its own reasoning, marked **AI analysis**; it may not bring in a new fact, name or figure there.
 
 **What checks them.** A sentence is cut if it names no source, if it holds a figure its source does not have, or if a second reading by the AI finds that the source does not back it. The last page says how many were cut. This catches most errors, not all, so open the source before you rely on a fact.
 
@@ -153,4 +165,17 @@ It never joins a channel, never writes to anyone but you, and leaves alone chann
 
 AIR 1 marks: UPSC marksheets as compiled by [LotusArise](https://lotusarise.com/upsc/upsc-toppers/upsc-topper-marksheet/). Cut-offs and candidate numbers: UPSC figures as reported by exam sites in 2026. Exam dates after 2027 are estimates. Check everything that matters on [upsc.gov.in](https://upsc.gov.in).
 
-The 47 objective and 31 written practice questions in `data.js` were written for this portal. They are not past UPSC questions.
+The syllabus wording and the optional subjects' topics are from UPSC's [2026 notice](https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf). Bodo Paper II's topics could not be read from it, so that list is empty.
+
+The practice questions in `data.js` and `bank.js`, the case studies, the CSAT sets and the passages were written for this portal. They are not past UPSC questions.
+
+## Files
+
+| File | Holds |
+| --- | --- |
+| `index.html`, `app.js`, `modules.js` | the page, the first screens, and the Commander, CSAT, Essay, Ethics, Optional, Interview, Readiness and Weekly review |
+| `engine.js`, `mastery.js` | planning, spacing, causes, levels, readiness and the weekly diagnosis: plain functions with tests |
+| `graph.js` | links between news topics, syllabus topics, Articles and institutions |
+| `papers.js`, `data.js`, `bank.js`, `optional.js`, `csat.js` | UPSC links and keys, syllabus, questions, optional subjects, the CSAT maker |
+| `library.js`, `cloud.js`, `config.js` | the library, sign-in and the Gemini key, your Firebase settings |
+| `bot/`, `editions/`, `news/`, `tests/` | the morning run, the newspapers, the news log, the tests |

@@ -1,6 +1,6 @@
 {
   "name": "air1-portal",
-  "version": "2.0.0",
+  "version": "4.0.0",
   "private": true,
   "description": "UPSC Civil Services preparation: real papers marked with the official key, a mistake book and answer marking",
   "scripts": { "test": "node --test", "start": "npx --yes serve ." }

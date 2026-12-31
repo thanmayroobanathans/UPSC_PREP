@@ -31,6 +31,7 @@ const PRE = `\\documentclass[10pt,a4paper]{article}
 \\newcommand{\\kick}[1]{{\\semi\\fontsize{9.5}{11}\\selectfont\\color{rule}#1\\par}}
 \\newcommand{\\deck}[1]{{\\itshape\\fontsize{12.5}{16}\\selectfont\\color{soft}#1\\par}}
 \\newcommand{\\lab}[1]{{\\semi\\fontsize{11}{13}\\selectfont #1\\par}\\vspace{1mm}}
+\\newcommand{\\sect}[2]{\\par\\penalty-200\\vspace{1.4mm}{\\noindent\\raggedright{\\semi\\fontsize{12}{14}\\selectfont #1}\\ {\\fontsize{8}{10}\\selectfont\\color{soft} #2}\\par}\\nobreak\\noindent\\ignorespaces}
 \\newcommand{\\itm}[1]{\\par\\noindent\\hangindent=3.6mm\\hangafter=1\\makebox[3.6mm][l]{\\color{rule}\\raisebox{.35ex}{\\rule{1.3mm}{1.3mm}}}#1\\par\\vspace{.7mm}}
 \\newcommand{\\bub}[1]{\\begingroup\\setlength{\\unitlength}{1mm}\\raisebox{-1.1mm}{\\begin{picture}(4.6,4.6)\\put(2.3,2.3){\\color{rule}\\circle{4.4}}\\put(2.3,2.3){\\makebox(0,0){\\semi\\fontsize{7.5}{8}\\selectfont #1}}\\end{picture}}\\endgroup\\hspace{1.4mm}}
 \\makeatletter
@@ -44,11 +45,11 @@ function box(s, src) { // the study box under each article: facts and past quest
   return `\\par\\vspace{3mm}\\noindent\\colorbox{sheet}{\\begin{minipage}{\\dimexpr\\textwidth-2\\fboxsep}\\vspace{2.5mm}\\hspace*{1.5mm}${L && M ? cell(L, .47) + '\\hspace{.03\\linewidth}' + cell(M, .47) : cell(L || M, .97)}\\vspace{3mm}\\end{minipage}}\\par`;
 }
 const sources = src => `\\par\\vspace{1.5mm}{\\noindent\\fontsize{8}{10.4}\\selectfont\\color{soft}\\raggedright {\\semi Sources} ${src.map(x => `${x.n}\\,${link(x.url, esc(x.title.length > 95 ? x.title.slice(0, 93) + '…' : x.title))}${x.note ? ` (${esc(x.note)})` : ''}`).join('; ')}.\\par}`;
-const story = (s, i) => `${!i ? '' : s.facts?.length || s.mains ? '\\newpage' : '\\par\\vspace{9mm}\\needroom{105mm}{\\color{rule}\\noindent\\rule{\\textwidth}{.6pt}}\\par\\vspace{2mm}'}
+const story = (s, i) => `${!i ? '' : `\\par\\vspace{9mm}\\needroom{${s.facts?.length || s.mains ? 150 : 105}mm}{\\color{rule}\\noindent\\rule{\\textwidth}{.6pt}}\\par\\vspace{2mm}`}
 \\phantomsection\\pdfbookmark[1]{${esc(s.head).replace(/\\textsubscript\{(\d)\}/g, '$1')}}{s${i}}\\label{s${i}}
 {\\setlength{\\parindent}{0pt}\\kick{${PAPER[s.paper]} · ${esc(s.topic)}}\\vspace{.8mm}{\\head\\fontsize{${i ? 30 : 34}}{${i ? 31 : 35}}\\selectfont\\raggedright ${esc(s.head)}\\par}\\vspace{2mm}${s.deck ? `\\deck{${cited(s.deck, s.src)}}\\vspace{1mm}` : ''}}
 \\begin{multicols}{2}\\fontsize{11.3}{15.2}\\selectfont
-${s.body.map((p, k) => `${k ? '' : '\\noindent '}${cited(p, s.src)}`).join('\n\n')}
+${s.body.map((p, k) => `${s.sh?.[k] ? `\\sect{${esc(s.sh[k])}}{${esc(s.lb?.[k] || '')}}` : k ? '' : '\\noindent '}${cited(p, s.src)}`).join('\n\n')}
 \\end{multicols}
 ${s.official ? `{\\noindent\\fontsize{8.6}{11}\\selectfont\\color{soft} ${esc(s.official)}\\par}` : ''}`;
 const study = s => `${box(s, s.src)}${sources(s.src)}`;
@@ -79,7 +80,7 @@ ${q.length ? `\\newpage{\\setlength{\\parindent}{0pt}{\\head\\fontsize{30}{32}\\
 ${q.map(question).join('\n')}
 \\newpage{\\head\\fontsize{30}{32}\\selectfont Answers\\par}\\vspace{3mm}\\fontsize{10.8}{14.4}\\selectfont\\raggedright
 ${q.map((m, k) => `{\\semi ${k + 1}. ${'ABCD'[m.a]}} \\ ${cited(m.why, e.stories[m.i].src)} {\\color{soft}(page \\pageref{s${m.i}})}\\par\\vspace{2.4mm}`).join('\n')}}` : ''}
-\\par\\vspace{8mm}\\needroom{30mm}{\\color{rule}\\noindent\\rule{\\textwidth}{.5pt}}\\par\\vspace{1mm}{\\noindent\\fontsize{8.4}{11}\\selectfont\\color{soft} ${wrote} ${e.check ? `Before printing, ${plural(e.check.cut, 'sentence')} of ${e.check.all} ${e.check.cut === 1 ? 'was' : 'were'} cut because no source backed ${e.check.cut === 1 ? 'it' : 'them'} or a figure did not match. ` : ''}A machine check can miss things, so open the source before you rely on a fact. This is a study sheet made by a free tool. It is not a newspaper company, and UPSC has no part in it. Wikipedia text is CC BY-SA. World Bank data is CC BY 4.0.\\par}
+\\par\\vspace{8mm}\\needroom{30mm}{\\color{rule}\\noindent\\rule{\\textwidth}{.5pt}}\\par\\vspace{1mm}{\\noindent\\fontsize{8.4}{11}\\selectfont\\color{soft} ${wrote} ${e.check ? `Before printing, ${plural(e.check.cut, 'sentence')} of ${e.check.all} ${e.check.cut === 1 ? 'was' : 'were'} cut because no source backed ${e.check.cut === 1 ? 'it' : 'them'} or a figure did not match. ` : ''}${e.stories.some(s => s.sh) ? 'The small words beside a heading say where that section comes from. "As reported" means a news feed said it and nobody here has checked it. "AI analysis" is reasoning, not a source. ' : ''}A machine check can miss things, so open the source before you rely on a fact. This is a study sheet made by a free tool. It is not a newspaper company, and UPSC has no part in it. Wikipedia text is CC BY-SA. World Bank data is CC BY 4.0.\\par}
 \\end{document}
 `;
 }

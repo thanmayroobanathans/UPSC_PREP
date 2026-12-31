@@ -37,14 +37,14 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Save the news at once, so it is never sent twice
-        if: always() && steps.due.outputs.news == 'true'
+        if: ${{ !cancelled() && (steps.due.outputs.news == 'true') }}
         run: |
           git add -A news && git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "News for $(TZ=Asia/Kolkata date +%F)" && git pull --rebase && git push
       - name: Install LaTeX
-        if: always() && (steps.due.outputs.paper == 'true' || steps.due.outputs.test == 'true')
+        if: ${{ !cancelled() && ((steps.due.outputs.paper == 'true' || steps.due.outputs.test == 'true')) }}
         run: |
           # a slow download server is given up on after four minutes and tried again
           O="-o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o DPkg::Lock::Timeout=60"
@@ -57,12 +57,12 @@ jobs:
       - name: Write and print AIR 1 Daily
         id: paper
         timeout-minutes: 35
-        if: always() && (steps.due.outputs.paper == 'true' || steps.due.outputs.test == 'true')
+        if: ${{ !cancelled() && ((steps.due.outputs.paper == 'true' || steps.due.outputs.test == 'true')) }}
         run: node bot/edition.js ${{ github.event_name == 'push' && '--test' || '' }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - name: Keep the test paper for a look
-        if: always() && steps.due.outputs.test == 'true'
+        if: ${{ !cancelled() && (steps.due.outputs.test == 'true') }}
         uses: actions/upload-artifact@v4
         with:
           name: test-paper
@@ -70,7 +70,7 @@ jobs:
           if-no-files-found: ignore
           retention-days: 5
       - name: Save today's news and paper for the portal
-        if: always()
+        if: ${{ !cancelled() }}
         run: |
           mkdir -p editions && git add -A news editions
           git diff --cached --quiet && exit 0
@@ -80,7 +80,7 @@ jobs:
           git pull --rebase
           git push
       - name: Send the PDF to Telegram
-        if: always() && steps.due.outputs.paper == 'true' && steps.paper.outcome == 'success'
+        if: ${{ !cancelled() && (steps.due.outputs.paper == 'true' && steps.paper.outcome == 'success') }}
         run: node bot/edition.js --send
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

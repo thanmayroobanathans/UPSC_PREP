@@ -1,6 +1,2 @@
-// Where each news topic sits in the syllabus: [Prelims topic, Mains topic, nearby Mains topics]. The codes are those of papers.js.
-module.exports = {
-  Judiciary: ['b5', 'gs2-07', '05 0b'], 'Constitution and rights': ['b1', 'gs2-00', '05'], 'Parliament and legislatures': ['b3', 'gs2-06', '00'], Federalism: ['b6', 'gs2-02', '01 03'], 'Elections and representation': ['b8', 'gs2-09', '06 0a'], 'Local government': ['b7', 'gs2-03'], 'Governance and transparency': ['g4', 'gs2-12', '13 10 15'], Health: ['f1', 'gs2-22'], Education: ['g2', 'gs2-23'], 'Welfare and vulnerable sections': ['g2', 'gs2-20', '21 25'], 'India and its neighbourhood': ['g1', 'gs2-30', '32 31'], 'International relations': ['g0', 'gs2-31', '34 32 33'],
-  'Growth, inflation and banking': ['c1', 'gs3-00', '02 01'], 'Budget and taxation': ['c3', 'gs3-03', '00'], 'Trade and industry': ['c4', 'gs3-04', '00 06'], 'Agriculture and food': ['c5', 'gs3-12', '10 11 13 14 15 17'], 'Infrastructure and energy': ['f6', 'gs3-05', '06'], 'Science and technology': ['f5', 'gs3-20', '21 22 23 24'], 'Environment and climate': ['e4', 'gs3-31', '30 32'], 'Disaster management': ['d5', 'gs3-33'], 'Internal security': ['g4', 'gs3-46', '40 42 43 44 45'], Defence: ['f4', 'gs3-47', '20'],
-  'Heritage and culture': ['aa', 'gs1-02', '00 01'], 'Modern and world history': ['ag', 'gs1-12', '10 11 14'], Society: ['g3', 'gs1-30', '31 32 33 34 35 36 37'], Geography: ['d5', 'gs1-40', '41 43 44 45 46'], 'Ethics and probity': ['g4', 'gs4-20'],
-};
+// Where each news topic sits in the syllabus. The map lives in graph.js, which the website uses too.
+module.exports = require('../graph.js').TOPICS;

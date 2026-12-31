@@ -34,10 +34,10 @@ const Mastery = (() => {
     return l;
   }
   const HALF = 180, START = .35, HOLD = 3; // answers lose half their weight in 180 days; each topic starts at 35% with the weight of 3 answers
-  function levels(ev, now) {
+  function levels(ev, now, prior = () => START) {
     const m = {};
     for (const e of ev) { const k = e.w * .5 ** (age(e.d, now) / HALF), x = m[e.t] ||= { n: 0, r: 0, a: 0, b: 0 }; x.n++; x.r += e.ok; x.a += k * e.ok; x.b += k }
-    for (const x of Object.values(m)) x.p = (x.a + HOLD * START) / (x.b + HOLD);
+    for (const [t, x] of Object.entries(m)) x.p = (x.a + HOLD * prior(t)) / (x.b + HOLD);
     return m;
   }
 
@@ -45,8 +45,8 @@ const Mastery = (() => {
   const asked = (() => { const m = {}; for (const y of YEARS) for (let q = 1; q <= 100; q++) (m[topic(y, q)] ||= []).push([y, q]); return m })();
   const perYear = t => (asked[t]?.length || 0) / YEARS.length;
   /* Marks a year still open in a topic: questions a year, times 2 marks, times the share you get wrong. */
-  const open = (t, lv) => perYear(t) * 2 * (1 - (lv[t]?.p ?? START));
-  const ranked = lv => Object.keys(asked).map(t => ({ t, y: perYear(t), n: lv[t]?.n || 0, r: lv[t]?.r || 0, p: lv[t]?.p ?? null, open: open(t, lv) })).sort((a, b) => b.open - a.open);
+  const open = (t, lv, prior = () => START) => perYear(t) * 2 * (1 - (lv[t]?.p ?? prior(t)));
+  const ranked = (lv, prior = () => START) => Object.keys(asked).map(t => ({ t, y: perYear(t), n: lv[t]?.n || 0, r: lv[t]?.r || 0, p: lv[t]?.p ?? null, open: open(t, lv, prior) })).sort((a, b) => b.open - a.open);
 
   /* What each kind of attempt has earned so far. Break-even is one right in four. */
   function tiers(tries) {
