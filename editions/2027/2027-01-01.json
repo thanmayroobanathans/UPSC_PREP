@@ -1,0 +1,971 @@
+{
+ "date": "2027-01-01",
+ "by": "Google's Gemini",
+ "stories": [
+  {
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "pt": "pre-2-1",
+   "head": "India Inflation Rises to 6.17 Percent in November",
+   "deck": "Higher consumer prices are adding to monetary policy pressures after the central bank delivered its biggest interest rate increase in over four years. [1]",
+   "body": [
+    "It was reported that India's inflation rose to 6.17 percent in November, staying above the Reserve Bank of India's comfort zone. [1]",
+    "Inflation refers to an increase in the average price of goods and services, measured using a price index like the consumer price index. [2] Under inflation targeting, a central bank follows an explicit target for the inflation rate for the medium-term and announces it to the public. [3] In India, monetary policy evolved from a multiple indicators approach to a formal monetary policy framework targeting inflation measured by the consumer price index within a range of 2 to 6 percent. [4]",
+    "Higher consumer prices are adding to monetary policy pressures after the central bank delivered its biggest interest rate increase in over 4 years. [1] This dynamic indicates that persistent price pressures can severely complicate central bank calibrations during periods of economic recovery. One risk is that unanchored expectations might force deeper monetary tightening than what is optimal for growth."
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "Critical analysis"
+   ],
+   "lb": [
+    "as reported, not checked",
+    "research, Wikipedia",
+    "AI analysis, partly sourced"
+   ],
+   "facts": [
+    "India's inflation rose to 6.17 percent in November. [1]",
+    "Inflation is measured using a price index typically called a consumer price index. [2]",
+    "Inflation targeting involves a central bank following an explicit target for the inflation rate for the medium-term. [3]",
+    "India's formal monetary policy framework targets inflation measured by the consumer price index within a range of 2 to 6 percent. [4]"
+   ],
+   "mains": {
+    "q": "Discuss the evolution of India's monetary policy framework towards inflation targeting and analyze the challenges posed by rising inflation rates above the comfort zone.",
+    "points": [
+     "India evolved from a multiple indicators approach to a formal monetary policy framework targeting inflation measured by the consumer price index within a range of 2 to 6 percent. [4]",
+     "Inflation targeting involves central banks following an explicit target for the inflation rate over the medium-term and using short-term interest rates as their main instrument. [3]",
+     "India's inflation rose to 6.17 percent in November, staying above the Reserve Bank of India's comfort zone. [1]",
+     "Higher consumer prices add to monetary policy pressures following significant interest rate increases by the central bank. [1]"
+    ]
+   },
+   "mcq": null,
+   "past": [
+    {
+     "y": 2024,
+     "p": "gs3",
+     "no": "2",
+     "m": 10,
+     "g": "Persistent food inflation and the RBI's reach",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-1-1.pdf"
+    },
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "1",
+     "m": 10,
+     "g": "Digital rupee: how it works and progress so far",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "India’s inflation rises to 6.17% in November, stays above RBI’s comfort zone",
+     "url": "https://www.thehindubusinessline.com/economy/indias-inflation-rises-to-617-in-november-stays-above-rbis-comfort-zone/article71875197.ece",
+     "note": "BusinessLine, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Inflation",
+     "url": "https://en.wikipedia.org/wiki/Inflation",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "Inflation targeting",
+     "url": "https://en.wikipedia.org/wiki/Inflation_targeting",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Comment on “Indian Monetary Policy in the Time of Inflation Targeting and Demonetization”",
+     "url": "https://doi.org/10.1111/aepr.12244",
+     "note": "Asian Economic Policy Review, 2018, cited 3 times",
+     "kind": "Research paper"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Trade and industry",
+   "pt": "pre-2-4",
+   "head": "Trump Escalates Trade War by Raising US Auto Tariffs on Canada",
+   "deck": "Trump raises US auto tariffs on Canada in trade war escalation, impacting the integrated automotive supply chain. [1]",
+   "body": [
+    "It was reported that Trump raised United States auto tariffs on Canada in a trade war escalation. [1] This move follows earlier announcements of broad tariffs on Canada and Mexico in January 2025. [2] Non-USMCA compliant brands manufacturing in Canada or Mexico, such as BMW, were affected starting March 4, 2025. [2]",
+    "Decades of free trade agreements including the United States-Mexico-Canada Agreement allowed factories in the United States, Canada, and Mexico to ship auto parts back and forth multiple times during manufacturing. [2] The United States-Mexico-Canada Agreement is based substantially on the North American Free Trade Agreement, which came into effect on January 1, 1994. [3] Historically, before the Canada-United States Automotive Products Agreement signed in January 1965, a series of tariffs were imposed on vehicles and parts moving between Canada and the United States. [4]",
+    "Experts say the new levies could disrupt North America's automotive sector, which is the second-largest in the world behind China. [1] The Big Three automobile manufacturers had lobbied for exemptions, warning that the tariffs would hurt American companies more than foreign competitors. [2] This suggests that unilateral trade protectionism often generates systemic disruptions across tightly integrated regional supply chains. One risk is that such measures may ultimately increase production costs for domestic manufacturers rather than shielding them from foreign competition."
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "Critical analysis"
+   ],
+   "lb": [
+    "Wikipedia, as reported, not checked",
+    "Wikipedia",
+    "AI analysis, partly sourced"
+   ],
+   "facts": [
+    "In January 2025, Trump announced broad tariffs on Canada and Mexico. [2]",
+    "Non-USMCA compliant brands manufacturing in Canada or Mexico, such as BMW, were affected starting March 4, 2025. [2]",
+    "The Canada-United States Automotive Products Agreement was signed in January 1965. [4]",
+    "The North American Free Trade Agreement came into effect on January 1, 1994. [3]",
+    "North America's automotive sector is the second-largest in the world behind China. [1]"
+   ],
+   "mains": {
+    "q": "Examine the implications of the recent escalation in US auto tariffs on North American regional supply chains and trade agreements.",
+    "points": [
+     "Trump raised US auto tariffs on Canada as part of a trade war escalation. [1]",
+     "The levies threaten the highly integrated North American auto supply chain developed under decades of free trade agreements. [2]",
+     "Factories in the US, Canada, and Mexico routinely shipped auto parts back and forth multiple times during manufacturing. [2]",
+     "Major manufacturers had warned that tariffs would harm domestic companies more than foreign competitors. [2]"
+    ]
+   },
+   "mcq": {
+    "q": "When did non-USMCA compliant brands manufacturing in Canada or Mexico, such as BMW, face the newly announced tariffs?",
+    "o": [
+     "January 1965",
+     "January 1994",
+     "January 2025",
+     "March 4, 2025"
+    ],
+    "a": 3,
+    "why": "Non-USMCA compliant brands manufacturing in Canada or Mexico, such as BMW, were affected starting March 4, 2025. [2]"
+   },
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "12",
+     "m": 15,
+     "g": "Start-ups: jobs, innovation and hurdles",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    },
+    {
+     "y": 2023,
+     "p": "gs3",
+     "no": "1",
+     "m": 10,
+     "g": "Manufacturing's share of GDP and MSMEs",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-2-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "note": "BBC, World",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Tariffs in the second Trump administration",
+     "url": "https://en.wikipedia.org/wiki/Tariffs_in_the_second_Trump_administration",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "United States–Mexico–Canada Agreement",
+     "url": "https://en.wikipedia.org/wiki/United_States%E2%80%93Mexico%E2%80%93Canada_Agreement",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Canada–United States Automotive Products Agreement",
+     "url": "https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_Automotive_Products_Agreement",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs2",
+   "topic": "Judiciary",
+   "pt": "pre-1-5",
+   "head": "Centre Appoints Chief Justices to Five High Courts",
+   "deck": "The Central government has appointed chief justices to 5 high courts following recommendations from the Supreme Court Collegium. [1]",
+   "body": [
+    "The Centre has appointed chief justices to 5 high courts, as reported by The Hindu. [1] These appointments follow recommendations made by the Supreme Court Collegium on October 26 and November 24. [1] Additionally, Justice Tapabrata Chakraborty was appointed as the Chief Justice of the Telangana High Court. [2]",
+    "High courts in India are headed by a chief justice, and judges are appointed by the President in consultation with the Chief Justice of India and the state governor under Article 217. [3] Through subsequent judicial interpretations, primacy in the appointment process rests with the Judicial Collegium. [3] The collegium system originated from three Supreme Court judgments rendered in 1981, 1993, and 1998, known as the Three Judges Cases. [4] In these cases, the court interpreted 'consultation' to mean concurrence and established that the executive and legislature have no say in judicial appointments to protect judicial independence. [4] The collegium is not mentioned in the original Constitution or its amendments. [4]",
+    "Under Article 217, every judge of a high court is appointed by the President by warrant under his hand and seal, and holds office until the age of 62 years. [5] A person qualifies for appointment if they are an Indian citizen who has held judicial office for at least 10 years or has been an advocate of a high court for at least 10 years. [5] Article 222 empowers the President to transfer a judge from one high court to another. [5] Furthermore, high court chief justices rank fourteenth within their respective states and seventeenth outside them on the Order of Precedence in India. [3]",
+    "The appointment process continues to operate under the collegium framework despite widespread debate regarding transparency and accountability. [4][6] Critics argue that the lack of disclosed reasons for appointments undermines institutional trust. [4] This tension highlights an ongoing institutional friction between the judiciary's autonomy and the executive's oversight demands."
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "Constitution and law",
+    "Critical analysis"
+   ],
+   "lb": [
+    "as reported, not checked",
+    "Wikipedia",
+    "Constitution's text, Wikipedia",
+    "AI analysis, partly sourced"
+   ],
+   "facts": [
+    "Justice Tapabrata Chakraborty was appointed as Chief Justice of Telangana High Court. [2]",
+    "Supreme Court Collegium made recommendations for the chief justice appointments on October 26 and November 24. [1]",
+    "Under Article 217, a high court judge holds office until attaining the age of 62 years. [5]",
+    "High court chief justices rank fourteenth within their respective states on the Order of Precedence in India. [3]",
+    "The collegium system originated from three Supreme Court judgments rendered in 1981, 1993, and 1998. [4]"
+   ],
+   "mains": {
+    "q": "Examine the evolution of the collegium system for judicial appointments in India and discuss the ongoing debates surrounding its transparency and independence.",
+    "points": [
+     "Judges in high courts are appointed by the President under Article 217, with primacy resting in the Judicial Collegium through judicial interpretation. [3]",
+     "The collegium system evolved from the Three Judges Cases in 1981, 1993, and 1998, establishing judicial primacy to protect judicial independence. [4]",
+     "Critics, including judges and political figures, have raised concerns regarding opaqueness and the absence of disclosed reasons for appointments. [4][7]",
+     "The Supreme Court ruled that the RTI Act does not apply to internal collegium discussions on judicial appointments, limiting transparency. [4]"
+    ]
+   },
+   "mcq": {
+    "q": "Consider the following statements regarding the appointment of High Court judges in India:",
+    "o": [
+     "Every judge of a High Court is appointed by the President under Article 217.",
+     "The term collegium is explicitly mentioned in the original text of the Constitution of India.",
+     "A person must have held judicial office or been an advocate for at least 5 years to qualify.",
+     "High Court chief justices rank tenth on the Order of Precedence in India."
+    ],
+    "a": 0,
+    "why": "Article 217 states that every judge of a High Court shall be appointed by the President, making the first statement correct while the others contradict the passages. [3][4][5]"
+   },
+   "past": [
+    {
+     "y": 2025,
+     "p": "gs2",
+     "no": "13",
+     "m": 15,
+     "g": "Collegium, compared with American judicial appointments",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-1-1.pdf"
+    },
+    {
+     "y": 2022,
+     "p": "gs2",
+     "no": "1",
+     "m": 10,
+     "g": "How the Supreme Court made environment a constitutional matter",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-ii-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Centre appoints Chief Justices to five High Courts",
+     "url": "https://www.thehindu.com/news/national/centre-appoints-chief-justices-to-five-high-courts/article71876954.ece",
+     "note": "The Hindu",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court",
+     "url": "https://www.thehindu.com/news/national/telangana/justice-tapabrata-chakraborty-appointed-as-chief-justice-of-telangana-high-court/article71877281.ece",
+     "note": "The Hindu",
+     "kind": "Report"
+    },
+    {
+     "n": 3,
+     "title": "High courts of India",
+     "url": "https://en.wikipedia.org/wiki/High_courts_of_India",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Collegium system",
+     "url": "https://en.wikipedia.org/wiki/Collegium_system",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 5,
+     "title": "Article 217, Constitution of India",
+     "url": "https://en.wikisource.org/wiki/Constitution_of_India_(2020)%2FPart_VI",
+     "note": "text as printed in 2020; check later amendments",
+     "kind": "Constitution"
+    },
+    {
+     "n": 6,
+     "title": "National Judicial Appointments Commission",
+     "url": "https://en.wikipedia.org/wiki/National_Judicial_Appointments_Commission",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 7,
+     "title": "Upendra Kushwaha",
+     "url": "https://en.wikipedia.org/wiki/Upendra_Kushwaha",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ],
+   "official": "The second check by the AI could not run on this article, so open its sources before you rely on it."
+  },
+  {
+   "paper": "gs2",
+   "topic": "International relations",
+   "pt": "pre-6-0",
+   "head": "Russia and Ukraine Exchange Prisoners Amid Ceasefire Violations",
+   "deck": "Russia and Ukraine exchanged 700 prisoners of war as a holiday ceasefire largely held despite mutual accusations of violations. [1][2]",
+   "body": [
+    "It was reported that Russia and Ukraine exchanged more prisoners as a new year ceasefire held despite claims of violations. [1] It was also reported that Russia and Ukraine traded accusations of breaking the New Year truce as 700 prisoners of war were exchanged. [2] The 48-hour truce appeared to be largely holding despite claims of violations from both sides, while Ukraine stated that three people were killed in the first day. [1] Ukrainians were preparing to celebrate amid recurring power cuts linked to recent Russian infrastructure attacks while the second of three holiday ceasefires was in effect. [2]",
+    "Minsk II was signed on 12 February 2015 as a detailed version of the first agreement to end the conflict. [3] It included an OSCE-observed unconditional ceasefire from 15 February, withdrawal of heavy weapons from the front line, release of prisoners of war, and constitutional reform in Ukraine. [3] It also called for granting further self-governance to the Donbas and restoring Ukrainian control of its border with Russia. [3] Additionally, it required the release and exchange of all hostages and illegally held persons based on the principle of all for all by the fifth day after the pullout of weapons. [3]",
+    "The ongoing conflict between Russia and Ukraine has resulted in significant casualties affecting both military personnel and civilians, along with the capture of numerous prisoners of war. [4] The Geneva Conventions of 1949 govern prisoner exchanges during active conflicts under international law. [4] However, the implementation of these provisions is hindered by a lack of trust between the two countries, which may necessitate reliance on extradition frameworks to address humanitarian law violations. [4]",
+    "Temporary holiday ceasefires and prisoner exchanges occur against a backdrop of deep-seated distrust and recurring military escalations. This suggests that procedural humanitarian agreements function primarily as isolated confidence-building measures rather than pathways to a durable peace. One risk is that repeated truce violations will entirely erode the fragile diplomatic architecture established by past accords like Minsk II.",
+    "Adhering strictly to international humanitarian law and utilizing neutral third-party mediation could help stabilize future truce negotiations. This implies that structured dialogue on prisoner exchanges might eventually generate broader compliance with bilateral ceasefires. Fostering institutional trust remains essential for transforming temporary holiday truces into lasting political settlements."
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "International relations",
+    "Critical analysis",
+    "Way forward"
+   ],
+   "lb": [
+    "as reported, not checked",
+    "Wikipedia",
+    "research",
+    "AI analysis",
+    "AI analysis"
+   ],
+   "facts": [
+    "The 48-hour truce saw three people killed in the first day according to Ukraine. [1] A total of 700 prisoners of war were exchanged during the New Year truce. [2] Minsk II was signed on 12 February 2015. [3] The Minsk II unconditional ceasefire was scheduled to begin on 15 February 2015. [3]"
+   ],
+   "mains": {
+    "q": "Discuss the significance of prisoner exchanges and ceasefires in the Russia-Ukraine conflict in the context of international humanitarian law and past peace agreements.",
+    "points": [
+     "Russia and Ukraine exchanged 700 prisoners of war while a 48-hour New Year ceasefire largely held despite mutual violations. [1][2]",
+     "Past agreements like Minsk II required the release and exchange of all prisoners on an all-for-all basis alongside unconditional ceasefires. [3]",
+     "International humanitarian law and the Geneva Conventions of 1949 govern prisoner treatment and exchanges during active conflicts. [4]",
+     "Implementation of legal provisions remains hindered by a deep lack of trust between the warring nations. [4]"
+    ]
+   },
+   "mcq": {
+    "q": "How many prisoners of war were reported to be exchanged during the New Year truce?",
+    "o": [
+     "48 prisoners",
+     "700 prisoners",
+     "2015 prisoners",
+     "Three prisoners"
+    ],
+    "a": 1,
+    "why": "It was reported that Russia and Ukraine traded accusations of breaking the New Year truce as 700 prisoners of war were exchanged. [2]"
+   },
+   "past": [
+    {
+     "y": 2023,
+     "p": "gs2",
+     "no": "9",
+     "m": 10,
+     "g": "Conflict within the SCO, and India's role",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-5-1.pdf"
+    },
+    {
+     "y": 2026,
+     "p": "gs2",
+     "no": "9",
+     "m": 10,
+     "g": "IPMDA, SAGAR and the Quad's Indo-Pacific aims",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-II-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "note": "BBC, World",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+     "url": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
+     "note": "The Hindu, World",
+     "kind": "Report"
+    },
+    {
+     "n": 3,
+     "title": "Minsk agreements",
+     "url": "https://en.wikipedia.org/wiki/Minsk_agreements",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Prisoner Exchange in the Russian-Ukraine Conflict: A Juridical Analysis Under International Law",
+     "url": "https://doi.org/10.37893/jbh.v13i2.938",
+     "note": "Binamulia Hukum, 2024, cited 3 times",
+     "kind": "Research paper"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Agriculture and food",
+   "pt": "pre-2-5",
+   "head": "Gaza farmers slowly return to damaged fields",
+   "deck": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction. [1]",
+   "body": [
+    "Farmers in the Gaza Strip are gradually restoring and bringing small areas of damaged cropland back into agricultural production. [1]",
+    "A total of 221 hectares have been newly cultivated, which includes 158 hectares of previously damaged land restored by farmers. [1]",
+    "An assessment published in October by the Food and Agriculture Organization and the UN Satellite Centre highlighted these developments. [1]",
+    "As of October, approximately 5,544 hectares, representing 36.8 per cent of all agricultural land, fell within the reachable area of the Israeli military border established under the ceasefire agreement of 2025. [1]",
+    "Despite ongoing restrictions on access and extensive infrastructure destruction during the Israel-Hamas war, farmers are finding ways to grow food again. [1]",
+    "Out of the total agricultural land inside the reachable zone, only 485 hectares, or 3.2 per cent, were actually available for agricultural use. [1]",
+    "Land access remains constrained because only 398 of those 485 hectares can be reached without coordination with Israeli authorities. [1]",
+    "The remaining 87 hectares are located beyond the Orange Line, where all movement requires prior coordination with Israeli authorities. [1]",
+    "Agricultural infrastructure in the region suffered extensive damage during the conflict, affecting greenhouses, agricultural wells, poultry farms, family barns, and sheep farms. [1]",
+    "More than 82 per cent of greenhouses remain damaged, even though 9 hectares were repaired between April and October. [1]",
+    "Over 90 per cent of agricultural wells suffered damage, leaving only 111 intact and accessible out of 2,261 wells assessed. [1]",
+    "The agricultural gains achieved by farmers are small and fragile, but they remain vital for families whose livelihoods depend on them. [1]",
+    "Agricultural recovery requires sustainable investments, secure access to land, essential inputs, and the restoration of damaged infrastructure. [1]",
+    "The Food and Agriculture Organization is providing financial and technical assistance to help farmers rent equipment, clear debris, and restore land despite restrictions on importing agricultural machinery. [1]",
+    "The marginal percentage of available agricultural land indicates that physical access remains a primary bottleneck for sustainable food production in Gaza. [1]",
+    "While international technical assistance provides essential short-term relief, the heavy reliance on military coordination mechanisms leaves recovery vulnerable to security shifts. [1]",
+    "This fragile resumption of farming demonstrates resilience, yet structural deficits in irrigation and shelter infrastructure limit any broader economic revitalization.",
+    "One risk is that without broader policy changes and unfettered material entry, these small agricultural gains could easily be reversed by renewed disruptions.",
+    "Sustainable recovery depends on establishing secure access to land alongside coordinated international investments in agricultural infrastructure. [1]",
+    "Clearing debris, repairing wells, and supplying essential farming inputs must be scaled up systematically to match the scale of destruction. [1]",
+    "Prioritizing the restoration of basic rural production units can safeguard household livelihoods and improve immediate food availability in the territory. [1]",
+    "This suggests that targeted logistical support combined with relaxed border restrictions offers the most viable pathway for rebuilding local agrarian stability.",
+    "One risk is that piecemeal recovery efforts will fail to meet the broader nutritional needs of the population without comprehensive institutional backing."
+   ],
+   "sh": [
+    "What happened",
+    "",
+    "",
+    "",
+    "Why it happened",
+    "",
+    "",
+    "",
+    "Background",
+    "",
+    "",
+    "Economy",
+    "",
+    "",
+    "Critical analysis",
+    "",
+    "",
+    "",
+    "Way forward",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "lb": [
+    "official release",
+    "",
+    "",
+    "",
+    "official release",
+    "",
+    "",
+    "",
+    "official release",
+    "",
+    "",
+    "official release",
+    "",
+    "",
+    "AI analysis, partly sourced",
+    "",
+    "",
+    "",
+    "AI analysis, partly sourced",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "facts": [
+    "As of October, 221 hectares of cropland were newly cultivated in Gaza, including 158 hectares of restored land. [1]",
+    "Approximately 5,544 hectares of agricultural land were within the reachable area of the Yellow Line Israeli military border as of October. [1]",
+    "Only 485 hectares, or 3.2 per cent of agricultural land, were available for agricultural use. [1]",
+    "Out of 485 available hectares, 398 could be reached without coordination with Israeli authorities. [1]",
+    "More than 82 per cent of Gaza's greenhouses and over 90 per cent of its agricultural wells remained damaged. [1]"
+   ],
+   "mains": {
+    "q": "Examine the challenges and prospects of agricultural recovery in conflict-affected regions with reference to the recent situation in Gaza. (15 marks)",
+    "points": [
+     "Extensive destruction of agricultural infrastructure, including over 82 per cent of greenhouses and 90 per cent of wells. [1]",
+     "Severe restrictions on land access, with only 3.2 per cent of agricultural land available for use. [1]",
+     "Administrative and security hurdles requiring coordination with authorities for movement beyond the Orange Line. [1]",
+     "Role of international agencies like the Food and Agriculture Organization in providing financial and technical assistance for debris clearance and equipment rental. [1]",
+     "Necessity of sustainable investments, secure land access, and restored irrigation infrastructure for long-term recovery. [1]"
+    ]
+   },
+   "mcq": {
+    "q": "According to the assessment published in October, what proportion of all agricultural land in Gaza was within the reachable area of the Yellow Line Israeli military border?",
+    "o": [
+     "3.2 per cent",
+     "36.8 per cent",
+     "82.0 per cent",
+     "90.0 per cent"
+    ],
+    "a": 1,
+    "why": "The assessment published in October noted that approximately 5,544 hectares, equivalent to 36.8 per cent of all agricultural land, were within the reachable area of the Yellow Line Israeli military border. [1]"
+   },
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "4",
+     "m": 10,
+     "g": "Weak farm marketing, and what e-commerce changes",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    },
+    {
+     "y": 2025,
+     "p": "gs3",
+     "no": "4",
+     "m": 10,
+     "g": "Farm supply chains: scope and value",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-9.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Gaza farmers slowly return to damaged fields",
+     "url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+     "note": "UN News",
+     "kind": "Official release"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Agriculture and food",
+   "pt": "pre-2-5",
+   "head": "Farmers Shift to Best Suited Crops Amid Water Scarcity",
+   "deck": "",
+   "body": [
+    "Farmers are shifting to best-suited crops amid water scarcity. [1] It was reported that Telangana's water crisis forces the government to prioritise drinking needs and alternative crops. [2]",
+    "This adjustment in agricultural practices highlights the immediate pressures faced by agrarian communities dealing with resource deficits. [1][2]",
+    "The Food and Agriculture Organization reported in 2012 that growing water scarcity is a leading challenge for sustainable development as more river basins reach scarcity conditions due to agricultural and sectoral demands. [3]",
+    "Water scarcity impacts agricultural productivity and creates challenges for farmers and food production. [4]",
+    "In making diversification decisions, farmers must weigh whether new enterprise income will exceed existing activities with similar or lower risk. [5]",
+    "Even when technically possible, new crops or livestock may not suit a farmer's land, labour, and capital resources, and product markets may be lacking. [5]",
+    "This suggests that surface-level crop substitution alone cannot substitute for comprehensive watershed management. Policymakers must align pricing mechanisms with actual resource availability.",
+    "Sustainable crop management strategies offer a critical pathway to build climate-resilient agricultural systems by integrating ecological, technological, and socio-economic approaches. [6]",
+    "Important tactics include crop selection and diversification using climate-resilient varieties, effective irrigation, soil moisture conservation, and drought-adaptive cropping. [6]",
+    "One risk is that without targeted institutional support, vulnerable smallholders may struggle to adopt new technologies. Promoting diversified cropping systems can successfully balance resource constraints with nutritional goals."
+   ],
+   "sh": [
+    "What happened",
+    "",
+    "Background",
+    "Economy",
+    "Challenges",
+    "",
+    "Critical analysis",
+    "Way forward",
+    "",
+    ""
+   ],
+   "lb": [
+    "as reported, not checked",
+    "",
+    "Wikipedia",
+    "Wikipedia",
+    "Wikipedia",
+    "",
+    "AI analysis",
+    "AI analysis, partly sourced",
+    "",
+    ""
+   ],
+   "facts": [
+    "The Food and Agriculture Organization reported in 2012 that growing water scarcity is a leading challenge for sustainable development. [3]"
+   ],
+   "mains": {
+    "q": "Examine the drivers of agricultural diversification and crop shifting in response to growing water scarcity and climate change.",
+    "points": [
+     "Water scarcity and changing rainfall patterns force governments and farmers to prioritize alternative crops and drinking needs. [1][2][3]",
+     "Resource limitations such as land, labor, capital, and market availability constrain unguided crop diversification. [5]",
+     "Agricultural diversification helps spread risks across a wider range of crops against weather shocks and economic hardships. [5]",
+     "Sustainable crop management strategies provide resilience through efficient irrigation and drought-adaptive cropping. [6]"
+    ]
+   },
+   "mcq": {
+    "q": "Which of the following factors are cited as causes of water scarcity in the provided text?",
+    "o": [
+     "Population growth and climate change",
+     "Excessive industrial manufacturing alone",
+     "Glacial overexpansion",
+     "Continental land uplift"
+    ],
+    "a": 0,
+    "why": "Population growth and climate change are explicitly listed among the causes of water scarcity. [7]"
+   },
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "4",
+     "m": 10,
+     "g": "Weak farm marketing, and what e-commerce changes",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    },
+    {
+     "y": 2025,
+     "p": "gs3",
+     "no": "4",
+     "m": 10,
+     "g": "Farm supply chains: scope and value",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-9.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Farmers shift to best suited crops amid water scarcity",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-shift-to-best-suited-crops-amid-water-scarcity/article71865297.ece",
+     "note": "BusinessLine, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Telangana’s water crisis forces govt to prioritise drinking needs, alternative crops",
+     "url": "https://www.thehindubusinessline.com/economy/agri-business/telanganas-water-crisis-forces-govt-to-prioritise-drinking-needs-alternative-crops/article71869197.ece",
+     "note": "BusinessLine, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 3,
+     "title": "Water scarcity in Africa",
+     "url": "https://en.wikipedia.org/wiki/Water_scarcity_in_Africa",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Water scarcity in the United States",
+     "url": "https://en.wikipedia.org/wiki/Water_scarcity_in_the_United_States",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 5,
+     "title": "Agricultural diversification",
+     "url": "https://en.wikipedia.org/wiki/Agricultural_diversification",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 6,
+     "title": "Sustainable Crop Management Strategies for Climate-Resilient Agriculture",
+     "url": "https://doi.org/10.51470/ar.2025.4.1.08",
+     "note": "Agriculture Reviews, 2025, cited 9 times",
+     "kind": "Research paper"
+    },
+    {
+     "n": 7,
+     "title": "Water scarcity",
+     "url": "https://en.wikipedia.org/wiki/Water_scarcity",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Trade and industry",
+   "pt": "pre-2-4",
+   "head": "US to impose 15% tariff on refined copper",
+   "deck": "It matters because the US measure aims to boost domestic production and address import dependence, with negligible impact on India. [1][2]",
+   "body": [
+    "US President Donald Trump announced a 15% tariff on refined copper imports starting on January 1, 2027, which will increase to 30% a year later. [1] This development was reported regarding the additional tariffs on refined copper imports. [2]",
+    "A tariff is a duty imposed by a national government, customs territory, or supranational union on imported goods and is paid by the importer. [3] Protective tariffs serve as a form of foreign trade regulation to burden foreign products and encourage domestic industry. [3] Copper prices are volatile, reaching an all-time high above $11,000 per ton on the London Metal Exchange by May 2024. [4]",
+    "The global market for copper is heavily commodified and financialized. [4] Top exporters of raw copper include Zambia at $6.95 billion and Chile at $2.16 billion, while top importers are China at $6.13 billion and India at $2.05 billion. [4]",
+    "The official proclamation allows potential tariff relief for trade agreement partners, keeping these duties available as a negotiating lever. [2]",
+    "The US move is officially designed to enhance domestic production and secure national security interests regarding import dependence. [1] One risk is that such protective duties could invite international friction or retaliation similar to past historical trade disputes. [3] This suggests that unilateral import barriers may strain global supply chains rather than achieve stable economic recovery. [3][5]"
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "Economy",
+    "Government response",
+    "Critical analysis"
+   ],
+   "lb": [
+    "as reported, not checked",
+    "Wikipedia",
+    "Wikipedia",
+    "as reported, not checked",
+    "Wikipedia, as reported, not checked"
+   ],
+   "facts": [],
+   "mains": {
+    "q": "Examine the implications of unilateral import tariffs on global supply chains and domestic industrial protection.",
+    "points": [
+     "Tariffs are duties imposed on imports to regulate foreign trade and safeguard domestic industries. [3]",
+     "Unilateral protective measures can provoke international retaliation and put severe pressure on global supply chains. [3][5]",
+     "Proclamations may include relief provisions for trade partners to serve as negotiating levers. [2]",
+     "National security concerns and import dependence often drive nations to implement aggressive import duties. [1]"
+    ]
+   },
+   "mcq": {
+    "q": "When is the US tariff of 15% on imports of refined copper scheduled to take effect?",
+    "o": [
+     "January 1, 2025",
+     "January 1, 2026",
+     "January 1, 2027",
+     "May 1, 2028"
+    ],
+    "a": 2,
+    "why": "US President Donald Trump has imposed a 15% tariff on refined copper imports from January 1, 2027. [1]"
+   },
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "12",
+     "m": 15,
+     "g": "Start-ups: jobs, innovation and hurdles",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    },
+    {
+     "y": 2025,
+     "p": "gs3",
+     "no": "12",
+     "m": 15,
+     "g": "Production-linked incentives: reason and results",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-9.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "US to impose 15% tariff on imports of refined copper from January 1, 2027",
+     "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-to-impose-15-tariff-on-imports-of-refined-copper-from-january-1-2027/articleshow/137186571.cms",
+     "note": "The Economic Times, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Trump imposes additional tariffs on refined copper imports; India impact negligible",
+     "url": "https://www.thehindubusinessline.com/economy/trump-imposes-additional-tariffs-on-refined-copper-imports-india-impact-negligible/article71877191.ece",
+     "note": "BusinessLine, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 3,
+     "title": "Tariff",
+     "url": "https://en.wikipedia.org/wiki/Tariff",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Copper",
+     "url": "https://en.wikipedia.org/wiki/Copper",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 5,
+     "title": "Russian Customs Tariff",
+     "url": "https://en.wikipedia.org/wiki/Russian_Customs_Tariff",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs2",
+   "topic": "International relations",
+   "pt": "pre-6-0",
+   "head": "Tankers catch fire in Hormuz amid naval mine incidents",
+   "deck": "Recent maritime escalations in the Strait of Hormuz highlight critical challenges regarding navigational rights and international law. [1]",
+   "body": [
+    "The United States military stated that it had destroyed an Iranian sea drone suspected of attempting to lay mines in the strait on a Monday. [2] On August 30, the United States targeted military sites on Larak Island following Iran’s deployment of missiles to lay naval mines, and the Iranian Revolutionary Guard Corps retaliated by striking United States bases in Jordan. [1]",
+    "The United Nations Convention on the Law of the Sea establishes a legal framework for all marine and maritime activities, and 169 sovereign states and the European Union are parties to the convention as of October 2024. [3] The modern law of the sea derives largely from this convention, which has been effective since 1994 and is regarded as the constitution of the oceans. [4] The convention systemizes and codifies standards and principles of international maritime law based on centuries of maritime experience. [3]",
+    "The closure of the Strait of Hormuz is considered by some analysts to be a violation of international law. [1] Majid Rafizadeh stated that Iran is violating the United Nations Convention on the Law of the Sea, though Iran has signed but not ratified the treaty, meaning it does not apply to Iran under international law. [1] Just Security noted that the placement of sea mines in the strait by Iran violates the law of the sea and the Hague VIII convention. [1]"
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "International relations"
+   ],
+   "lb": [
+    "Wikipedia, as reported, not checked",
+    "Wikipedia",
+    "Wikipedia"
+   ],
+   "facts": [
+    "The United Nations Convention on the Law of the Sea has been effective since 1994. [4] As of October 2024, 169 sovereign states and the European Union are parties to UNCLOS. [3] On August 30, the United States targeted military sites on Larak Island. [1] A large oil tanker was immobilized on August 31 after striking two naval mines south of the Strait of Hormuz. [1] The United States military destroyed an Iranian sea drone suspected of attempting to lay mines. [2]"
+   ],
+   "mains": {
+    "q": "Discuss the legal framework governing maritime navigation in strategic waterways like the Strait of Hormuz and the implications of recent security escalations.",
+    "points": [
+     "UNCLOS provides the foundational legal framework for maritime activities and navigational rights globally. [3][4]",
+     "Unilateral placement of sea mines and closure of strategic straits raise complex questions regarding international law and state obligations. [1]",
+     "Non-ratification status of specific treaties by regional actors complicates enforcement mechanisms under international law. [1]",
+     "Geopolitical military actions and retaliatory strikes directly threaten global energy transit and maritime security. [1][2]"
+    ]
+   },
+   "mcq": {
+    "q": "Consider the following statements regarding the United Nations Convention on the Law of the Sea (UNCLOS): 1. It has been effective since 1994. 2. All sovereign states have ratified the convention. 3. It serves as a legal framework for marine activities.",
+    "o": [
+     "1 and 3 only",
+     "2 and 3 only",
+     "1 and 2 only",
+     "1, 2 and 3"
+    ],
+    "a": 0,
+    "why": "UNCLOS has been effective since 1994 and establishes a legal framework for marine activities, but not all sovereign states are parties or have ratified it. [3][4]"
+   },
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs2",
+     "no": "10",
+     "m": 10,
+     "g": "BRICS as a voice for the Global South",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-II-1.pdf"
+    },
+    {
+     "y": 2025,
+     "p": "gs2",
+     "no": "19",
+     "m": 15,
+     "g": "Energy security in foreign policy, and the Middle East",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-1-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "2026 Strait of Hormuz crisis",
+     "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 2,
+     "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+     "url": "https://www.thehindubusinessline.com/economy/logistics/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/article71875691.ece",
+     "note": "BusinessLine, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 3,
+     "title": "United Nations Convention on the Law of the Sea",
+     "url": "https://en.wikipedia.org/wiki/United_Nations_Convention_on_the_Law_of_the_Sea",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Law of the sea",
+     "url": "https://en.wikipedia.org/wiki/Law_of_the_sea",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  }
+ ],
+ "also": [
+  {
+   "t": "A test of transparency: on the Delimitation Commission",
+   "u": "https://www.thehindu.com/opinion/editorial/a-test-of-transparency-on-the-delimitation-commission/article71876716.ece",
+   "s": "The Hindu",
+   "k": "Federalism"
+  },
+  {
+   "t": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
+   "u": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
+   "s": "The Hindu",
+   "k": "Trade and industry"
+  },
+  {
+   "t": "Tamil Nadu Moves Supreme Court Against Madras High Court Quashing Backward Class Quota For Christian Communities",
+   "u": "https://www.livelaw.in/top-stories/tamil-nadu-moves-supreme-court-against-madras-high-court-quashing-backward-class-quota-for-christian-communities-564458",
+   "s": "LiveLaw",
+   "k": "Judiciary"
+  },
+  {
+   "t": "Year-End Review 2026 of the Department of Agriculture and Farmers’ Welfare, Ministry of Agriculture and Farmers’ Welfare",
+   "u": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357872",
+   "s": "PIB",
+   "k": "Agriculture and food"
+  },
+  {
+   "t": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
+   "u": "https://www.thehindu.com/business/Economy/no-penalty-in-trade-deal-with-us-if-india-doesnt-purchase-500-billion-worth-of-goods-commerce-ministry/article71872715.ece",
+   "s": "The Hindu",
+   "k": "Trade and industry"
+  },
+  {
+   "t": "What can hospitals teach artificial intelligence?",
+   "u": "https://www.thehindu.com/sci-tech/health/what-can-hospitals-teach-artificial-intelligence/article71864030.ece",
+   "s": "The Hindu",
+   "k": "Science and technology"
+  },
+  {
+   "t": "New RBI rules from January 1: Key changes for bank customers and borrowers",
+   "u": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
+   "s": "The Hindu",
+   "k": "Growth, inflation and banking"
+  },
+  {
+   "t": "Inadequate signals: on industrial production data for November 2026",
+   "u": "https://www.thehindu.com/opinion/editorial/inadequate-signals-on-industrial-production-data-for-november-2026/article71876735.ece",
+   "s": "The Hindu",
+   "k": "Trade and industry"
+  },
+  {
+   "t": "Is the China-US Trade War About to Restart?",
+   "u": "https://thediplomat.com/2026/12/is-the-china-us-trade-war-about-to-restart/",
+   "s": "The Diplomat",
+   "k": "Trade and industry"
+  },
+  {
+   "t": "Key rabi, zaid crops at stake as 413 Indian reservoirs are left with poor storage",
+   "u": "https://www.thehindubusinessline.com/economy/agri-business/key-rabi-zaid-crops-at-stake-as-413-indian-reservoirs-are-half-empty/article71869016.ece",
+   "s": "BusinessLine",
+   "k": "Agriculture and food"
+  },
+  {
+   "t": "India’s balance of payments set to turn surplus in FY27, says RBI",
+   "u": "https://www.thehindubusinessline.com/economy/indias-balance-of-payments-set-to-turn-surplus-in-fy27-says-rbi/article71875799.ece",
+   "s": "BusinessLine",
+   "k": "Growth, inflation and banking"
+  },
+  {
+   "t": "From monsoon shocks to shrinking farm share: How 2026 tested Indian agriculture and what must change in 2027",
+   "u": "https://www.thehindubusinessline.com/economy/agri-business/from-monsoon-shocks-to-shrinking-farm-share-how-2026-tested-indian-agriculture-and-what-must-change-in-2027/article71857211.ece",
+   "s": "BusinessLine",
+   "k": "Geography"
+  },
+  {
+   "t": "NHRC, India takes suo motu cognizance of the reported lodging of as many as 32 farmers under preventive custody for 11 days in Bathinda Jail, Punjab without being produced before the court",
+   "u": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357771",
+   "s": "PIB",
+   "k": "Agriculture and food"
+  },
+  {
+   "t": "China-US Relations in 2026: Surprises and the Status Quo",
+   "u": "https://thediplomat.com/2027/01/china-us-relations-in-2026-surprises-and-the-status-quo/",
+   "s": "The Diplomat",
+   "k": "India and its neighbourhood"
+  }
+ ],
+ "figures": [],
+ "check": {
+  "all": 196,
+  "cut": 16
+ },
+ "no": 3
+}
