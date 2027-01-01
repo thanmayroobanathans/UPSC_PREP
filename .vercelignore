@@ -1,0 +1,5 @@
+# Only the website is deployed; the bots run in GitHub Actions.
+.github
+bot
+tests
+README.md

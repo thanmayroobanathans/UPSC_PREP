@@ -402,7 +402,7 @@ V.paper = () => {
 };
 
 let PAPER = null; // written every morning by bot/daily.js in the GitHub copy
-if (location.hostname.endsWith('.github.io') || location.hostname === 'localhost') fetch('news/today.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items) && /^\d{4}-\d\d-\d\d$/.test(j.date) && gap(j.date, ymd()) < 3) { PAPER = j; stale = true } }).catch(() => { });
+if (/^(localhost|[\w-]+\.(github\.io|vercel\.app))$/.test(location.hostname)) fetch('news/today.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(j => { if (j && Array.isArray(j.items) && /^\d{4}-\d\d-\d\d$/.test(j.date) && gap(j.date, ymd()) < 3) { PAPER = j; stale = true } }).catch(() => { });
 const PSEL = v => ['gs1', 'gs2', 'gs3', 'gs4', 'essay', 'pre'].map(k => `<option value="${k}" ${v === k ? 'selected' : ''}>${label(k)}</option>`).join('');
 V.news = () => {
   const l = Object.entries(S.news.d).filter(([, n]) => U.nf === 'all' || n.p === U.nf).sort((a, b) => b[1].at - a[1].at), link = u => /^https:\/\//.test(u || '') ? ` <a href="${h(u)}" target="_blank" rel="noopener">Source</a>` : '';

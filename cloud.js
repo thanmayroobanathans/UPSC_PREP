@@ -2,7 +2,7 @@
    login (Google, through Firebase), storage (Firestore) and AI (Gemini, with the reader's own free key).
    On claude.ai it does nothing. */
 (() => {
-  if (!/^(localhost|[\w-]+\.github\.io)$/.test(location.hostname) || window.claude?.use) return;
+  if (!/^(localhost|[\w-]+\.(github\.io|vercel\.app))$/.test(location.hostname) || window.claude?.use) return;
   const SDK = 'https://www.gstatic.com/firebasejs/13.5.1/firebase-', KEY = 'air1:gemini', cfg = window.FIREBASE_CONFIG;
   const get = k => { try { return localStorage.getItem(k) || '' } catch { return '' } }, fail = code => Object.assign(new Error(code), { code });
 
