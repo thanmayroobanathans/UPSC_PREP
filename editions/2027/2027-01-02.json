@@ -1,0 +1,906 @@
+{
+ "date": "2027-01-02",
+ "by": "Google's Gemini",
+ "stories": [
+  {
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "pt": "pre-2-1",
+   "head": "HSBC Mutual Fund Projects Moderating Indian Growth and Easing Inflation by 2027",
+   "deck": "India's anticipated economic moderation highlights how central banks balance growth targets with inflation management. [1][2]",
+   "body": [
+    "HSBC Mutual Fund reported that India's economic growth is expected to moderate to approximately 7 per cent in 2027 as external pressures soften. [1] Inflation is anticipated to remain near 6 per cent initially before easing to between 4.5 per cent and 5 per cent by December 2027. [1] Additionally, HSBC expects the Reserve Bank to pause at a 6.25 per cent interest rate, while noting that another increase remains possible. [1]",
+    "Monetary Policy Committees operate in various jurisdictions, including India, Brazil, Pakistan, and the United Kingdom. [3] In macroeconomics, inflation targeting involves a central bank following an explicit medium-term inflation target announced to the public. [4] The underlying assumption is that maintaining price stability through inflation control is the best way monetary policy can support long-term economic growth. [4]",
+    "Fiscal consolidation is expected to continue, while the implementation of the Eighth Pay Commission could add further domestic dynamics. [1] Inflation targeting allows monetary policy to focus on domestic considerations and respond to domestic shocks, unlike fixed exchange-rate systems. [4] Better inflation control and stable economic growth help investors factor potential interest rate changes into their investment decisions. [4] Furthermore, anchored inflation expectations permit monetary authorities to cut policy interest rates countercyclically. [4]",
+    "Projections of moderating growth alongside easing inflation demonstrate the complex interplay between fiscal measures, such as potential pay commission implementations, and monetary policy stances. [1] One risk is that anticipated domestic policy changes could complicate the Reserve Bank's path toward interest rate stabilization. This suggests that central banks must carefully weigh external softening against internal fiscal expansions when pausing rate cycles."
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "Economy",
+    "Critical analysis"
+   ],
+   "lb": [
+    "as reported, not checked",
+    "Wikipedia",
+    "Wikipedia, as reported, not checked",
+    "AI analysis, partly sourced"
+   ],
+   "facts": [
+    "India's economic growth is seen moderating to around 7 per cent in 2027. [1]",
+    "Inflation may ease to 4.5 to 5 per cent by December 2027 according to HSBC. [1]",
+    "HSBC expects the Reserve Bank to pause at 6.25 per cent. [1]",
+    "Inflation targeting uses short-term interest rates as the main monetary instrument. [4]"
+   ],
+   "mains": null,
+   "mcq": null,
+   "past": [
+    {
+     "y": 2024,
+     "p": "gs3",
+     "no": "2",
+     "m": 10,
+     "g": "Persistent food inflation and the RBI's reach",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-1-1.pdf"
+    },
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "1",
+     "m": 10,
+     "g": "Digital rupee: how it works and progress so far",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "India's growth seen moderating to 7% in 2027, inflation may ease to 4.5-5% by December: HSBC MF",
+     "url": "https://economictimes.indiatimes.com/news/economy/finance/india-gdp-growth-may-moderate-to-7-in-2027-as-inflation-eases-to-455-by-december-hsbc-mutual-fund/articleshow/137215655.cms",
+     "note": "The Economic Times, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Monetary Policy Committee (United Kingdom)",
+     "url": "https://en.wikipedia.org/wiki/Monetary_Policy_Committee_(United_Kingdom)",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "Monetary Policy Committee",
+     "url": "https://en.wikipedia.org/wiki/Monetary_Policy_Committee",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Inflation targeting",
+     "url": "https://en.wikipedia.org/wiki/Inflation_targeting",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Trade and industry",
+   "pt": "pre-2-4",
+   "head": "Trump Raises US Auto Tariffs on Canada in Trade Escalation",
+   "deck": "Trump has escalated trade tensions by raising automotive tariffs on Canada, potentially disrupting the world's second-largest automotive sector. [1]",
+   "body": [
+    "President Trump raised United States automotive tariffs on Canada as part of a trade war escalation. [1] Experts warned that these levies could disrupt the automotive sector of North America, which is the second-largest in the world behind China. [1]",
+    "Prior to the Canada-United States Automotive Products Agreement, various tariffs were applied to vehicles, buses, trucks, tires, and auto parts moving between the two nations. [2] Under this historical agreement signed in January 1965 by Prime Minister Lester B. Pearson and President Lyndon B. Johnson, branch plants were built in Canada to produce single models for North America. [2] Consequently, vehicle exports from Canada to the United States grew from 7 percent in 1964 to 60 percent by 1968, while cars purchased in Canada made in the United States reached 40 percent by the same date. [2]"
+   ],
+   "sh": [
+    "What happened",
+    "Background"
+   ],
+   "lb": [
+    "as reported, not checked",
+    "Wikipedia"
+   ],
+   "facts": [
+    "The automotive sector in North America is the second-largest in the world behind China. [1]",
+    "The Canada-United States Automotive Products Agreement was signed in January 1965. [2]",
+    "By 1968, 60 percent of vehicles made in Canada were sent south of the border. [2]",
+    "Canada's total automotive trade deficit with the U.S. from 1965 to 1982 reached $12.1 billion. [2]",
+    "The United States raised its de minimis threshold for all countries to US$800 per person per day in 2016. [3]"
+   ],
+   "mains": {
+    "q": "Analyze the historical evolution of automotive trade agreements between Canada and the United States and their economic implications.",
+    "points": [
+     "Initial segregation of the automotive industry featured high tariffs on cross-border automotive parts and vehicles. [2]",
+     "The 1965 Auto Pact restructured manufacturing, leading to specialized branch plants and a surge in cross-border vehicle shipments by 1968. [2]",
+     "Bilateral automotive trade historically combined a surplus in assembled vehicles with a larger deficit in auto parts. [2]",
+     "Recent tariff escalations by President Trump threaten to disrupt the integrated North American automotive sector. [1]"
+    ]
+   },
+   "mcq": null,
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "12",
+     "m": 15,
+     "g": "Start-ups: jobs, innovation and hurdles",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    },
+    {
+     "y": 2025,
+     "p": "gs3",
+     "no": "12",
+     "m": 15,
+     "g": "Production-linked incentives: reason and results",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-9.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "note": "BBC, World",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Canada–United States Automotive Products Agreement",
+     "url": "https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_Automotive_Products_Agreement",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "United States–Mexico–Canada Agreement",
+     "url": "https://en.wikipedia.org/wiki/United_States%E2%80%93Mexico%E2%80%93Canada_Agreement",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Budget and taxation",
+   "pt": "pre-2-3",
+   "head": "December Gross GST Collections Surged 24 Percent to 2.16 Lakh Crore",
+   "deck": "Gross GST collections grew 24% to ₹2.16 lakh crore in December. [1]",
+   "body": [
+    "It was reported that gross GST collections grew 24% to ₹2.16 lakh crore in December. [1]",
+    "India adopted a dual GST model where taxation is administered by both the Union and state governments. [2] The GST Council is the governing body consisting of 33 members, including 2 members from the Government of India and 31 members from 28 states and 3 Union Territories with legislatures. [2]",
+    "Transactions made within a single state are levied with Central GST by the Central Government and State GST by the State governments. [2] For inter-state transactions and imported goods or services, an Integrated GST is levied by the Central Government. [2]",
+    "While some tax experts said that revenue from imports outpacing domestic revenue was a concern, others said that domestic revenue itself showcases economic strength. [1] The Revenue Neutral Rate is a single GST rate that generates exactly the same revenue as the pre-GST content taxes in a given base year. [2]",
+    "The divergence in expert opinions highlights the complex nature of measuring underlying economic health through indirect tax collections. This suggests that headline figures may mask underlying structural imbalances in trade and consumption. One risk is that over-reliance on import-driven revenue could expose public finances to external global shocks."
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "Governance",
+    "Economy",
+    "Critical analysis"
+   ],
+   "lb": [
+    "as reported, not checked",
+    "Wikipedia",
+    "Wikipedia",
+    "Wikipedia, as reported, not checked",
+    "AI analysis"
+   ],
+   "facts": [
+    "Gross GST collections grew 24% to ₹2.16 lakh crore in December. [1]",
+    "The GST Council consists of 33 members including 2 from the Government of India and 31 from states and union territories. [2]",
+    "The Revenue Neutral Rate formula is R divided by B. [2]",
+    "The suggested revenue-neutral rate by the committee headed by Chief Economic Advisor Arvind Subramanian was 15 to 15.5 percent. [2]",
+    "India adopted a dual GST model administered by both the Union and state governments. [2]"
+   ],
+   "mains": {
+    "q": "Examine the structural implications of dual GST administration and import-driven revenue trends on fiscal federalism in India.",
+    "points": [
+     "Dual GST model divides administration between the Union and state governments. [2]",
+     "Inter-state transactions and imports attract Integrated GST levied by the Central Government. [2]",
+     "Revenue from imports outpacing domestic revenue raises concerns among certain tax experts. [1]",
+     "Domestic revenue growth serves as a counter-indicator showcasing underlying economic strength. [1]"
+    ]
+   },
+   "mcq": {
+    "q": "Consider the following statements regarding the Goods and Services Tax in India: \n1. The GST Council consists of 33 members.\n2. Integrated GST is levied by state governments on inter-state transactions.\n3. GST is a consumption-based tax.",
+    "o": [
+     "1 and 3 only",
+     "2 and 3 only",
+     "1 and 2 only",
+     "1, 2 and 3"
+    ],
+    "a": 0,
+    "why": "The GST Council has 33 members. [2] Integrated GST is levied by the Central Government, not state governments. [2] GST is a consumption-based tax. [2]"
+   },
+   "past": [
+    {
+     "y": 2025,
+     "p": "gs3",
+     "no": "11",
+     "m": 15,
+     "g": "Fiscal Health Index for States",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-9.pdf"
+    },
+    {
+     "y": 2021,
+     "p": "gs3",
+     "no": "2",
+     "m": 10,
+     "g": "Capital and revenue budgets",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-3-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Gross GST collections grew 24% to ₹2.16 lakh crore in December",
+     "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
+     "note": "The Hindu, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Goods and Services Tax (India)",
+     "url": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs2",
+   "topic": "International relations",
+   "pt": "pre-6-0",
+   "head": "United States and Israel Launch Fresh Strikes on Iran",
+   "deck": "New military operations escalate regional tensions while diplomatic negotiations remain delicate. [1][2]",
+   "body": [
+    "Fresh military strikes were launched by the United States and Israel against Iran. [1] The extent of these apparent strikes and their specific targets were not immediately clear. [1] Furthermore, the United States conducted military operations in southern Iran targeting missile launch sites and boats in the Strait of Hormuz. [2] CENTCOM described these actions as defensive strikes in response to perceived maritime threats during ongoing ceasefire conditions and continued negotiations. [2]",
+    "Antagonism between the nations has been explained in part by an incompatibility of social values, resistance to American hegemony, and United States support for Israel. [3] Armed groups are committed primarily to countering the influence of the United States and Israel in West Asia. [3] On June 12, 2025, the IAEA declared Iran in breach of its non-proliferation obligations. [2] Large-scale strikes were launched by the United States and Israel on February 28, 2026, which included the assassination of Khamenei and Ali Larijani. [2] A temporary two-week ceasefire was announced on April 7, 2026, and reports on May 24, 2026, indicated that the nations were nearing a broader peace agreement. [2]",
+    "American relations with Asia have tended to be based on a hub and spoke model instead of multilateral relations, using bilateral relationships where states coordinate with the United States. [4] In 2011, Defense Secretary Robert M. Gates stated that the United States must serve as the indispensable nation for building multilateral cooperation. [4] Meanwhile, the United States military buildup in the Middle East continued alongside these diplomatic and conflict developments. [2]",
+    "The recurrence of military strikes during active diplomatic engagements demonstrates the fragility of temporary ceasefires in West Asia. This suggests that tactical military imperatives can easily derail broader peace agreements. One risk is that defensive posturing by central commands may permanently undermine ongoing negotiations.",
+    "The tension between bilateral security models and regional stability remains a core structural challenge."
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "International relations",
+    "Critical analysis",
+    ""
+   ],
+   "lb": [
+    "Wikipedia, as reported, not checked",
+    "Wikipedia",
+    "Wikipedia",
+    "AI analysis",
+    ""
+   ],
+   "facts": [
+    "What was reported about the U.S. and Israel launching fresh strikes on Iran? [1]",
+    "When did the IAEA declare Iran in breach of its non-proliferation obligations? [2]",
+    "When did the United States and Israel launch large-scale strikes marking the start of the 2026 Iran war? [2]",
+    "When did Iran and the United States announce a temporary two-week ceasefire? [2]",
+    "What targets were hit by U.S. military operations in southern Iran on May 25, 2026? [2]"
+   ],
+   "mains": {
+    "q": "Examine the drivers of persistent geopolitical friction between the United States and Iran and its implications for regional security.",
+    "points": [
+     "Socio-political tensions are fueled by an incompatibility of social values, resistance to American hegemony, and United States support for Israel. [3]",
+     "Diplomatic efforts, including negotiations and temporary ceasefires, frequently face disruption from military escalations and targeted strikes. [2]",
+     "Ongoing military operations in critical maritime chokepoints like the Strait of Hormuz exacerbate regional instability. [2]"
+    ]
+   },
+   "mcq": {
+    "q": "When did the IAEA declare Iran in breach of its non-proliferation obligations according to the text?",
+    "o": [
+     "June 12, 2025",
+     "February 28, 2026",
+     "April 7, 2026",
+     "May 25, 2026"
+    ],
+    "a": 0,
+    "why": "The IAEA declared Iran in breach of its non-proliferation obligations on June 12. [2]"
+   },
+   "past": [
+    {
+     "y": 2025,
+     "p": "gs2",
+     "no": "19",
+     "m": 15,
+     "g": "Energy security in foreign policy, and the Middle East",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-1-1.pdf"
+    },
+    {
+     "y": 2026,
+     "p": "gs2",
+     "no": "9",
+     "m": 10,
+     "g": "IPMDA, SAGAR and the Quad's Indo-Pacific aims",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-II-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "U.S., Israel launch fresh strikes on Iran",
+     "url": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+     "note": "The Hindu, World",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "2025–2026 Iran–United States negotiations",
+     "url": "https://en.wikipedia.org/wiki/2025%E2%80%932026_Iran%E2%80%93United_States_negotiations",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "Iran–United States relations",
+     "url": "https://en.wikipedia.org/wiki/Iran%E2%80%93United_States_relations",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "Foreign policy of the United States",
+     "url": "https://en.wikipedia.org/wiki/Foreign_policy_of_the_United_States",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ],
+   "official": "The second check by the AI could not run on this article, so open its sources before you rely on it."
+  },
+  {
+   "paper": "gs3",
+   "topic": "Trade and industry",
+   "pt": "pre-2-4",
+   "head": "India Slashes Duties on UK Liquor Under Trade Deal",
+   "deck": "The move marks the implementation of the second tranche of concessions under the India-UK Comprehensive Economic and Trade Agreement. [1][2]",
+   "body": [
+    "The notification carrying the subject line regarding the second tranche of concessions under the India-UK Comprehensive Economic and Trade Agreement was issued on December 30. [1]",
+    "It replaces three tariff tables covering general goods, alcoholic beverages, and automobiles. [1]",
+    "It was reported that imported Scotch whisky, vodka, and gin would cost less as India slashes duties on UK liquor. [1]",
+    "In July 2025, India and the United Kingdom signed the India-United Kingdom Comprehensive Economic and Trade Agreement during Prime Minister Narendra Modi's visit to London. [2]",
+    "The pact aims to double bilateral trade to US$120 billion by 2030 by eliminating tariffs on key goods such as Indian textiles and British automobiles and whisky. [2]",
+    "Free trade agreements determine tariffs and duties that countries impose on imports and exports with the goal of reducing or eliminating trade barriers. [3]",
+    "The agreement also covers services, innovation, government procurement, and intellectual property rights. [2]",
+    "Additionally, both countries concluded a Double Contribution Convention Agreement, easing social security obligations for Indian professionals in the UK. [2]",
+    "Such trade pacts usually center on preferential tariff treatment and include clauses on trade facilitation, investment, and technical standards. [3]",
+    "The bilateral trade pact signifies a major step forward in strengthening economic and strategic ties between the two democracies. [2]",
+    "This development indicates a systematic reduction of historical trade barriers through structured bilateral negotiations.",
+    "One risk is that domestic producers may face intense competition from cheaper imported alcoholic beverages."
+   ],
+   "sh": [
+    "What happened",
+    "",
+    "",
+    "Background",
+    "",
+    "",
+    "Economy",
+    "",
+    "",
+    "Critical analysis",
+    "",
+    ""
+   ],
+   "lb": [
+    "as reported, not checked",
+    "",
+    "",
+    "Wikipedia",
+    "",
+    "",
+    "Wikipedia",
+    "",
+    "",
+    "AI analysis, partly sourced",
+    "",
+    ""
+   ],
+   "facts": [
+    "The India-UK Comprehensive Economic and Trade Agreement was signed in July 2025. [2]",
+    "The trade deal aims to double bilateral trade to US$120 billion by 2030. [2]",
+    "The December 30 notification implemented the second tranche of concessions under the trade pact. [1]",
+    "The notification replaces three tariff tables covering general goods, alcoholic beverages, and automobiles. [1]",
+    "Both countries concluded a Double Contribution Convention Agreement to ease social security obligations for Indian professionals in the UK. [2]"
+   ],
+   "mains": {
+    "q": "Discuss the significance of the India-United Kingdom Comprehensive Economic and Trade Agreement in reshaping bilateral economic relations and trade dynamics.",
+    "points": [
+     "The agreement aims to double bilateral trade to US$120 billion by 2030. [2]",
+     "It eliminates tariffs on key goods including Indian textiles, British automobiles, and whisky. [2]",
+     "The pact covers services, innovation, government procurement, and intellectual property rights. [2]",
+     "A Double Contribution Convention Agreement was concluded to ease social security obligations for Indian professionals. [2]",
+     "The second tranche of concessions was implemented through a notification issued on December 30. [1]"
+    ]
+   },
+   "mcq": {
+    "q": "When was the India-United Kingdom Comprehensive Economic and Trade Agreement signed?",
+    "o": [
+     "July 2025",
+     "December 2025",
+     "2030",
+     "2021"
+    ],
+    "a": 0,
+    "why": "The agreement was signed in July 2025 during Prime Minister Narendra Modi's visit to London. [2]"
+   },
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs3",
+     "no": "12",
+     "m": 15,
+     "g": "Start-ups: jobs, innovation and hurdles",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf"
+    },
+    {
+     "y": 2025,
+     "p": "gs3",
+     "no": "12",
+     "m": 15,
+     "g": "Production-linked incentives: reason and results",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-9.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Imported Scotch whisky, vodka, & gin to cost less? India slashes duties on UK liquor as Phase 2 of trade deal kicks in",
+     "url": "https://www.livemint.com/economy/imported-scotch-whisky-vodka-gin-to-cost-less-india-slashes-duties-on-uk-liquor-as-phase-2-of-trade-deal-kicks-in-11798823831043.html",
+     "note": "Mint, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "India–United Kingdom relations",
+     "url": "https://en.wikipedia.org/wiki/India%E2%80%93United_Kingdom_relations",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "Free trade agreement",
+     "url": "https://en.wikipedia.org/wiki/Free_trade_agreement",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs2",
+   "topic": "India and its neighbourhood",
+   "pt": "pre-6-1",
+   "head": "China's 2027 Posture and Shifting Dynamics in India-China Relations",
+   "deck": "China's strategic ambitions and regional posture leave India little room for complacency or strategic ambiguity. [1]",
+   "body": [
+    "It was reported that China's posture in 2027 involves composure and calculation. [1] Beijing's ambitions give India little room for complacency or strategic ambiguity according to the report. [1]",
+    "Geopolitics studies the effects of Earth's geography on politics and international relations using geographical variables such as area studies, climate, topography, demography, natural resources, and applied science. [2] China created the Belt and Road Initiative as a geostrategic effort to take a larger role in global affairs and undermine American hegemony, while also co-founding the Asian Infrastructure Investment Bank and New Development Bank to compete with the World Bank and the International Monetary Fund. [2] Russia adopted a Eurasianist foreign policy in 2023 seeking a Greater Eurasian Partnership through close relations with China, India, Islamic world countries, and the rest of the Global South. [3]",
+    "India has strengthened its Look East Policy, transforming it into the Act East Policy under the Modi administration with an increased focus on infrastructure projects like the Agartala-Akhaura Rail Project and the Asian Trilateral Highway. [4] As India strengthens security ties with the United States and leads the Global South, tensions with China persist due to Beijing's engagement with India's neighbors and growing military cooperation with Pakistan. [4] Sino-Indian relations seek a delicate balance between pragmatic economic interests and escalating geopolitical tensions. [4] China's India policy is shaped by competition with the United States and structural issues arising from China's attempts to keep India at arm's length in the Indo-Pacific. [4] Furthermore, India seeks a multipolar order where India is a main pole, whereas China seeks a single pole of which India is not a pole. [4]",
+    "The structural divergence in Asian regional order preferences between India and China points to enduring friction. One risk is that deepening Sino-Pakistan military ties combined with Indo-Pacific maneuvering will permanently constrain diplomatic trust. This suggests that mere economic pragmatism cannot indefinitely buffer against core geopolitical contradictions.",
+    "This suggests that proactive minilateralism can effectively offset asymmetrical pressures from northern land borders. One risk is over-reliance on external security alignments without concurrently shoring up indigenous capabilities.",
+    "India must balance deterrence with diplomatic engagement to prevent localized flashpoints from escalating into broader regional conflict."
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "International relations",
+    "Critical analysis",
+    "Way forward",
+    ""
+   ],
+   "lb": [
+    "as reported, not checked",
+    "Wikipedia",
+    "Wikipedia",
+    "AI analysis",
+    "AI analysis",
+    ""
+   ],
+   "facts": [
+    "China created the Belt and Road Initiative to take a larger role in global affairs and undermine American hegemony. [2]",
+    "Russia adopted a Eurasianist and anti-Western foreign policy document approved by Vladimir Putin in 2023. [3]",
+    "India transformed its Look East Policy into the Act East Policy under the Modi administration. [4]",
+    "China co-founded the Asian Infrastructure Investment Bank and New Development Bank to compete with the World Bank and International Monetary Fund. [2]",
+    "India seeks a multipolar order in Asia while China seeks a single pole without India as a main pole. [4]"
+   ],
+   "mains": {
+    "q": "Examine the structural challenges and geopolitical factors shaping India-China relations in the context of evolving Indo-Pacific dynamics.",
+    "points": [
+     "Structural discord stems from China attempting to keep India at arm's length in the Indo-Pacific region. [4]",
+     "India desires a multipolar regional order with itself as a main pole, while China desires a single pole without India. [4]",
+     "China's engagement with India's neighbors and military cooperation with Pakistan strain the geopolitical landscape. [4]",
+     "India has responded by strengthening security ties with the United States, leading the Global South, and advancing the Act East Policy. [4]",
+     "Sino-Indian relations must delicately balance pragmatic economic interests and escalating geopolitical tensions. [4]"
+    ]
+   },
+   "mcq": {
+    "q": "Which of the following statements regarding the geopolitical strategies of India and China are correct? \n1. India seeks a multipolar order in Asia with itself as one of the main poles. \n2. China seeks a single-pole regional order in which India is not a pole. \n3. China co-founded the Asian Infrastructure Investment Bank to complement the World Bank.",
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": 0,
+    "why": "Statements 1 and 2 are supported because India seeks a multipolar order and China seeks a single pole without India. [4] Statement 3 is incorrect because China co-founded the Asian Infrastructure Investment Bank to compete with, not complement, the World Bank. [2]"
+   },
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs2",
+     "no": "20",
+     "m": 15,
+     "g": "China's Belt and Road in South Asia: meaning for India",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-II-1.pdf"
+    },
+    {
+     "y": 2025,
+     "p": "gs2",
+     "no": "19",
+     "m": 15,
+     "g": "Energy security in foreign policy, and the Middle East",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-1-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Composure and calculation, China’s posture in 2027",
+     "url": "https://www.thehindu.com/opinion/lead/composure-and-calculation-chinas-posture-in-2027/article71881039.ece",
+     "note": "The Hindu, Lead",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Geopolitics",
+     "url": "https://en.wikipedia.org/wiki/Geopolitics",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "Foundations of Geopolitics",
+     "url": "https://en.wikipedia.org/wiki/Foundations_of_Geopolitics",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 4,
+     "title": "China–India relations",
+     "url": "https://en.wikipedia.org/wiki/China%E2%80%93India_relations",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ]
+  },
+  {
+   "paper": "gs3",
+   "topic": "Growth, inflation and banking",
+   "pt": "pre-2-1",
+   "head": "RBI to Issue New ₹10 and ₹20 Banknotes",
+   "deck": "The Reserve Bank of India is issuing ₹10 and ₹20 banknotes with enhanced security features to improve durability. [1]",
+   "body": [
+    "The Reserve Bank of India is set to issue ₹10 and ₹20 denomination notes featuring enhanced security enhancements. [1] Besides the improved security measures, these new currency notes will be slightly thicker to increase durability. [1] It was reported that the RBI is issuing these specific denomination notes. [1]",
+    "Coins are minted by and ₹1 notes are issued by the Government of India, while the RBI acts as its agent for coin distribution and handling. [2] Furthermore, the RBI works to prevent counterfeiting by regularly upgrading currency security features. [2] Old series ₹1,000 and ₹500 notes were banned on 8 November 2016, and new ₹500 and ₹2,000 notes were issued on that date, though ₹2,000 banknotes were discontinued on 19 May 2023. [2]",
+    "The basic functions of the reserve bank include regulating the issue of bank notes and keeping reserves to secure monetary stability in India. [2] The primary objective of the monetary policy is to maintain price stability while keeping in mind the objective of growth. [2] India recorded a GDP growth of 7.8% in 2025 according to World Bank figures. [3]",
+    "Regularly updating currency denominations with stronger security elements helps central banks combat illicit counterfeiting risks effectively. [2] One risk is that frequent currency modifications can create short-term logistical challenges for automated cash-handling systems and public acceptance. Another concern is that while physical security upgrades deter basic forgery, digital and systemic fraud vectors require entirely different regulatory interventions."
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "Economy",
+    "Critical analysis"
+   ],
+   "lb": [
+    "as reported, not checked",
+    "Wikipedia",
+    "World Bank data, Wikipedia",
+    "AI analysis, partly sourced"
+   ],
+   "facts": [
+    "The RBI is authorized to issue currency notes with face values of up to ₹10,000. [2]",
+    "Old series of ₹1,000 and ₹500 notes were banned on 8 November 2016. [2]",
+    "The Reserve Bank of India announced the discontinuation of ₹2,000 banknotes on 19 May 2023. [2]",
+    "India recorded a GDP growth of 7.8% in 2025 according to the World Bank. [3]",
+    "Coins are minted by and ₹1 notes are issued by the Government of India. [2]"
+   ],
+   "mains": {
+    "q": "Discuss the role of central bank currency management in maintaining monetary stability and preventing counterfeiting in India.",
+    "points": [
+     "The RBI regulates the issue of bank notes and keeps reserves to secure monetary stability. [2]",
+     "The central bank regularly upgrades security features of currency to prevent counterfeiting. [2]",
+     "The RBI operates the currency and credit system of the country to its advantage. [2]",
+     "Monetary policy aims to maintain price stability while keeping in mind the objective of growth. [2]"
+    ]
+   },
+   "mcq": {
+    "q": "Consider the following statements regarding Indian currency management: \n1. The RBI is authorized to issue currency notes up to a face value of ₹10,000.\n2. ₹1 notes are issued directly by the Government of India.\n3. The ₹2,000 denomination banknotes were discontinued on 19 May 2023.",
+    "o": [
+     "1 and 2 only",
+     "2 and 3 only",
+     "1 and 3 only",
+     "1, 2 and 3"
+    ],
+    "a": 3,
+    "why": "All statements are correct as the RBI can issue notes up to ₹10,000, ₹1 notes are issued by the Government of India, and ₹2,000 notes were discontinued on 19 May 2023. [2]"
+   },
+   "past": [
+    {
+     "y": 2025,
+     "p": "gs3",
+     "no": "2",
+     "m": 10,
+     "g": "India's economy in a protectionist world",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-9.pdf"
+    },
+    {
+     "y": 2024,
+     "p": "gs3",
+     "no": "2",
+     "m": 10,
+     "g": "Persistent food inflation and the RBI's reach",
+     "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-1-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "RBI to issue ₹10 and ₹20 denomination notes with enhanced security features",
+     "url": "https://www.thehindu.com/business/Economy/rbi-to-issue-10-and-20-denomination-notes-with-enhanced-security-features/article71879918.ece",
+     "note": "The Hindu, Economy",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Reserve Bank of India",
+     "url": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "GDP growth, India",
+     "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=IN",
+     "note": "World Bank, 2025",
+     "kind": "Figure"
+    }
+   ]
+  },
+  {
+   "paper": "gs2",
+   "topic": "Parliament and legislatures",
+   "pt": "pre-1-3",
+   "head": "Parliamentary Committee Urges New Law For Women Online Safety",
+   "deck": "A parliamentary committee has recommended a new legislation to plug enforcement gaps regarding women and children online safety. [1]",
+   "body": [
+    "A parliamentary committee asked the government to consider a new law for the online safety of women. [1] Present cybercrimes impacting women and children are dealt with through different laws, which leads to procedural delays and enforcement gaps. [1]",
+    "Legislative measures against cyberbullying and digital harassment exist in other jurisdictions, such as Singapore which enacted the Protection from Harassment Act in 2014. [2] In the United States, at least 45 states have passed laws against digital harassment, and federal legislation was proposed in June 2008 by Representative Linda Sanchez and Representative Kenny Hulshof. [3] Meanwhile, the United Kingdom does not have specific anti-bullying legislation but uses the Protection From Harassment Act. [3] Furthermore, UK ministers planned to add criminal offences to their proposed Online Safety Bill in early February 2022. [3]",
+    "Existing statutory frameworks often handle cyber offences through scattered provisions, creating friction in enforcement. [1] Relying on fragmented legislation risks leaving procedural vulnerabilities that target vulnerable demographics. [1] Consolidation under a singular statute may streamline judicial response and strengthen deterrence."
+   ],
+   "sh": [
+    "What happened",
+    "Background",
+    "Critical analysis"
+   ],
+   "lb": [
+    "as reported, not checked",
+    "Wikipedia",
+    "AI analysis, partly sourced"
+   ],
+   "facts": [
+    "A parliamentary committee asked the government to consider a new law for women's online safety. [1]",
+    "The Protection from Harassment Act was enacted by the Parliament of Singapore in 2014. [2]",
+    "At least 45 United States states have passed laws against digital harassment. [3]",
+    "Representative Linda Sanchez and Representative Kenny Hulshof proposed a federal cyberbullying law in June 2008. [3]",
+    "UK ministers planned additions to their proposed Online Safety Bill in early February 2022. [3]"
+   ],
+   "mains": {
+    "q": "Examine the need for a dedicated legal framework to address cybercrimes and online safety issues affecting women and children.",
+    "points": [
+     "Current cybercrimes impacting women and children are addressed through different laws. [1]",
+     "Fragmented laws result in procedural delays and enforcement gaps. [1]",
+     "Dedicated statutes in other countries criminalize harassment and online bullying explicitly. [2]",
+     "Consolidated legal provisions can help eliminate overlapping jurisdictions and delays. [1]"
+    ]
+   },
+   "mcq": {
+    "q": "Which statute was passed by the Parliament of Singapore in 2014 to criminalise harassment and cyberbullying?",
+    "o": [
+     "Online Safety Bill",
+     "Protection from Harassment Act",
+     "Protection From Harassment Act 1997",
+     "Cyber Safety Ordinance"
+    ],
+    "a": 1,
+    "why": "The Protection from Harassment Act 2014 is a statute of the Parliament of Singapore that criminalises harassment, stalking, and cyberbullying. [2]"
+   },
+   "past": [
+    {
+     "y": 2026,
+     "p": "gs2",
+     "no": "2",
+     "m": 10,
+     "g": "Women's reservation: from local bodies to Parliament",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-II-1.pdf"
+    },
+    {
+     "y": 2026,
+     "p": "gs2",
+     "no": "3",
+     "m": 10,
+     "g": "Speaker's neutrality under the anti-defection law",
+     "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-II-1.pdf"
+    }
+   ],
+   "src": [
+    {
+     "n": 1,
+     "title": "Parliamentary committee asks govt. to consider new law for women’s online safety",
+     "url": "https://www.thehindu.com/news/national/parliamentary-committee-asks-govt-to-consider-new-law-for-womens-online-safety/article71880369.ece",
+     "note": "The Hindu, Science",
+     "kind": "Report"
+    },
+    {
+     "n": 2,
+     "title": "Protection from Harassment Act (Singapore)",
+     "url": "https://en.wikipedia.org/wiki/Protection_from_Harassment_Act_(Singapore)",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    },
+    {
+     "n": 3,
+     "title": "Cyberbullying",
+     "url": "https://en.wikipedia.org/wiki/Cyberbullying",
+     "note": "Wikipedia",
+     "kind": "Wikipedia"
+    }
+   ],
+   "official": "The second check by the AI could not run on this article, so open its sources before you rely on it."
+  }
+ ],
+ "also": [
+  {
+   "t": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+   "u": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
+   "s": "The Hindu",
+   "k": "Agriculture and food"
+  },
+  {
+   "t": "Telangana targets alternative crops on 10 lakh acres this rabi",
+   "u": "https://www.thehindubusinessline.com/economy/agri-business/telangana-targets-alternative-crops-on-10-lakh-acres-this-rabi/article71880448.ece",
+   "s": "BusinessLine",
+   "k": "Agriculture and food"
+  },
+  {
+   "t": "Jaishankar’s West Asia visit being worked out: MEA",
+   "u": "https://www.thehindubusinessline.com/economy/jaishankars-west-asia-visit-being-worked-out-mea/article71880386.ece",
+   "s": "BusinessLine",
+   "k": "International relations"
+  },
+  {
+   "t": "Budget FY28 may skip broad tariff overhaul, stick to input duty cuts",
+   "u": "https://www.thehindubusinessline.com/economy/budget-fy28-may-skip-broad-tariff-overhaul-stick-to-input-duty-cuts/article71879473.ece",
+   "s": "BusinessLine",
+   "k": "Trade and industry"
+  },
+  {
+   "t": "New RBI rules from January 1: Key changes for bank customers and borrowers",
+   "u": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
+   "s": "The Hindu",
+   "k": "Growth, inflation and banking"
+  },
+  {
+   "t": "USTR Greer lists trade deal with India among concrete wins in 2026",
+   "u": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece",
+   "s": "The Hindu",
+   "k": "Trade and industry"
+  },
+  {
+   "t": "RBI asks regional offices to explore restructuring agri-gold loans in drought-hit States",
+   "u": "https://www.thehindubusinessline.com/money-and-banking/rbi-asks-regional-offices-to-explore-restructuring-agri-gold-loans-in-drought-hit-states/article71879961.ece",
+   "s": "BusinessLine",
+   "k": "Growth, inflation and banking"
+  },
+  {
+   "t": "100 Important Supreme Court Judgments Of 2026 | Part 2",
+   "u": "https://www.livelaw.in/videos/supreme-court-constitutional-law-waqf-article-19-law-legal-news-clat-judiciary-upsc-news-india-2026-recap-564536",
+   "s": "LiveLaw",
+   "k": "Judiciary"
+  },
+  {
+   "t": "WHO says household contact of MERS patient in China tests positive",
+   "u": "https://www.thehindu.com/sci-tech/health/who-says-household-contact-of-mers-patient-in-china-tests-positive/article71879701.ece",
+   "s": "The Hindu",
+   "k": "India and its neighbourhood"
+  },
+  {
+   "t": "ISRO invites proposals to study data from XPoSat mission",
+   "u": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece",
+   "s": "The Hindu",
+   "k": "Science and technology"
+  },
+  {
+   "t": "CAZRI’s climate-resilient moth bean varieties beat 38-day dry spell in Thar Desert",
+   "u": "https://www.thehindubusinessline.com/economy/agri-business/cazris-climate-resilient-moth-bean-varieties-beat-38-day-dry-spell-in-thar-desert/article71879374.ece",
+   "s": "BusinessLine",
+   "k": "Environment and climate"
+  },
+  {
+   "t": "Heat alert: Keralam disaster management authority cautions public as temperatures set to rise",
+   "u": "https://www.thehindu.com/news/national/kerala/heat-alert-keralam-disaster-management-authority-cautions-public-as-temperatures-set-to-rise/article71875807.ece",
+   "s": "The Hindu",
+   "k": "Disaster management"
+  },
+  {
+   "t": "India's FY27 fiscal deficit may overshoot budget target by 0.3% of GDP: Report",
+   "u": "https://www.thehindubusinessline.com/economy/indias-fy27-fiscal-deficit-may-overshoot-budget-target-by-03-of-gdp-report/article71879008.ece",
+   "s": "BusinessLine",
+   "k": "Budget and taxation"
+  },
+  {
+   "t": "428 Scheduled Caste Youth Enrolled in Skill Development Training Programmes in Kerala through NSFDC during the Last Five Financial Years",
+   "u": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358303",
+   "s": "PIB",
+   "k": "Welfare and vulnerable sections"
+  }
+ ],
+ "figures": [
+  {
+   "name": "Government education spending, share of GDP",
+   "show": "4.2%",
+   "year": "2023",
+   "url": "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS?locations=IN"
+  },
+  {
+   "name": "Adult literacy",
+   "show": "78.2%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=IN"
+  },
+  {
+   "name": "People living in towns and cities",
+   "show": "35.7%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS?locations=IN"
+  },
+  {
+   "name": "Forest area, share of land",
+   "show": "24.4%",
+   "year": "2024",
+   "url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=IN"
+  },
+  {
+   "name": "Renewables, share of final energy use",
+   "show": "34.9%",
+   "year": "2021",
+   "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=IN"
+  },
+  {
+   "name": "Fine dust (PM2.5) people breathe",
+   "show": "54.1 µg/m³",
+   "year": "2023",
+   "url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3?locations=IN"
+  },
+  {
+   "name": "People using the internet",
+   "show": "70%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=IN"
+  },
+  {
+   "name": "Women in the Lok Sabha",
+   "show": "13.8%",
+   "year": "2025",
+   "url": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS?locations=IN"
+  }
+ ],
+ "check": {
+  "all": 188,
+  "cut": 10
+ },
+ "no": 4
+}
