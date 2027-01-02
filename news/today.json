@@ -1,12 +1,30 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "items": [
   {
-   "title": "India’s inflation rises to 6.17% in November, stays above RBI’s comfort zone",
-   "url": "https://www.thehindubusinessline.com/economy/indias-inflation-rises-to-617-in-november-stays-above-rbis-comfort-zone/article71875197.ece",
-   "source": "BusinessLine, Economy",
+   "title": "India's growth seen moderating to 7% in 2027, inflation may ease to 4.5-5% by December: HSBC MF",
+   "url": "https://economictimes.indiatimes.com/news/economy/finance/india-gdp-growth-may-moderate-to-7-in-2027-as-inflation-eases-to-455-by-december-hsbc-mutual-fund/articleshow/137215655.cms",
+   "source": "The Economic Times, Economy",
    "paper": "gs3",
    "topic": "Growth, inflation and banking",
+   "also": [
+    "BusinessLine"
+   ]
+  },
+  {
+   "title": "Composure and calculation, China’s posture in 2027",
+   "url": "https://www.thehindu.com/opinion/lead/composure-and-calculation-chinas-posture-in-2027/article71881039.ece",
+   "source": "The Hindu, Lead",
+   "paper": "gs2",
+   "topic": "India and its neighbourhood",
+   "also": []
+  },
+  {
+   "title": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
+   "source": "The Hindu",
+   "paper": "gs3",
+   "topic": "Agriculture and food",
    "also": []
   },
   {
@@ -15,81 +33,61 @@
    "source": "BBC, World",
    "paper": "gs3",
    "topic": "Trade and industry",
+   "also": []
+  },
+  {
+   "title": "U.S., Israel launch fresh strikes on Iran",
+   "url": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+   "source": "The Hindu, World",
+   "paper": "gs2",
+   "topic": "International relations",
    "also": [
     "The Wall Street Journal"
    ]
   },
   {
-   "title": "Centre appoints Chief Justices to five High Courts",
-   "url": "https://www.thehindu.com/news/national/centre-appoints-chief-justices-to-five-high-courts/article71876954.ece",
-   "source": "The Hindu",
-   "paper": "gs2",
-   "topic": "Judiciary",
-   "also": [
-    "LiveLaw"
-   ]
+   "title": "Imported Scotch whisky, vodka, & gin to cost less? India slashes duties on UK liquor as Phase 2 of trade deal kicks in",
+   "url": "https://www.livemint.com/economy/imported-scotch-whisky-vodka-gin-to-cost-less-india-slashes-duties-on-uk-liquor-as-phase-2-of-trade-deal-kicks-in-11798823831043.html",
+   "source": "Mint, Economy",
+   "paper": "gs3",
+   "topic": "Trade and industry",
+   "also": []
   },
   {
-   "title": "Farmers shift to best suited crops amid water scarcity",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/farmers-shift-to-best-suited-crops-amid-water-scarcity/article71865297.ece",
+   "title": "Telangana targets alternative crops on 10 lakh acres this rabi",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/telangana-targets-alternative-crops-on-10-lakh-acres-this-rabi/article71880448.ece",
    "source": "BusinessLine, Economy",
    "paper": "gs3",
    "topic": "Agriculture and food",
    "also": []
   },
   {
-   "title": "A test of transparency: on the Delimitation Commission",
-   "url": "https://www.thehindu.com/opinion/editorial/a-test-of-transparency-on-the-delimitation-commission/article71876716.ece",
-   "source": "The Hindu, Editorial",
+   "title": "Jaishankar’s West Asia visit being worked out: MEA",
+   "url": "https://www.thehindubusinessline.com/economy/jaishankars-west-asia-visit-being-worked-out-mea/article71880386.ece",
+   "source": "BusinessLine, Economy",
    "paper": "gs2",
-   "topic": "Federalism",
+   "topic": "International relations",
    "also": []
   },
   {
-   "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
-   "url": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
-   "source": "The Hindu, Economy",
-   "paper": "gs3",
-   "topic": "Trade and industry",
+   "title": "Parliamentary committee asks govt. to consider new law for women’s online safety",
+   "url": "https://www.thehindu.com/news/national/parliamentary-committee-asks-govt-to-consider-new-law-for-womens-online-safety/article71880369.ece",
+   "source": "The Hindu, Science",
+   "paper": "gs2",
+   "topic": "Parliament and legislatures",
    "also": []
   },
   {
-   "title": "Tamil Nadu Moves Supreme Court Against Madras High Court Quashing Backward Class Quota For Christian Communities",
-   "url": "https://www.livelaw.in/top-stories/tamil-nadu-moves-supreme-court-against-madras-high-court-quashing-backward-class-quota-for-christian-communities-564458",
+   "title": "100 Important Supreme Court Judgments Of 2026 | Part 2",
+   "url": "https://www.livelaw.in/videos/supreme-court-constitutional-law-waqf-article-19-law-legal-news-clat-judiciary-upsc-news-india-2026-recap-564536",
    "source": "LiveLaw",
    "paper": "gs2",
    "topic": "Judiciary",
    "also": []
   },
   {
-   "title": "Year-End Review 2026 of the Department of Agriculture and Farmers’ Welfare, Ministry of Agriculture and Farmers’ Welfare",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357872",
-   "source": "PIB",
-   "paper": "gs3",
-   "topic": "Agriculture and food",
-   "also": []
-  },
-  {
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC, World",
-   "paper": "gs2",
-   "topic": "International relations",
-   "also": [
-    "The Hindu"
-   ]
-  },
-  {
-   "title": "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
-   "url": "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece",
-   "source": "The Hindu, Science",
-   "paper": "gs2",
-   "topic": "India and its neighbourhood",
-   "also": []
-  },
-  {
-   "title": "From monsoon shocks to shrinking farm share: How 2026 tested Indian agriculture and what must change in 2027",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/from-monsoon-shocks-to-shrinking-farm-share-how-2026-tested-indian-agriculture-and-what-must-change-in-2027/article71857211.ece",
+   "title": "More snow, rain likely as two more western disturbances on the way",
+   "url": "https://www.thehindubusinessline.com/economy/agri-business/more-snow-rain-likely-as-two-more-western-disturbances-on-the-way/article71880094.ece",
    "source": "BusinessLine, Economy",
    "paper": "gs1",
    "topic": "Geography",
